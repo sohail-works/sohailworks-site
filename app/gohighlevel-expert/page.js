@@ -366,7 +366,7 @@ export default function GoHighLevelPage() {
               </div>
 
               {/* Heading */}
-              <h1 className="text-center font-display text-3xl font-normal capitalize leading-snug md:text-left md:text-6xl md:leading-tight">
+              <h1 className="text-center font-display text-4xl font-semibold capitalize leading-snug md:text-left md:text-6xl md:font-normal md:leading-tight">
                 Your GoHighLevel
                 <br />
                 Expert Guy

@@ -358,7 +358,7 @@ export default function WebAppDevelopmentServicesPage() {
                 </span>
               </div>
               {/* H1 */}
-              <h1 className="font-display text-3xl font-normal capitalize leading-snug md:text-6xl md:leading-tight">
+              <h1 className="font-display text-4xl font-semibold capitalize leading-snug md:text-6xl md:font-normal md:leading-tight">
                 Web App Development Services
               </h1>
               {/* Accent line */}
