@@ -28,6 +28,7 @@
 - [WooCommerce Website Development: How to Build an Online Store That Sells](https://www.sohailworks.com/guides/woocommerce-website-development): What a WooCommerce store needs, products, payments, delivery and checkout.
 - [Next.js Website Development: A Fast Website That Ranks on Google](https://www.sohailworks.com/guides/next-js-website-development): What a Next.js website is, why it loads fast and ranks well, and when to choose it.
 - [WooCommerce SEO: How to Get Your Products Found on Google](https://www.sohailworks.com/guides/woocommerce-seo): How Google finds and ranks your products, and what to fix on product pages.
+- [Are HighLevel WordPress Sites Fast and Reliable?](https://www.sohailworks.com/guides/are-highlevel-wordpress-sites-fast-and-reliable): Whether HighLevel WordPress sites are fast and reliable, what makes one fast, and how to check yours.
 
 ## Who I Work With
 

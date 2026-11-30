@@ -30,6 +30,7 @@ import {
   Headphones,
   ListChecks,
   Calculator,
+  Gauge,
   PhoneMissed,
   Scale,
   ArrowRight,
@@ -338,6 +339,12 @@ const RELATED_GUIDES = [
     title: "WordPress or GoHighLevel for a Local Business Website?",
     desc: "Which one fits your business website, and when to use both.",
     href: "https://www.sohailworks.com/guides/wordpress-or-gohighlevel",
+  },
+  {
+    icon: Gauge,
+    title: "Are HighLevel WordPress Sites Fast and Reliable?",
+    desc: "The short answer is yes, when they are built right. What makes one fast and how to check yours.",
+    href: "https://www.sohailworks.com/guides/are-highlevel-wordpress-sites-fast-and-reliable",
   },
 ];
 
