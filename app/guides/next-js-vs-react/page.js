@@ -20,7 +20,7 @@ const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
   title:
-    "Next.js vs React: Which One Should Your Business Choose? | SohailWorks",
+    "Next.js vs React: Which One Should Your Business Choose?",
   description:
     "Next.js vs React, explained in plain words for business owners. Which one is faster, better for Google and cheaper to build with, and which one fits your website or web app?",
   alternates: {
@@ -29,7 +29,7 @@ export const metadata = {
   },
   openGraph: {
     title:
-      "Next.js vs React: Which One Should Your Business Choose? | SohailWorks",
+      "Next.js vs React: Which One Should Your Business Choose?",
     description:
       "Next.js vs React, explained in plain words for business owners. Which one is faster, better for Google and cheaper to build with, and which one fits your website or web app?",
     url: "https://www.sohailworks.com/guides/next-js-vs-react",
@@ -39,7 +39,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Next.js vs React: Which One Should Your Business Choose? | SohailWorks",
+      "Next.js vs React: Which One Should Your Business Choose?",
     description:
       "Next.js vs React, explained in plain words for business owners. Which one is faster, better for Google and cheaper to build with, and which one fits your website or web app?",
   },

@@ -16,7 +16,7 @@ const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
   title:
-    "React Developer for Hire: How to Find the Right One for Your Business | SohailWorks",
+    "React Developer for Hire: How to Find the Right One",
   description:
     "React developer for hire, in plain words. What a React developer does, how to check their work before you hire, and freelancer vs agency, for US and UK business owners.",
   alternates: {
@@ -25,7 +25,7 @@ export const metadata = {
   },
   openGraph: {
     title:
-      "React Developer for Hire: How to Find the Right One for Your Business | SohailWorks",
+      "React Developer for Hire: How to Find the Right One",
     description:
       "React developer for hire, in plain words. What a React developer does, how to check their work before you hire, and freelancer vs agency, for US and UK business owners.",
     url: "https://www.sohailworks.com/guides/react-developer-for-hire",
@@ -35,7 +35,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "React Developer for Hire: How to Find the Right One for Your Business | SohailWorks",
+      "React Developer for Hire: How to Find the Right One",
     description:
       "React developer for hire, in plain words. What a React developer does, how to check their work before you hire, and freelancer vs agency, for US and UK business owners.",
   },

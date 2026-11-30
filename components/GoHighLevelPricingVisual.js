@@ -10,7 +10,12 @@ const TIERS = [
 
 export function GoHighLevelPricingVisual() {
   return (
-    <div className="relative mx-auto w-full max-w-[520px]">
+    <div
+      role="img"
+      aria-label="GoHighLevel pricing plans: Starter $97, Unlimited $297 and Founder $497 a month"
+      title="GoHighLevel pricing plans, Starter, Unlimited and Founder"
+      className="relative mx-auto w-full max-w-[520px]"
+    >
       <div className="relative overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] shadow-lg">
         <div className="absolute inset-0 bg-[radial-gradient(var(--border-subtle)_1px,transparent_1px)] [background-size:16px_16px]" />
         <div className="relative p-4 sm:p-5">

@@ -17,7 +17,7 @@ const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
   title:
-    "WordPress Speed Optimization: How to Make Your Website Load Faster | SohailWorks",
+    "WordPress Speed Optimization: Make Your Website Load Faster",
   description:
     "WordPress speed optimization in plain words. What slows your site down, the fixes that actually work, and when to get help, for US and UK business owners.",
   alternates: {
@@ -26,7 +26,7 @@ export const metadata = {
   },
   openGraph: {
     title:
-      "WordPress Speed Optimization: How to Make Your Website Load Faster | SohailWorks",
+      "WordPress Speed Optimization: Make Your Website Load Faster",
     description:
       "WordPress speed optimization in plain words. What slows your site down, the fixes that actually work, and when to get help, for US and UK business owners.",
     url: "https://www.sohailworks.com/guides/wordpress-speed-optimization",
@@ -36,7 +36,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "WordPress Speed Optimization: How to Make Your Website Load Faster | SohailWorks",
+      "WordPress Speed Optimization: Make Your Website Load Faster",
     description:
       "WordPress speed optimization in plain words. What slows your site down, the fixes that actually work, and when to get help, for US and UK business owners.",
   },

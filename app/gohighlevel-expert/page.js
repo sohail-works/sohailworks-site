@@ -38,7 +38,7 @@ import {
 
 export const metadata = {
   title:
-    "Your GoHighLevel Expert Guy | GoHighLevel Setup, Funnels & Automation | SohailWorks",
+    "GoHighLevel Expert | Setup, Funnels & Automation | SohailWorks",
   description:
     "Your go high level expert for US and UK small businesses. I set up GoHighLevel funnels, CRM and automation properly, so you get more bookings and no lead ever goes cold.",
   alternates: {
@@ -46,7 +46,7 @@ export const metadata = {
   },
   openGraph: {
     title:
-      "Your GoHighLevel Expert Guy | GoHighLevel Setup, Funnels & Automation | SohailWorks",
+      "GoHighLevel Expert | Setup, Funnels & Automation | SohailWorks",
     description:
       "Your go high level expert for US and UK small businesses. I set up GoHighLevel funnels, CRM and automation properly, so you get more bookings and no lead ever goes cold.",
     url: "https://www.sohailworks.com/gohighlevel-expert",
@@ -56,7 +56,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Your GoHighLevel Expert Guy | GoHighLevel Setup, Funnels & Automation | SohailWorks",
+      "GoHighLevel Expert | Setup, Funnels & Automation | SohailWorks",
     description:
       "Your go high level expert for US and UK small businesses. I set up GoHighLevel funnels, CRM and automation properly, so you get more bookings and no lead ever goes cold.",
   },
@@ -345,12 +345,6 @@ const RELATED_GUIDES = [
     title: "Are HighLevel WordPress Sites Fast and Reliable?",
     desc: "The short answer is yes, when they are built right. What makes one fast and how to check yours.",
     href: "https://www.sohailworks.com/guides/are-highlevel-wordpress-sites-fast-and-reliable",
-  },
-  {
-    icon: Calculator,
-    title: "GoHighLevel Pricing: What Does It Cost in 2026?",
-    desc: "The three plans, what each one includes, and which one fits a small local business.",
-    href: "https://www.sohailworks.com/guides/gohighlevel-pricing",
   },
 ];
 

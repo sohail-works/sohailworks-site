@@ -16,7 +16,7 @@ const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
   title:
-    "Figma to WordPress: How Your Design Becomes a Real Website | SohailWorks",
+    "Figma to WordPress: How Your Design Becomes a Website",
   description:
     "Figma to WordPress in plain words. How a design file becomes a fast, editable WordPress site, what to check before you start, and when to convert or rebuild, for US and UK business owners.",
   alternates: {
@@ -24,7 +24,7 @@ export const metadata = {
   },
   openGraph: {
     title:
-      "Figma to WordPress: How Your Design Becomes a Real Website | SohailWorks",
+      "Figma to WordPress: How Your Design Becomes a Website",
     description:
       "Figma to WordPress in plain words. How a design file becomes a fast, editable WordPress site, what to check before you start, and when to convert or rebuild, for US and UK business owners.",
     url: "https://www.sohailworks.com/guides/figma-to-wordpress",
@@ -34,7 +34,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Figma to WordPress: How Your Design Becomes a Real Website | SohailWorks",
+      "Figma to WordPress: How Your Design Becomes a Website",
     description:
       "Figma to WordPress in plain words. How a design file becomes a fast, editable WordPress site, what to check before you start, and when to convert or rebuild, for US and UK business owners.",
   },

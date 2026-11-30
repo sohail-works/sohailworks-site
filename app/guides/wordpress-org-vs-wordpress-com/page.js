@@ -19,7 +19,7 @@ const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
   title:
-    "WordPress.org vs WordPress.com: Which One Is Right for Your Business? | SohailWorks",
+    "WordPress.org vs WordPress.com: Which One Is Right for You?",
   description:
     "WordPress.org vs WordPress.com, explained in plain words. One you own, one you rent. See the real differences in cost, control and SEO for US and UK small businesses.",
   alternates: {
@@ -28,7 +28,7 @@ export const metadata = {
   },
   openGraph: {
     title:
-      "WordPress.org vs WordPress.com: Which One Is Right for Your Business? | SohailWorks",
+      "WordPress.org vs WordPress.com: Which One Is Right for You?",
     description:
       "WordPress.org vs WordPress.com, explained in plain words. One you own, one you rent. See the real differences in cost, control and SEO for US and UK small businesses.",
     url: "https://www.sohailworks.com/guides/wordpress-org-vs-wordpress-com",
@@ -38,7 +38,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "WordPress.org vs WordPress.com: Which One Is Right for Your Business? | SohailWorks",
+      "WordPress.org vs WordPress.com: Which One Is Right for You?",
     description:
       "WordPress.org vs WordPress.com, explained in plain words. One you own, one you rent. See the real differences in cost, control and SEO for US and UK small businesses.",
   },

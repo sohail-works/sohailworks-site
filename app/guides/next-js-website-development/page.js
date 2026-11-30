@@ -22,7 +22,7 @@ const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
   title:
-    "Next.js Website Development: A Fast Website That Ranks on Google | SohailWorks",
+    "Next.js Website Development: Fast Websites That Rank on Google",
   description:
     "Next.js website development in plain words: what a Next.js website is, why it loads fast and ranks well, and when it is the right choice for your business.",
   alternates: {
@@ -31,7 +31,7 @@ export const metadata = {
   },
   openGraph: {
     title:
-      "Next.js Website Development: A Fast Website That Ranks on Google | SohailWorks",
+      "Next.js Website Development: Fast Websites That Rank on Google",
     description:
       "Next.js website development in plain words: what a Next.js website is, why it loads fast and ranks well, and when it is the right choice for your business.",
     url: "https://www.sohailworks.com/guides/next-js-website-development",
@@ -41,7 +41,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Next.js Website Development: A Fast Website That Ranks on Google | SohailWorks",
+      "Next.js Website Development: Fast Websites That Rank on Google",
     description:
       "Next.js website development in plain words: what a Next.js website is, why it loads fast and ranks well, and when it is the right choice for your business.",
   },

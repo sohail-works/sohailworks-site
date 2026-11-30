@@ -20,7 +20,7 @@ const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
   title:
-    "WordPress Local SEO: How Customers Near You Find You on Google | SohailWorks",
+    "WordPress Local SEO: How Customers Near You Find You",
   description:
     "WordPress local SEO in plain words: how Google picks which local business shows up first, what your site needs to rank near you, and the checks that move the map and the rankings.",
   alternates: {
@@ -29,7 +29,7 @@ export const metadata = {
   },
   openGraph: {
     title:
-      "WordPress Local SEO: How Customers Near You Find You on Google | SohailWorks",
+      "WordPress Local SEO: How Customers Near You Find You",
     description:
       "WordPress local SEO in plain words: how Google picks which local business shows up first, what your site needs to rank near you, and the checks that move the map and the rankings.",
     url: "https://www.sohailworks.com/guides/wordpress-local-seo",
@@ -39,7 +39,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "WordPress Local SEO: How Customers Near You Find You on Google | SohailWorks",
+      "WordPress Local SEO: How Customers Near You Find You",
     description:
       "WordPress local SEO in plain words: how Google picks which local business shows up first, what your site needs to rank near you, and the checks that move the map and the rankings.",
   },

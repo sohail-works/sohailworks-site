@@ -5,6 +5,7 @@
 
 import dynamic from "next/dynamic";
 import { GoHighLevelPricingVisual } from "@/components/GoHighLevelPricingVisual";
+import { GoHighLevelPricingSummaryVisual } from "@/components/GoHighLevelPricingSummaryVisual";
 import FaqAccordion from "@/components/FaqAccordion";
 import {
   Wallet,
@@ -364,18 +365,27 @@ export default function GoHighLevelPricingPage() {
                 </div>
               ))}
             </div>
-            <p className="mt-12 max-w-xl text-[var(--text-secondary)]">
-              One thing worth saying plainly. Founder used to be called
-              Agency Pro, and before that SaaS Pro. Same plan, new name.
-              If you read an old review that talks about Agency Pro at
-              $497 a month, it is talking about Founder. And if a quote
-              you got somewhere mentions a different price for any of
-              these three plans, check the date on it. GoHighLevel has
-              kept these prices steady, but old pages and old videos
-              still show old numbers, and that is where most of the
-              confusion comes from. The prices in this guide were checked
-              in November 2026.
-            </p>
+            <div className="mt-12 grid grid-cols-1 items-center gap-12 md:grid-cols-2">
+              <p className="max-w-xl text-[var(--text-secondary)]">
+                One thing worth saying plainly. Founder used to be called
+                Agency Pro, and before that SaaS Pro. Same plan, new name.
+                If you read an old review that talks about Agency Pro at
+                $497 a month, it is talking about Founder. And if a quote
+                you got somewhere mentions a different price for any of
+                these three plans, check the date on it. GoHighLevel has
+                kept these prices steady, but old pages and old videos
+                still show old numbers, and that is where most of the
+                confusion comes from. The prices in this guide were checked
+                in November 2026.
+              </p>
+              <div className="relative flex items-center justify-center">
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute left-1/2 top-1/2 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#F97316] opacity-25 blur-3xl"
+                />
+                <GoHighLevelPricingSummaryVisual />
+              </div>
+            </div>
           </div>
         </section>
 

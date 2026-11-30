@@ -21,7 +21,7 @@ const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
   title:
-    "WooCommerce Website Development: How to Build an Online Store That Sells | SohailWorks",
+    "WooCommerce Website Development: Build a Store That Sells",
   description:
     "WooCommerce website development in plain words: what a WooCommerce store needs, products, payments, delivery and checkout, and how to tell a good build from a bad one.",
   alternates: {
@@ -30,7 +30,7 @@ export const metadata = {
   },
   openGraph: {
     title:
-      "WooCommerce Website Development: How to Build an Online Store That Sells | SohailWorks",
+      "WooCommerce Website Development: Build a Store That Sells",
     description:
       "WooCommerce website development in plain words: what a WooCommerce store needs, products, payments, delivery and checkout, and how to tell a good build from a bad one.",
     url: "https://www.sohailworks.com/guides/woocommerce-website-development",
@@ -40,7 +40,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "WooCommerce Website Development: How to Build an Online Store That Sells | SohailWorks",
+      "WooCommerce Website Development: Build a Store That Sells",
     description:
       "WooCommerce website development in plain words: what a WooCommerce store needs, products, payments, delivery and checkout, and how to tell a good build from a bad one.",
   },

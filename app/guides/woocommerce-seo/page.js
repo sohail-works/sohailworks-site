@@ -22,7 +22,7 @@ const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
   title:
-    "WooCommerce SEO: How to Get Your Products Found on Google | SohailWorks",
+    "WooCommerce SEO: Get Your Products Found on Google",
   description:
     "WooCommerce SEO in plain words: how Google finds and ranks your products, what to fix on product pages, and the checks that bring in shoppers instead of window shoppers.",
   alternates: {
@@ -30,7 +30,7 @@ export const metadata = {
   },
   openGraph: {
     title:
-      "WooCommerce SEO: How to Get Your Products Found on Google | SohailWorks",
+      "WooCommerce SEO: Get Your Products Found on Google",
     description:
       "WooCommerce SEO in plain words: how Google finds and ranks your products, what to fix on product pages, and the checks that bring in shoppers instead of window shoppers.",
     url: "https://www.sohailworks.com/guides/woocommerce-seo",
@@ -40,7 +40,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "WooCommerce SEO: How to Get Your Products Found on Google | SohailWorks",
+      "WooCommerce SEO: Get Your Products Found on Google",
     description:
       "WooCommerce SEO in plain words: how Google finds and ranks your products, what to fix on product pages, and the checks that bring in shoppers instead of window shoppers.",
   },
