@@ -346,6 +346,12 @@ const RELATED_GUIDES = [
     desc: "The short answer is yes, when they are built right. What makes one fast and how to check yours.",
     href: "https://www.sohailworks.com/guides/are-highlevel-wordpress-sites-fast-and-reliable",
   },
+  {
+    icon: Calculator,
+    title: "GoHighLevel Pricing: What Does It Cost in 2026?",
+    desc: "The three plans, what each one includes, and which one fits a small local business.",
+    href: "https://www.sohailworks.com/guides/gohighlevel-pricing",
+  },
 ];
 
 export default function GoHighLevelPage() {
