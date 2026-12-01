@@ -33,6 +33,7 @@ import {
   Gauge,
   PhoneMissed,
   Scale,
+  Search,
   ArrowRight,
 } from "lucide-react";
 
@@ -357,6 +358,12 @@ const RELATED_GUIDES = [
     title: "Driving Lessons in Birmingham: Costs and Booking",
     desc: "What learners pay per hour, and why the school that answers first and books online wins the student.",
     href: "https://www.sohailworks.com/guides/how-much-do-driving-lessons-cost-in-birmingham",
+  },
+  {
+    icon: Search,
+    title: "What Is GoHighLevel?",
+    desc: "The plain answer: what GoHighLevel is, what GHL stands for, and what it does for a local business.",
+    href: "https://www.sohailworks.com/guides/what-is-gohighlevel",
   },
 ];
 
