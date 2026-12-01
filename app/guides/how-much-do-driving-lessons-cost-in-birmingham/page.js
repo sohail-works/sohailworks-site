@@ -368,48 +368,52 @@ export default function DrivingLessonsCostBirminghamPage() {
         {/* -- The total -- */}
         <section className="relative pb-24 pt-8">
           <div className="mx-auto max-w-6xl px-6">
-            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
-              THE TOTAL
-            </p>
-            <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-              The Full Cost to Pass
-            </h2>
-            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              The hourly rate is only part of the bill. The DVSA suggests
-              about 45 hours of professional lessons plus about 20 hours of
-              private practice. Here is the full maths for a manual learner
-              at £37 an hour, with the fixed DVSA fees on top.
-            </p>
-            <div className="mx-auto mt-12 max-w-2xl overflow-hidden rounded-2xl border border-black/10 bg-black/[0.04] backdrop-blur-xl dark:border-white/10 dark:bg-white/[0.04]">
-              {COSTS.map((row) => (
-                <div
-                  key={row.label}
-                  className={`flex items-center justify-between gap-4 px-5 py-4 ${
-                    row.total
-                      ? "border-t border-[#F97316]/40 bg-[#F97316]/10"
-                      : "border-b border-black/10 dark:border-white/10"
-                  }`}
-                >
-                  <span className="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
-                    <CircleCheckBig className="h-4 w-4 shrink-0 text-[#F97316]" />
-                    {row.label}
-                  </span>
-                  <span className="font-mono text-sm font-bold text-[var(--text-primary)]">
-                    {row.amount}
-                  </span>
-                </div>
-              ))}
+            <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
+              <div>
+                <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
+                  THE TOTAL
+                </p>
+                <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
+                  The Full Cost to Pass
+                </h2>
+                <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
+                  The hourly rate is only part of the bill. The DVSA suggests
+                  about 45 hours of professional lessons plus about 20 hours of
+                  private practice. Here is the full maths for a manual learner
+                  at £37 an hour, with the fixed DVSA fees on top.
+                </p>
+                <p className="mt-6 max-w-xl text-[var(--text-secondary)]">
+                  That comes to £1,784, so about £1,780 all in for manual.
+                  Automatic lessons at £39 an hour come to £1,755 for the
+                  lessons, plus the same £119 in tests and licence, which is
+                  about £1,870. The total moves with your hours: fewer hours
+                  if you already drive, more if you need them. The fixed fees
+                  never change: provisional licence £34 online (£43 by post),
+                  theory test £23, practical test £62 on a weekday and £75 on
+                  evenings, weekends and bank holidays.
+                </p>
+              </div>
+              <div className="overflow-hidden rounded-2xl border border-black/10 bg-black/[0.04] backdrop-blur-xl dark:border-white/10 dark:bg-white/[0.04]">
+                {COSTS.map((row) => (
+                  <div
+                    key={row.label}
+                    className={`flex items-center justify-between gap-4 px-5 py-4 ${
+                      row.total
+                        ? "border-t border-[#F97316]/40 bg-[#F97316]/10"
+                        : "border-b border-black/10 dark:border-white/10"
+                    }`}
+                  >
+                    <span className="flex items-center gap-2 text-sm text-[var(--text-secondary)]">
+                      <CircleCheckBig className="h-4 w-4 shrink-0 text-[#F97316]" />
+                      {row.label}
+                    </span>
+                    <span className="font-mono text-sm font-bold text-[var(--text-primary)]">
+                      {row.amount}
+                    </span>
+                  </div>
+                ))}
+              </div>
             </div>
-            <p className="mt-12 max-w-xl text-[var(--text-secondary)]">
-              That comes to £1,784, so about £1,780 all in for manual.
-              Automatic lessons at £39 an hour come to £1,755 for the
-              lessons, plus the same £119 in tests and licence, which is
-              about £1,870. The total moves with your hours: fewer hours
-              if you already drive, more if you need them. The fixed fees
-              never change: provisional licence £34 online (£43 by post),
-              theory test £23, practical test £62 on a weekday and £75 on
-              evenings, weekends and bank holidays.
-            </p>
           </div>
         </section>
 
