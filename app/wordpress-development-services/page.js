@@ -342,6 +342,12 @@ const WP_RELATED_GUIDES = [
     href: "https://www.sohailworks.com/guides/wordpress-malware-removal",
   },
   {
+    icon: Shield,
+    title: "How to Recover a Hacked WordPress Site",
+    desc: "Your site is hacked. What to do first, how to get back online, and how to stop it happening again.",
+    href: "https://www.sohailworks.com/guides/how-to-recover-a-hacked-wordpress-site",
+  },
+  {
     icon: MapPin,
     title: "WordPress Local SEO: How Customers Near You Find You on Google",
     desc: "How Google picks which local business shows up first, and what your site needs to rank near you.",
