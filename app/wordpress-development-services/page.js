@@ -365,6 +365,18 @@ const WP_RELATED_GUIDES = [
     desc: "How Google finds and ranks your products, and what to fix on product pages.",
     href: "https://www.sohailworks.com/guides/woocommerce-seo",
   },
+  {
+    icon: Briefcase,
+    title: "How Much Does a WooCommerce Website Cost to Build?",
+    desc: "A few hundred dollars DIY, $2,000-$5,000 for a small build, $5,000-$15,000 custom. What moves the price, and the running costs.",
+    href: "https://www.sohailworks.com/guides/woocommerce-website-development-cost",
+  },
+  {
+    icon: Search,
+    title: "WooCommerce SEO Services: What You Get and What They Cost",
+    desc: "What a WooCommerce SEO service covers, how to judge one, and what it costs.",
+    href: "https://www.sohailworks.com/guides/woocommerce-seo-services",
+  },
 ];
 
 export default function WordPressDevelopmentServicesPage() {
