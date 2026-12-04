@@ -365,6 +365,30 @@ const RELATED_GUIDES = [
     desc: "The plain answer: what GoHighLevel is, what GHL stands for, and what it does for a local business.",
     href: "https://www.sohailworks.com/guides/what-is-gohighlevel",
   },
+  {
+    icon: ArrowRightLeft,
+    title: "GoHighLevel vs HubSpot: Which One Should You Pick?",
+    desc: "One flat price with CRM, funnels and automation, or a free CRM that gets expensive as you grow. Honest comparison.",
+    href: "https://www.sohailworks.com/guides/gohighlevel-vs-hubspot",
+  },
+  {
+    icon: Bot,
+    title: "AI Chatbots for Small Business: What They Do and What They Cost",
+    desc: "An AI chatbot answers customers, books appointments and follows up while you work. What it does, what it costs, and how I set it up in GoHighLevel.",
+    href: "https://www.sohailworks.com/guides/ai-chatbots-for-small-business",
+  },
+  {
+    icon: Phone,
+    title: "GoHighLevel AI Employee: Your AI Receptionist",
+    desc: "The AI Employee answers calls, books appointments and follows up while you work. What it does, what it costs, and how I set it up.",
+    href: "https://www.sohailworks.com/guides/gohighlevel-ai-employee",
+  },
+  {
+    icon: Sparkles,
+    title: "GoHighLevel AI Studio: What It Is and How to Set It Up",
+    desc: "AI Studio turns a plain-word prompt into a website or landing page. What it builds, what it costs, and the setup steps, in order.",
+    href: "https://www.sohailworks.com/guides/gohighlevel-ai-studio",
+  },
 ];
 
 export default function GoHighLevelPage() {
