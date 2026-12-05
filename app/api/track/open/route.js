@@ -13,9 +13,28 @@ const PIXEL = Buffer.from(
 
 const LOG_FILE = path.join(process.cwd(), "data", "track-log.jsonl");
 
+// Durable log: Google Sheet webhook (Apps Script web app URL).
+// Set TRACK_SHEET_URL in hPanel env vars. The Sheet survives deploys;
+// the file log above does not. When the URL is not set, only the file logs.
+const SHEET_URL = process.env.TRACK_SHEET_URL || "";
+
 function cleanId(value) {
   const id = (value || "").trim().slice(0, 64);
   return /^[a-zA-Z0-9-_]+$/.test(id) ? id : "unknown";
+}
+
+async function logToSheet(entry) {
+  if (!SHEET_URL) return;
+  try {
+    await fetch(SHEET_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(entry),
+      signal: AbortSignal.timeout(4000),
+    });
+  } catch {
+    // Sheet logging must never break the pixel.
+  }
 }
 
 export async function GET(request) {
@@ -35,6 +54,9 @@ export async function GET(request) {
   } catch {
     // Logging must never break the pixel.
   }
+
+  // Durable copy in the Sheet. Awaits at most 4s, then gives up silently.
+  await logToSheet(entry);
 
   return new Response(PIXEL, {
     headers: {
