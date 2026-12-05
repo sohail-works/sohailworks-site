@@ -278,12 +278,44 @@ const AUTOMATION = [
   {
     icon: Bot,
     title: "AI",
-    desc: "GoHighLevel ships AI Employee and AI Studio for calls, chats and follow-up. HubSpot ships Breeze AI across the Hubs, and its best features sit on the paid tiers.",
+    desc: (
+      <>
+        GoHighLevel ships{" "}
+        <a
+          href="/guides/gohighlevel-ai-employee"
+          className="font-medium text-[var(--primary)] underline"
+        >
+          AI Employee
+        </a>{" "}
+        and{" "}
+        <a
+          href="/guides/gohighlevel-ai-studio"
+          className="font-medium text-[var(--primary)] underline"
+        >
+          AI Studio
+        </a>{" "}
+        for calls, chats and follow-up. HubSpot ships Breeze AI across the
+        Hubs, and its best features sit on the paid tiers.
+      </>
+    ),
   },
   {
     icon: Zap,
     title: "Follow-up",
-    desc: "GoHighLevel was built for follow-up: missed-call text-back, review requests and nurture sequences are core features. HubSpot does the same through sequences and workflows, once you are on Professional.",
+    desc: (
+      <>
+        GoHighLevel was built for follow-up:{" "}
+        <a
+          href="/guides/gohighlevel-missed-call-text-back"
+          className="font-medium text-[var(--primary)] underline"
+        >
+          missed-call text-back
+        </a>
+        , review requests and nurture sequences are core features. HubSpot
+        does the same through sequences and workflows, once you are on
+        Professional.
+      </>
+    ),
   },
   {
     icon: RefreshCw,
@@ -350,7 +382,14 @@ export default function GoHighLevelVsHubSpotPage() {
               </h1>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 GoHighLevel and HubSpot solve the same problem in opposite
-                ways. GoHighLevel gives you everything in one place at one
+                ways.{" "}
+                <a
+                  href="/guides/what-is-gohighlevel"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  GoHighLevel
+                </a>{" "}
+                gives you everything in one place at one
                 flat price: CRM, funnels, calendars, texting and automation.
                 HubSpot gives you a free CRM to start with, then sells you
                 each piece as your team grows, and the bill grows with it.

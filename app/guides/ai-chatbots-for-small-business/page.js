@@ -341,7 +341,13 @@ export default function AiChatbotsForSmallBusinessPage() {
                 This guide is for small business owners in the US and UK
                 who keep missing customers outside office hours. It covers
                 what an AI chatbot does, what it costs, and how one is set
-                up in GoHighLevel, the tool I use for my clients. My{" "}
+                up in{" "}
+                <a
+                  href="/guides/what-is-gohighlevel"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  GoHighLevel
+                </a>, the tool I use for my clients. My{" "}
                 <a
                   href="/gohighlevel-expert"
                   className="font-medium text-[var(--primary)] underline"
@@ -418,7 +424,14 @@ export default function AiChatbotsForSmallBusinessPage() {
                 <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
                   No invented prices here. The cost has three parts, and
                   the first one is the only fixed number. The chatbot runs
-                  on the GoHighLevel plan you already pay for, so the
+                  on the{" "}
+                  <a
+                    href="/guides/gohighlevel-pricing"
+                    className="font-medium text-[var(--primary)] underline"
+                  >
+                    GoHighLevel plan
+                  </a>{" "}
+                  you already pay for, so the
                   question is which plan fits your business, not which
                   chatbot to buy.
                 </p>

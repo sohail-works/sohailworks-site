@@ -264,10 +264,23 @@ export default function HowToHireAGoHighLevelExpertPage() {
                 How to Hire a GoHighLevel Expert: A Checklist
               </h1>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
-                A GoHighLevel expert sets up your funnels, CRM and automation
+                A GoHighLevel expert sets up your{" "}
+                <a
+                  href="/guides/what-is-gohighlevel"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  funnels, CRM and automation
+                </a>{" "}
                 so no lead ever goes cold. Hiring the wrong person buys you a
                 tool you cannot use. Hiring the right person buys you a system
-                that answers missed calls, follows up automatically and shows
+                that answers{" "}
+                <a
+                  href="/guides/gohighlevel-missed-call-text-back"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  missed calls
+                </a>
+                , follows up automatically and shows
                 you every lead in one place. Ask these five questions first,
                 and the difference becomes obvious.
               </p>

@@ -5,6 +5,7 @@
 ## Services
 
 - [GoHighLevel Expert Services](https://www.sohailworks.com/gohighlevel-expert): GoHighLevel expert: funnels, landing pages, CRM and pipeline setup, workflow automation, missed-call text-back, booking and appointment automation, lead nurturing and follow-up systems.
+- [CRM Consultant](https://www.sohailworks.com/crm-consultant): CRM consultant for US and UK small businesses: GoHighLevel CRM setup and pipelines, workflow automation, missed-call text-back, review automation, email and SMS nurture, from $500.
 - [WordPress Development Services](https://www.sohailworks.com/wordpress-development-services): Custom WordPress websites, Elementor and Elementor Pro, WooCommerce development, custom themes, performance and responsive optimisation.
 - [Web App Development Services](https://www.sohailworks.com/web-app-development-services): React.js development, Next.js websites and applications, responsive UI, reusable components, API integration.
 

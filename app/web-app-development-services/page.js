@@ -366,9 +366,20 @@ export default function WebAppDevelopmentServicesPage() {
               {/* Intro paragraph */}
               <p className="mx-auto max-w-[600px] text-base text-[var(--text-secondary)] md:mx-0 md:text-lg">
                 Web app development services build custom web apps for your
-                business: React and Next.js apps, MVPs, dashboards and booking
-                tools. I build fast web apps for small businesses in the US and
-                UK, from the first screen to launch and beyond, so your app
+                business:{" "}
+                <a
+                  href="https://www.sohailworks.com/guides/next-js-vs-react"
+                  className="font-medium text-[var(--primary)] underline decoration-[var(--primary)]/40 underline-offset-4 transition-colors hover:text-[var(--primary-hover)] hover:decoration-[var(--primary)]"
+                >
+                  React and Next.js
+                </a>{" "}
+                apps,{" "}
+                <a
+                  href="https://www.sohailworks.com/guides/how-much-does-it-cost-to-build-an-mvp"
+                  className="font-medium text-[var(--primary)] underline decoration-[var(--primary)]/40 underline-offset-4 transition-colors hover:text-[var(--primary-hover)] hover:decoration-[var(--primary)]"
+                >
+                  MVPs
+                </a>, dashboards and booking tools. I build fast web apps for small businesses in the US and UK, from the first screen to launch and beyond, so your app
                 works the way your business works instead of forcing you into a
                 template.
               </p>
@@ -415,7 +426,14 @@ export default function WebAppDevelopmentServicesPage() {
               React & Next.js Services
             </h2>
             <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              From MVPs and SaaS products to ecommerce stores and dashboards, every kind of web app, built fast and built to grow. Hire React developer expertise without the agency price.
+              From MVPs and SaaS products to ecommerce stores and dashboards, every kind of web app, built fast and built to grow.{" "}
+              <a
+                href="https://www.sohailworks.com/guides/react-developer-for-hire"
+                className="font-medium text-[var(--primary)] underline decoration-[var(--primary)]/40 underline-offset-4 transition-colors hover:text-[var(--primary-hover)] hover:decoration-[var(--primary)]"
+              >
+                Hire React developer
+              </a>{" "}
+              expertise without the agency price.
             </p>
             <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {REACT_SERVICES.map((service) => (
@@ -498,7 +516,13 @@ export default function WebAppDevelopmentServicesPage() {
                   Businesses Outgrowing WordPress
                 </h3>
                 <p className="mt-2 text-[var(--text-secondary)]">
-                  Some businesses outgrow WordPress. When you need logins,
+                  Some businesses{" "}
+                  <a
+                    href="https://www.sohailworks.com/guides/custom-web-app-vs-wordpress"
+                    className="font-medium text-[var(--primary)] underline decoration-[var(--primary)]/40 underline-offset-4 transition-colors hover:text-[var(--primary-hover)] hover:decoration-[var(--primary)]"
+                  >
+                    outgrow WordPress
+                  </a>. When you need logins,
                   custom tools or a booking system that WordPress plugins
                   cannot do well, I build a custom React or Next.js app, or
                   move you from WordPress without losing traffic.
@@ -639,7 +663,14 @@ export default function WebAppDevelopmentServicesPage() {
               This website is a Next.js app I built
             </h2>
             <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              This website, sohailworks.com, is a Next.js app I built myself,
+              This website, sohailworks.com, is a{" "}
+              <a
+                href="https://www.sohailworks.com/guides/next-js-website-development"
+                className="font-medium text-[var(--primary)] underline decoration-[var(--primary)]/40 underline-offset-4 transition-colors hover:text-[var(--primary-hover)] hover:decoration-[var(--primary)]"
+              >
+                Next.js app
+              </a>{" "}
+              I built myself,
               with App Router, Tailwind and SEO built in from day one. It runs
               on the same stack I use for client apps.
             </p>

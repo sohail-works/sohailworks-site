@@ -228,7 +228,14 @@ export default function ReactDeveloperForHirePage() {
                 Business
               </h1>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
-                You need a custom app, a dashboard or a booking tool, and
+                You need a{" "}
+                <a
+                  href="/guides/custom-web-app-vs-wordpress"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  custom app
+                </a>
+                , a dashboard or a booking tool, and
                 WordPress will not cut it. So you need a React developer.
                 The problem is not finding one. There are thousands. The
                 problem is telling the good ones from the ones who will take
@@ -261,7 +268,13 @@ export default function ReactDeveloperForHirePage() {
               What a React Developer Actually Does
             </h2>
             <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              Before you hire, it helps to know what you are hiring for,
+              <a
+                href="/guides/how-much-does-it-cost-to-hire-a-react-developer"
+                className="font-medium text-[var(--primary)] underline"
+              >
+                Before you hire
+              </a>
+              , it helps to know what you are hiring for,
               and what good looks like when you see it.
             </p>
             <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">
@@ -365,7 +378,14 @@ export default function ReactDeveloperForHirePage() {
                   Looking for a React developer yourself?
                 </p>
                 <p className="mt-4 text-sm text-black/60 dark:text-white/60">
-                  I build React and Next.js apps for US and UK businesses,
+                  I build React and{" "}
+                  <a
+                    href="/guides/next-js-vs-react"
+                    className="font-medium text-[var(--primary)] underline"
+                  >
+                    Next.js
+                  </a>{" "}
+                  apps for US and UK businesses,
                   with a fixed quote before we start and support after
                   launch. Tell me what you need on a free call. See how I
                   work on my{" "}

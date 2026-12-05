@@ -485,9 +485,22 @@ export default function GoHighLevelPage() {
               GoHighLevel Services
             </h2>
             <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              From funnels and CRM to AI agents and migrations, every piece of
-              your GoHighLevel system, set up properly in one place. Hire a
-              GoHighLevel developer who builds systems that ship, not just
+              From funnels and CRM to{" "}
+              <a
+                href="https://www.sohailworks.com/guides/ai-chatbots-for-small-business"
+                className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80"
+              >
+                AI agents
+              </a>{" "}
+              and migrations, every piece of
+              your GoHighLevel system, set up properly in one place.{" "}
+              <a
+                href="https://www.sohailworks.com/guides/how-to-hire-a-gohighlevel-expert"
+                className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80"
+              >
+                Hire a GoHighLevel developer
+              </a>{" "}
+              who builds systems that ship, not just
               setup.
             </p>
 
@@ -554,8 +567,13 @@ export default function GoHighLevelPage() {
                 </h3>
                 <p className="mt-2 text-[var(--text-secondary)]">
                   HVAC companies get flooded with calls during a heatwave or a
-                  cold snap. I build a system that answers missed calls by
-                  text, books the repair visit, and sends reminders so the
+                  cold snap. I build a system that{" "}
+                  <a
+                    href="https://www.sohailworks.com/guides/gohighlevel-missed-call-text-back"
+                    className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80"
+                  >
+                    answers missed calls by text
+                  </a>, books the repair visit, and sends reminders so the
                   customer is home when you arrive. Seasonal service reminders
                   go out automatically, so past customers call you first when
                   their system breaks down.
@@ -612,6 +630,32 @@ export default function GoHighLevelPage() {
           </a>
           .
         </p>
+
+        {/* ── Related service: CRM Consultant ── */}
+        <div className="mx-auto max-w-6xl px-6 pb-8">
+          <a
+            href="https://www.sohailworks.com/crm-consultant"
+            className="group flex flex-col gap-4 rounded-2xl border border-black/10 bg-black/[0.04] p-5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[var(--primary)]/60 dark:border-white/10 dark:bg-white/[0.04] sm:flex-row sm:items-center"
+          >
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[var(--primary)]/10 text-[var(--primary)] transition-colors duration-[350ms] group-hover:bg-[var(--primary)] group-hover:text-white">
+              <Users className="h-6 w-6" />
+            </div>
+            <div className="flex-1">
+              <h3 className="font-display text-base font-bold text-[var(--text-primary)]">
+                CRM Consultant
+              </h3>
+              <p className="mt-1 text-sm text-[var(--text-secondary)]">
+                Need just the CRM, not the full GoHighLevel build? I set up
+                GoHighLevel CRM and pipelines from $500, so no lead is ever
+                lost.
+              </p>
+            </div>
+            <span className="inline-flex w-fit items-center gap-2 rounded-xl bg-[var(--primary)] px-4 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-90">
+              See CRM services
+              <ArrowRight className="h-4 w-4" />
+            </span>
+          </a>
+        </div>
 
         {/* ── Related guides ── */}
         <section className="pb-24 pt-4">
@@ -672,8 +716,13 @@ export default function GoHighLevelPage() {
               <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
                 HubSpot is a great CRM, but it gets expensive fast, and funnels,
                 calendars and automation cost extra. GoHighLevel puts the CRM,
-                funnels, calendars, email, SMS and automation in one place, for
-                one price. If you want bookings without the HubSpot bill,
+                funnels, calendars, email, SMS and automation in one place, for{" "}
+                <a
+                  href="https://www.sohailworks.com/guides/gohighlevel-pricing"
+                  className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80"
+                >
+                  one price
+                </a>. If you want bookings without the HubSpot bill,
                 GoHighLevel is the better fit for a small business.
               </p>
               <p className="mt-4 max-w-xl text-[var(--text-secondary)]">

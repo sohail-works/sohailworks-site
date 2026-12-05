@@ -197,7 +197,19 @@ const FEATURES = [
   {
     icon: Bot,
     title: "AI tools",
-    desc: "Conversation AI that replies to leads, Voice AI that answers calls and books appointments, and AI Studio to tune it all.",
+    desc: (
+      <>
+        Conversation AI that replies to leads, Voice AI that answers calls and
+        books appointments, and{" "}
+        <a
+          href="/guides/gohighlevel-ai-studio"
+          className="font-medium text-[var(--primary)] underline"
+        >
+          AI Studio
+        </a>{" "}
+        to tune it all.
+      </>
+    ),
     point: "Best for: answering after hours, without hiring.",
   },
   {
@@ -324,7 +336,13 @@ export default function WhatIsGoHighLevelPage() {
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 GoHighLevel is an all-in-one CRM and marketing platform for
                 agencies and local businesses. It puts the tools a business
-                needs to win customers, funnels, CRM, calendars, email, SMS
+                needs to win customers, funnels, CRM, calendars, email,{" "}
+                <a
+                  href="/guides/gohighlevel-missed-call-text-back"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  SMS
+                </a>{" "}
                 and automation, into one account, for one price. GHL is
                 short for GoHighLevel, and HighLevel is the same product
                 under a shorter name.
@@ -611,7 +629,14 @@ export default function WhatIsGoHighLevelPage() {
               Knowing what GoHighLevel is matters less than knowing what it
               does for your business. The businesses reading this guide are
               ready to fix the follow-up problem. They have checked what
-              the system is and they are choosing who builds it. I build
+              the system is and they are{" "}
+              <a
+                href="/guides/how-to-hire-a-gohighlevel-expert"
+                className="font-medium text-[var(--primary)] underline"
+              >
+                choosing who builds it
+              </a>
+              . I build
               websites and booking systems for local businesses in the US
               and UK, so this is the part of the guide written for you.
             </p>

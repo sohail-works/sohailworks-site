@@ -231,7 +231,14 @@ export default function WordPressSpeedOptimizationPage() {
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A slow website costs you customers twice. People leave before
                 they call you, and Google ranks fast sites above slow ones.
-                Most WordPress sites are slow for the same few reasons, and
+                Most{" "}
+                <a
+                  href="/guides/are-highlevel-wordpress-sites-fast-and-reliable"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  WordPress sites
+                </a>{" "}
+                are slow for the same few reasons, and
                 the fixes are not mysterious. This guide explains what slows
                 your site down and what actually works, in plain words.
               </p>

@@ -270,8 +270,21 @@ export default function GoHighLevelSetupCostPage() {
               </h1>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A GoHighLevel setup has no single price, because no two setups
-                are the same size. A basic funnel and CRM costs less than a full
-                system with automation, AI agents and a migration. These are the
+                are the same size. A basic{" "}
+                <a
+                  href="/guides/what-is-gohighlevel"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  funnel and CRM
+                </a>{" "}
+                costs less than a full system with automation,{" "}
+                <a
+                  href="/guides/gohighlevel-ai-employee"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  AI agents
+                </a>{" "}
+                and a migration. These are the
                 six factors that move the price, so you can read any quote and
                 know exactly what you are paying for.
               </p>

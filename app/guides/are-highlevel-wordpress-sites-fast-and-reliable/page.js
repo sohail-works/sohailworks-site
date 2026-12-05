@@ -238,13 +238,26 @@ export default function AreHighLevelWordPressSitesPage() {
                 are fast and solid. Both can be true, because the answer
                 depends on how the site was built, not on the name on the
                 tin. A HighLevel WordPress site is not one thing. It is a
-                WordPress website with HighLevel running behind it, and the
+                WordPress website with{" "}
+                <a
+                  href="/guides/what-is-gohighlevel"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  HighLevel
+                </a>{" "}
+                running behind it, and the
                 build quality decides the speed and the reliability.
               </p>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 This guide gives you the straight answer in plain words. I
-                build GoHighLevel setups and WordPress sites for local
-                businesses in the US and UK, roofers, plumbers, HVAC, med
+                build GoHighLevel setups and{" "}
+                <a
+                  href="/guides/wordpress-or-gohighlevel"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  WordPress sites
+                </a>{" "}
+                for local businesses in the US and UK, roofers, plumbers, HVAC, med
                 spas, cleaning, builders and electricians, so I will tell
                 you what actually makes one of these sites fast, what slows
                 it down, and how to tell if yours is reliable.
@@ -357,8 +370,14 @@ export default function AreHighLevelWordPressSitesPage() {
               Speed is not one big fix. It is five small ones, and each one
               is cheap. Hosting, theme, caching, images and scripts. Get
               those five right and the site loads fast on a phone, whether
-              the CRM behind it is HighLevel or anything else. If your site
-              is slow right now, start with hosting and images. Those two
+              the CRM behind it is HighLevel or anything else. If your{" "}
+              <a
+                href="/guides/wordpress-speed-optimization"
+                className="font-medium text-[var(--primary)] underline"
+              >
+                site is slow
+              </a>{" "}
+              right now, start with hosting and images. Those two
               usually account for most of the wait. Then turn caching on and
               remove the plugins you do not use. That order saves you from
               paying for a rebuild you do not need.

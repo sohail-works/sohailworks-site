@@ -262,7 +262,14 @@ export default function GoHighLevelMissedCallTextBackPage() {
               </h1>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 Missed-call text-back is simple: when someone calls and you
-                miss it, GoHighLevel sends a text back automatically in under
+                miss it,{" "}
+                <a
+                  href="/guides/what-is-gohighlevel"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  GoHighLevel
+                </a>{" "}
+                sends a text back automatically in under
                 a minute, and logs the caller as a lead. Most local businesses
                 lose jobs this way every week, not because the work is bad,
                 but because nobody answered the phone in time.
@@ -330,8 +337,14 @@ export default function GoHighLevelMissedCallTextBackPage() {
                   Want it set up for you?
                 </p>
                 <p className="mt-4 text-sm text-black/60 dark:text-white/60">
-                  Tell me what you need on a free call and I will give you a
-                  fixed quote before we start, no hourly billing. See how I
+                  Tell me what you need on a free call and I will give you a{" "}
+                  <a
+                    href="/guides/gohighlevel-setup-cost"
+                    className="font-medium text-[var(--primary)] underline"
+                  >
+                    fixed quote
+                  </a>{" "}
+                  before we start, no hourly billing. See how I
                   work on my{" "}
                   <a
                     href="/gohighlevel-expert"

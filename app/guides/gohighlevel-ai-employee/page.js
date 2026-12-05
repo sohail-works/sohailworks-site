@@ -371,7 +371,13 @@ export default function GoHighLevelAiEmployeePage() {
                 who keep missing calls outside office hours, or spend the
                 day answering the same questions. It covers what the AI
                 Employee is, what it does, what it costs, and how one is
-                set up in GoHighLevel, the tool I use for my clients. My{" "}
+                set up in{" "}
+                <a
+                  href="/guides/what-is-gohighlevel"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  GoHighLevel
+                </a>, the tool I use for my clients. My{" "}
                 <a
                   href="/gohighlevel-expert"
                   className="font-medium text-[var(--primary)] underline"
@@ -490,7 +496,13 @@ export default function GoHighLevelAiEmployeePage() {
                   for one business location.
                 </p>
                 <p className="mt-6 max-w-xl text-[var(--text-secondary)]">
-                  GoHighLevel plans are Starter $97 a month, Unlimited $297
+                  <a
+                    href="/guides/gohighlevel-pricing"
+                    className="font-medium text-[var(--primary)] underline"
+                  >
+                    GoHighLevel plans
+                  </a>{" "}
+                  are Starter $97 a month, Unlimited $297
                   a month, and Founder $497 a month, with a 14-day free
                   trial. The AI Employee is a paid add-on inside
                   GoHighLevel, priced per sub-account, so a quiet business

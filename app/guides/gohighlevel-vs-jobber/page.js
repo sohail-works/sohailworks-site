@@ -260,8 +260,20 @@ export default function GoHighLevelVsJobberPage() {
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 This is not a fight between two tools. Jobber and Housecall
                 Pro are built for scheduling and invoicing, the job itself.
-                GoHighLevel is built for everything around the job: the missed
-                call that gets a text back, the lead that gets followed up,
+                <a
+                  href="/guides/what-is-gohighlevel"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  GoHighLevel
+                </a>{" "}
+                is built for everything around the job: the{" "}
+                <a
+                  href="/guides/gohighlevel-missed-call-text-back"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  missed call that gets a text back
+                </a>
+                , the lead that gets followed up,
                 and the review that gets asked for. Most owners need both,
                 for different parts of the business.
               </p>

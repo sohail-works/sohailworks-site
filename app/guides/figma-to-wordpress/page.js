@@ -227,8 +227,21 @@ export default function FigmaToWordPressPage() {
               </h1>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 You have a design in Figma and it looks great. Now it needs
-                to become a real website that loads fast, works on phones,
-                shows up on Google and lets customers call you. That step is
+                to become a real website that{" "}
+                <a
+                  href="/guides/wordpress-speed-optimization"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  loads fast
+                </a>
+                , works on phones,{" "}
+                <a
+                  href="/guides/wordpress-local-seo"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  shows up on Google
+                </a>{" "}
+                and lets customers call you. That step is
                 the Figma to WordPress conversion, and the way it is done
                 decides whether you get a fast site you can edit, or a slow
                 one you keep paying to fix.

@@ -20,6 +20,7 @@ const WHATSAPP_NUMBER = "447512281222";
 const SERVICE_OPTIONS = [
   "WordPress Website",
   "GoHighLevel Setup",
+  "CRM Setup",
   "AI Automation",
   "React / Next.js App",
   "WooCommerce Store",

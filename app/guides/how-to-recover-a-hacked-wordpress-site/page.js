@@ -18,31 +18,32 @@ import {
   RefreshCw,
   ShieldCheck,
   CheckCircle2,
+  Bug,
 } from "lucide-react";
 
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
-  title: "How to Recover a Hacked WordPress Site",
+  title: "How to Recover a Hacked WordPress Site in 2026: Step-by-Step Guide",
   description:
-    "Your WordPress site is hacked. Here is the recovery in order: lock it down, back it up, restore it clean, reset every password, clear the Google warning, then harden it so it does not happen again.",
+    "How to recover a hacked WordPress site in 2026: lock it down, restore it clean, reset every password, clear the Google warning, then harden it.",
   alternates: {
     canonical:
       "https://www.sohailworks.com/guides/how-to-recover-a-hacked-wordpress-site",
   },
   openGraph: {
-    title: "How to Recover a Hacked WordPress Site",
+    title: "How to Recover a Hacked WordPress Site in 2026: Step-by-Step Guide",
     description:
-      "Your WordPress site is hacked. Here is the recovery in order: lock it down, back it up, restore it clean, reset every password, clear the Google warning, then harden it so it does not happen again.",
+      "How to recover a hacked WordPress site in 2026: lock it down, restore it clean, reset every password, clear the Google warning, then harden it.",
     url: "https://www.sohailworks.com/guides/how-to-recover-a-hacked-wordpress-site",
     siteName: "SohailWorks",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title: "How to Recover a Hacked WordPress Site",
+    title: "How to Recover a Hacked WordPress Site in 2026: Step-by-Step Guide",
     description:
-      "Your WordPress site is hacked. Here is the recovery in order: lock it down, back it up, restore it clean, reset every password, clear the Google warning, then harden it so it does not happen again.",
+      "How to recover a hacked WordPress site in 2026: lock it down, restore it clean, reset every password, clear the Google warning, then harden it.",
   },
 };
 
@@ -50,9 +51,9 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "How to Recover a Hacked WordPress Site",
+    headline: "How to Recover a Hacked WordPress Site in 2026: Step-by-Step Guide",
     description:
-      "Your WordPress site is hacked. Here is the recovery in order: lock it down, back it up, restore it clean, reset every password, clear the Google warning, then harden it so it does not happen again.",
+      "How to recover a hacked WordPress site in 2026: lock it down, restore it clean, reset every password, clear the Google warning, then harden it.",
     author: {
       "@type": "Person",
       name: "Sohail Ashraf",
@@ -107,7 +108,7 @@ const jsonLd = [
         name: "Should I restore from a backup or clean the hacked site?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Restore from a backup made before the hack if you have one. It is faster and cleaner than picking malware out file by file. Clean in place when there is no clean backup. Either way, find and close the entry point first, or the attacker comes straight back in.",
+          text: "Restore from a backup made before the hack if you have one. It is faster and cleaner than picking malware out file by file. Clean in place when there is no clean backup. A mix works too: restore the files from the backup, then clean the database by hand if the backup is older than the hack. Either way, find and close the entry point first, or the attacker comes straight back in.",
         },
       },
       {
@@ -131,7 +132,7 @@ const jsonLd = [
         name: "How do I stop my WordPress site getting hacked again?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Most hacks come through the same doors: an outdated plugin, a weak admin password, or a nulled theme. Keep WordPress, themes and plugins updated, use a strong password with two-factor login, delete what you do not use, put a firewall in front of the site, and keep automated backups off the server.",
+          text: "Most hacks come through the same doors: an outdated plugin, a weak admin password, or a nulled theme. Keep WordPress, themes and plugins updated, use a strong password with two-factor login, delete what you do not use, put a firewall in front of the site, and keep automated backups off the server. Also delete saved SFTP and SSH credentials you do not recognise, and remove any admin SSH keys that are not yours.",
         },
       },
     ],
@@ -160,6 +161,11 @@ const SIGNS = [
     title: "Your host suspends the account",
     desc: "The host may shut the site down when it starts sending spam or hosting malware. That is the host protecting its other customers, and it is a sure sign the site is hacked.",
   },
+  {
+    icon: Search,
+    title: "The hack hides from you",
+    desc: "Some hacks only show themselves to Google and to visitors on phones, and hide from the logged-in owner. Search Google for your own site name and check for pages you never wrote, in a language you never used, because spam pages only search engines see are easy to miss.",
+  },
 ];
 
 const FIRST_HOUR = [
@@ -182,6 +188,96 @@ const FIRST_HOUR = [
     icon: Lock,
     title: "Do not wipe anything yet",
     desc: "Deleting files in a panic is the one move that cannot be undone. Malware hides inside real files, so deleting blindly can break the site and destroy the only copy of your content.",
+  },
+  {
+    icon: Wrench,
+    title: "Write down what happened",
+    desc: "Write down what happened while it is fresh: screenshots of the warning and the strange pages, when you first noticed it, and what changed recently. The host and anyone helping you clean up will ask for it, and it becomes the record of what was found and fixed.",
+  },
+];
+
+const DIAGNOSE = [
+  {
+    icon: Globe,
+    title: "Cross-site contamination",
+    desc: "If your hosting account holds more than one site, check them all. One hacked site can infect the others on the same account, so a clean restore is pointless until every site on the account is checked and the infected ones are isolated.",
+  },
+  {
+    icon: Search,
+    title: "Scan the local computer",
+    desc: "The hack may not have started on the server at all. Stolen FTP passwords often come from a virus on the site owner's own computer, so scan it before you type any new password into it, or the attacker steals the new one too.",
+  },
+  {
+    icon: Lock,
+    title: "Card skimmers on stores",
+    desc: "On a store, check the checkout pages for a skimmer, code that copies card details as customers type them. This is the MageCart style of attack, and it is silent: the checkout looks normal while the details leave the site.",
+  },
+  {
+    icon: ShieldAlert,
+    title: "SEO spam",
+    desc: "Some hacks do not touch what visitors see. They hide spam pages and links that only search engines find, so the site keeps ranking while it quietly promotes someone else's scam. Search for your own site name and check for pages you never wrote.",
+  },
+  {
+    icon: Wrench,
+    title: "File permissions",
+    desc: "Files and folders with loose permissions let an attacker write where they should only read. Wrong permissions are a common cause of a hack, so check them during the cleanup and tighten any that let the web server write files it should not. Folders should be 750, files 644 or 640, and wp-config.php locked down to 400 or 440.",
+  },
+  {
+    icon: Bug,
+    title: "Obfuscated code",
+    desc: "Hacked code is often scrambled so it looks like nonsense, usually with Base64 encoding. Do not delete what you cannot read. Decode it first, with a decoder such as UnPHP, so you know what it does before you decide what to remove.",
+  },
+  {
+    icon: KeyRound,
+    title: "Activity log",
+    desc: "The activity log shows what happened before the hack: logins at odd hours, requests to plugin pages you never use, and files changed when nobody was working. Read it before you restore, because it often names the entry point.",
+  },
+  {
+    icon: Bug,
+    title: "Hidden code in your content",
+    desc: "Check the posts, pages and widgets themselves, not just the files. Hacked code hides as scripts or iframes tucked into content, and a file scan alone will not find it.",
+  },
+  {
+    icon: RefreshCw,
+    title: "A scheduled task that puts it back",
+    desc: "Ask the host to list the scheduled tasks on the server. Malware often plants a task that reinstalls it on a schedule, so a cleanup that misses the task gets hacked again the next day.",
+  },
+];
+
+// --- --- The numbers --- ---
+const STATS = [
+  {
+    icon: Bug,
+    title: "Most new holes are in plugins",
+    desc: "Of 11,334 new WordPress vulnerabilities counted in 2025, 91% were in plugins, while WordPress core had only 6, all low priority. Keeping plugins updated and deleting the ones you do not use closes most of the doors. Source: Patchstack's 2025 count.",
+  },
+  {
+    icon: Lock,
+    title: "Nearly half of hacked sites had a backdoor",
+    desc: "About half of hacked WordPress sites had at least one backdoor left behind, so the attacker could walk back in after the cleanup. That is why finding the entry point matters more than deleting the visible spam. Source: Sucuri's cleanup data.",
+  },
+  {
+    icon: ShieldAlert,
+    title: "Serious holes get used within a day",
+    desc: "About half of high-impact vulnerabilities were exploited within 24 hours, and the typical time to the first exploit was five hours. Nearly half had no fix at all when they were disclosed, so updates are not a chore to postpone. Source: Patchstack's 2025 count.",
+  },
+];
+
+const CHECKS = [
+  {
+    icon: ShieldCheck,
+    title: "VirusTotal",
+    desc: "Paste the site address into VirusTotal and it checks the URL against many security scanners at once. If several scanners still flag the site after your cleanup, something is still there.",
+  },
+  {
+    icon: Search,
+    title: "URLScan",
+    desc: "URLScan loads the site in a real browser and records every request it makes. A hacked site often calls out to a strange domain, and that request shows up here even when the page looks clean.",
+  },
+  {
+    icon: Globe,
+    title: "WebPageTest",
+    desc: "WebPageTest loads the page and shows everything it pulls in, scripts, images and redirects. Use it to confirm the homepage and the checkout load only what they should, with no hidden third party code.",
   },
 ];
 
@@ -228,13 +324,28 @@ const GOOGLE = [
     title: "Do not skip the review",
     desc: "If you skip the review request, the warning can sit there for weeks even on a clean site. Visitors keep seeing it, and clicks keep dropping, long after the hack is gone.",
   },
+  {
+    icon: Search,
+    title: "Check the Safe Browsing status",
+    desc: "Check the site on Google's Safe Browsing status page, so you know whether Chrome still flags it before you tell visitors it is fixed. The red Chrome warning lifts only after Google's review passes, and some visitors keep seeing a cached warning for a short while after that.",
+  },
+  {
+    icon: Search,
+    title: "Clean the spam pages first",
+    desc: "Spam pages the hack created must return a 404 or a 410, not a live page. Fix every URL in the Security Issues report before you ask Google for a review, because asking too early can slow the next review down and mark the site as a repeat offender.",
+  },
+  {
+    icon: Globe,
+    title: "Check your email reputation",
+    desc: "If the site sends mail, orders or password resets, check whether the domain is on an email blocklist and ask for removal. A hacked site that sent spam can keep landing in spam folders long after the site itself is clean.",
+  },
 ];
 
 const HARDEN = [
   {
     icon: KeyRound,
     title: "Strong passwords and 2FA",
-    desc: "Every admin gets a long unique password and two-factor login. Most hacks start with a weak or reused password, and 2FA stops the stolen ones from working.",
+    desc: "Every admin gets a long unique password and two-factor login. Most hacks start with a weak or reused password, and 2FA stops the stolen ones from working. Delete any saved SFTP and SSH credentials you do not recognise, and remove admin SSH keys that are not yours, because a stolen key logs in without a password.",
   },
   {
     icon: RefreshCw,
@@ -249,7 +360,17 @@ const HARDEN = [
   {
     icon: DatabaseBackup,
     title: "Backups off the server",
-    desc: "Automated backups stored away from the site, so a hack cannot take the backup with it. Test a restore once, so you know the backup actually works when you need it.",
+    desc: "Automated backups stored away from the site, so a hack cannot take the backup with it. Keep three copies: the live site, a backup on different storage, and one off the server entirely. Test a restore once, so you know the backup actually works when you need it.",
+  },
+  {
+    icon: Lock,
+    title: "Least privilege, everywhere",
+    desc: "Give the database user only the permissions it needs, replace abandoned plugins instead of leaving them, and test updates on a staging copy before they go live. The fewer doors with full access, the smaller the damage when one opens.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Watch it after the fix",
+    desc: "Keep watching once the site is back: a weekly scan, alerts for changed files and new logins, the Security Issues report in Search Console, and an uptime check. A hack caught in the first day costs far less than one found a month later.",
   },
 ];
 
@@ -268,6 +389,30 @@ const PICKS = [
   },
 ];
 
+// --- --- Data: the free path --- ---
+const DIY_FREE = [
+  {
+    icon: ShieldCheck,
+    title: "Scan it free first",
+    desc: "Run the free Wordfence scan and the free Sucuri SiteCheck before you pay anyone. Both tell you whether the site is still flagged and roughly what is infected, and that is enough to decide the next step.",
+  },
+  {
+    icon: DatabaseBackup,
+    title: "Restore the clean backup",
+    desc: "On cheap shared hosting, the cleanest free fix is a backup from before the hack, restored from the hosting panel. No backup means cleaning in place, and that is where the malware removal guide comes in, not a paid service.",
+  },
+  {
+    icon: Phone,
+    title: "Ask the host first",
+    desc: "Ask your host what they will do for free. Many shared hosts restore a backup, isolate the account or run a scan if you ask, because a hacked site on their server is their problem too. Ask before you pay a cleanup service.",
+  },
+  {
+    icon: Wrench,
+    title: "Do the free hardening",
+    desc: "Updates, strong passwords with two-factor login, deleting unused plugins and themes, and a free backup plugin cost nothing. Do those before you spend money, because they close the same doors the paid tools do.",
+  },
+];
+
 const GUIDE_FAQS = [
   {
     q: "How long does it take to recover a hacked WordPress site?",
@@ -275,7 +420,7 @@ const GUIDE_FAQS = [
   },
   {
     q: "Should I restore from a backup or clean the hacked site?",
-    a: "Restore from a backup made before the hack if you have one. It is faster and cleaner than picking malware out file by file. Clean in place when there is no clean backup. Either way, find and close the entry point first, or the attacker comes straight back in.",
+    a: "Restore from a backup made before the hack if you have one. It is faster and cleaner than picking malware out file by file. Clean in place when there is no clean backup. A mix works too: restore the files from the backup, then clean the database by hand if the backup is older than the hack. Either way, find and close the entry point first, or the attacker comes straight back in.",
   },
   {
     q: "Will Google remove the hacked warning after I fix it?",
@@ -287,7 +432,7 @@ const GUIDE_FAQS = [
   },
   {
     q: "How do I stop my WordPress site getting hacked again?",
-    a: "Most hacks come through the same doors: an outdated plugin, a weak admin password, or a nulled theme. Keep WordPress, themes and plugins updated, use a strong password with two-factor login, delete what you do not use, put a firewall in front of the site, and keep automated backups off the server.",
+    a: "Most hacks come through the same doors: an outdated plugin, a weak admin password, or a nulled theme. Keep WordPress, themes and plugins updated, use a strong password with two-factor login, delete what you do not use, put a firewall in front of the site, and keep automated backups off the server. Also delete saved SFTP and SSH credentials you do not recognise, and remove any admin SSH keys that are not yours.",
   },
 ];
 
@@ -420,6 +565,118 @@ export default function RecoverHackedWordPressSitePage() {
           </div>
         </section>
 
+        {/* -- Find how they got in -- */}
+        <section className="relative pb-24 pt-8">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
+              FORENSICS
+            </p>
+            <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
+              Find How They Got In
+            </h2>
+            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
+              Step one of the recovery is finding the entry point, and
+              that takes more than a scan. These are the checks that tell
+              you how the attacker got in, so the fix closes the real
+              door.
+            </p>
+            <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">
+              {DIAGNOSE.map((item) => (
+                <div
+                  key={item.title}
+                  className="group relative h-full overflow-hidden rounded-2xl border border-black/10 bg-black/[0.04] p-5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#F97316]/60 hover:shadow-[0_0_25px_rgba(249,115,22,0.25)] dark:border-white/10 dark:bg-white/[0.04] active:-translate-y-1 active:border-[#F97316]/60"
+                >
+                  <div className="flex items-center gap-4">
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#F97316]/30 bg-[#F97316]/10 text-[#F97316] transition-transform duration-300 group-hover:scale-110">
+                      <item.icon className="h-6 w-6" />
+                    </div>
+                    <p className="text-base font-medium text-[var(--text-primary)]">
+                      {item.title}
+                    </p>
+                  </div>
+                  <p className="mt-4 text-sm text-black/60 dark:text-white/60">
+                    {item.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* -- The numbers -- */}
+        <section className="relative pb-24 pt-8">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
+              THE NUMBERS
+            </p>
+            <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
+              Why It Happened So Fast
+            </h2>
+            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
+              A hacked site is rarely bad luck. The numbers behind
+              WordPress hacks explain why updates and plugin hygiene matter
+              more than any single tool.
+            </p>
+            <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {STATS.map((item) => (
+                <div
+                  key={item.title}
+                  className="group relative h-full overflow-hidden rounded-2xl border border-black/10 bg-black/[0.04] p-5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#F97316]/60 hover:shadow-[0_0_25px_rgba(249,115,22,0.25)] dark:border-white/10 dark:bg-white/[0.04] active:-translate-y-1 active:border-[#F97316]/60"
+                >
+                  <div className="flex items-center gap-4">
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#F97316]/30 bg-[#F97316]/10 text-[#F97316] transition-transform duration-300 group-hover:scale-110">
+                      <item.icon className="h-6 w-6" />
+                    </div>
+                    <p className="text-base font-medium text-[var(--text-primary)]">
+                      {item.title}
+                    </p>
+                  </div>
+                  <p className="mt-4 text-sm text-black/60 dark:text-white/60">
+                    {item.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* -- Check it from the outside -- */}
+        <section className="relative pb-24 pt-8">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
+              EXTERNAL CHECKS
+            </p>
+            <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
+              Check It from the Outside
+            </h2>
+            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
+              Your own dashboard can lie to you, because hacked code often
+              hides from logged in admins. Check the site the way the rest
+              of the internet sees it, with these three free tools.
+            </p>
+            <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {CHECKS.map((item) => (
+                <div
+                  key={item.title}
+                  className="group relative h-full overflow-hidden rounded-2xl border border-black/10 bg-black/[0.04] p-5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#F97316]/60 hover:shadow-[0_0_25px_rgba(249,115,22,0.25)] dark:border-white/10 dark:bg-white/[0.04] active:-translate-y-1 active:border-[#F97316]/60"
+                >
+                  <div className="flex items-center gap-4">
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#F97316]/30 bg-[#F97316]/10 text-[#F97316] transition-transform duration-300 group-hover:scale-110">
+                      <item.icon className="h-6 w-6" />
+                    </div>
+                    <p className="text-base font-medium text-[var(--text-primary)]">
+                      {item.title}
+                    </p>
+                  </div>
+                  <p className="mt-4 text-sm text-black/60 dark:text-white/60">
+                    {item.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* -- The recovery -- */}
         <section className="relative pb-24 pt-8">
           <div className="mx-auto max-w-6xl px-6">
@@ -448,7 +705,8 @@ export default function RecoverHackedWordPressSitePage() {
                   Whichever route you take, do not skip step one. If you
                   restore or clean without closing the entry point, the
                   attacker comes straight back in, and the second hack is
-                  usually worse than the first.
+                  usually worse than the first. The checks above walk
+                  through how to find it.
                 </p>
               </div>
               <div className="overflow-hidden rounded-2xl border border-black/10 bg-black/[0.04] backdrop-blur-xl dark:border-white/10 dark:bg-white/[0.04]">
@@ -608,6 +866,43 @@ export default function RecoverHackedWordPressSitePage() {
                   </a>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* -- The free path -- */}
+        <section className="relative pb-24 pt-8">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
+              NO BUDGET
+            </p>
+            <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
+              No Budget? The Free Path
+            </h2>
+            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
+              A hacked site on cheap shared hosting, with no money for a
+              cleanup service, is the case no top guide answers directly.
+              Here is the free path, in order.
+            </p>
+            <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">
+              {DIY_FREE.map((item) => (
+                <div
+                  key={item.title}
+                  className="group relative h-full overflow-hidden rounded-2xl border border-black/10 bg-black/[0.04] p-5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#6E73BE]/60 hover:shadow-[0_0_25px_rgba(110,115,190,0.25)] dark:border-white/10 dark:bg-white/[0.04] active:-translate-y-1 active:border-[#6E73BE]/60"
+                >
+                  <div className="flex items-center gap-4">
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#6E73BE]/30 bg-[#6E73BE]/10 text-[#6E73BE] transition-transform duration-300 group-hover:scale-110">
+                      <item.icon className="h-6 w-6" />
+                    </div>
+                    <p className="text-base font-medium text-[var(--text-primary)]">
+                      {item.title}
+                    </p>
+                  </div>
+                  <p className="mt-4 text-sm text-black/60 dark:text-white/60">
+                    {item.desc}
+                  </p>
+                </div>
+              ))}
             </div>
           </div>
         </section>

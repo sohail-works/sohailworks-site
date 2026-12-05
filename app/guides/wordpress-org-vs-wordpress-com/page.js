@@ -235,8 +235,21 @@ export default function WordPressOrgVsWordPressComPage() {
                 a split. WordPress.org and WordPress.com look the same and
                 share the same name, yet they are two different products.
                 One you own, one you rent. Pick the wrong one and you can
-                hit a wall the day you want bookings, custom design or
-                better Google rankings.
+                hit a wall the day you want bookings,{" "}
+                <a
+                  href="/guides/figma-to-wordpress"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  custom design
+                </a>{" "}
+                or{" "}
+                <a
+                  href="/guides/wordpress-local-seo"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  better Google rankings
+                </a>
+                .
               </p>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 This guide explains the difference in plain words. It is

@@ -242,8 +242,14 @@ export default function HowMuchDoesItCostToBuildAnMvpPage() {
                 How Much Does It Cost to Build an MVP?
               </h1>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
-                An MVP, a minimum viable product, is the smallest version of
-                your app that real customers can actually use. Not a demo,
+                An MVP, a minimum viable product, is the smallest version of{" "}
+                <a
+                  href="/guides/custom-web-app-vs-wordpress"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  your app
+                </a>{" "}
+                that real customers can actually use. Not a demo,
                 not a slide deck, a working product with the one or two
                 features that matter most. The cost question has no single
                 number, because an MVP can be a simple booking tool or a

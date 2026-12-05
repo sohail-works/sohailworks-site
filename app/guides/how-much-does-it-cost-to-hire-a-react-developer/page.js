@@ -236,8 +236,14 @@ export default function HowMuchDoesItCostToHireAReactDeveloperPage() {
                 How Much Does It Cost to Hire a React Developer?
               </h1>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
-                There is no single price for hiring a React developer,
-                because the price is not for the developer. It is for the
+                There is no single price for{" "}
+                <a
+                  href="/guides/react-developer-for-hire"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  hiring a React developer
+                </a>
+                , because the price is not for the developer. It is for the
                 work. A simple business website, a booking flow and a full
                 customer portal are three different jobs, even though the
                 same skill builds all three. A developer in another country,

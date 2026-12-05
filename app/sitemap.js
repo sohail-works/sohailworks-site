@@ -13,6 +13,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: "https://www.sohailworks.com/crm-consultant",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: "https://www.sohailworks.com/wordpress-development-services",
       lastModified: new Date(),
       changeFrequency: "monthly",

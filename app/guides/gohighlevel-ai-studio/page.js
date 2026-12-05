@@ -385,7 +385,13 @@ export default function GoHighLevelAiStudioPage() {
               </p>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 Short answer: AI Studio is the prompt to page builder
-                inside GoHighLevel. It is free for agency users, subject
+                inside{" "}
+                <a
+                  href="/guides/what-is-gohighlevel"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  GoHighLevel
+                </a>. It is free for agency users, subject
                 to fair use, and sub-account users pay per use or through
                 an AI Employee plan. The setup is six steps, and the form
                 to CRM connection is the one most people skip.

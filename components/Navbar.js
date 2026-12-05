@@ -14,6 +14,7 @@ export default function Navbar() {
       href: "/#services",
       children: [
         { label: "GoHighLevel Expert", href: "/gohighlevel-expert" },
+        { label: "CRM Consultant", href: "/crm-consultant" },
         { label: "WordPress Development", href: "/wordpress-development-services" },
         { label: "Web App Development", href: "/web-app-development-services" },
       ],
@@ -26,6 +27,7 @@ export default function Navbar() {
 
   const servicePages = [
     "/gohighlevel-expert",
+    "/crm-consultant",
     "/wordpress-development-services",
     "/web-app-development-services",
   ];

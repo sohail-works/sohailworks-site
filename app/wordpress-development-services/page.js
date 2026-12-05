@@ -412,7 +412,13 @@ export default function WordPressDevelopmentServicesPage() {
               <p className="mx-auto max-w-[600px] text-base text-[var(--text-secondary)] md:mx-0 md:text-lg">
                 WordPress development services build and manage your WordPress
                 website so it works for your business: custom design,
-                WooCommerce stores, speed, security and ongoing care. I build
+                WooCommerce stores,{" "}
+                <a
+                  href="https://www.sohailworks.com/guides/wordpress-speed-optimization"
+                  className="font-medium text-[var(--primary)] underline decoration-[var(--primary)]/40 underline-offset-4 transition-colors hover:text-[var(--primary-hover)] hover:decoration-[var(--primary)]"
+                >
+                  speed
+                </a>, security and ongoing care. I build
                 fast WordPress websites for small businesses in the US and UK,
                 from the first page to launch and beyond, so your website
                 brings in calls, bookings and sales instead of sitting there.
@@ -534,8 +540,14 @@ export default function WordPressDevelopmentServicesPage() {
                   Online Stores
                 </h3>
                 <p className="mt-2 text-[var(--text-secondary)]">
-                  Online stores need checkout that just works. I build
-                  WooCommerce stores with products, payments and delivery
+                  Online stores need checkout that just works. I build{" "}
+                  <a
+                    href="https://www.sohailworks.com/guides/woocommerce-website-development"
+                    className="font-medium text-[var(--primary)] underline decoration-[var(--primary)]/40 underline-offset-4 transition-colors hover:text-[var(--primary-hover)] hover:decoration-[var(--primary)]"
+                  >
+                    WooCommerce stores
+                  </a>{" "}
+                  with products, payments and delivery
                   options, plus the extras your shop needs, like product
                   add-ons and discounts. Your store stays fast and secure while
                   you focus on selling.

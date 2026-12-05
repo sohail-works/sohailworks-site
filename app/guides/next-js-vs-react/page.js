@@ -232,8 +232,22 @@ export default function NextJsVsReactPage() {
               </h1>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 If you are planning a website or a web app, you will hear two
-                names again and again: React and Next.js. They sound like
-                rivals, but they are not. Next.js is built on top of React,
+                names again and again:{" "}
+                <a
+                  href="/guides/react-developer-for-hire"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  React
+                </a>{" "}
+                and{" "}
+                <a
+                  href="/guides/next-js-website-development"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  Next.js
+                </a>
+                . They sound like rivals, but they are not. Next.js is built
+                on top of React,
                 and the real question is not which one is better. The real
                 question is which one fits your business, your budget and
                 your customers.

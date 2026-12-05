@@ -248,7 +248,13 @@ export default function CustomWebAppVsWordPressPage() {
                 Custom Web App or WordPress: Which Does Your Business Need?
               </h1>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
-                WordPress is the right answer for most business websites, and
+                <a
+                  href="/guides/wordpress-or-gohighlevel"
+                  className="font-medium text-[var(--primary)] underline"
+                >
+                  WordPress
+                </a>{" "}
+                is the right answer for most business websites, and
                 that is fine. A custom web app earns its keep only when
                 WordPress cannot do the job: custom workflows, dashboards and
                 customer portals that match how your business actually works.

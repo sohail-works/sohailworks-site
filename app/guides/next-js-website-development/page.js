@@ -144,7 +144,22 @@ const BASICS = [
   {
     icon: Atom,
     title: "What Next.js actually is",
-    desc: "Next.js is a framework for building websites and web apps, built on top of React. React handles what your customers see and tap on. Next.js adds the rest: fast page loading, pages Google can read easily, image handling and hosting that scales. It is the full package, not just the front end, and that is why businesses pick it.",
+    desc: (
+      <>
+        Next.js is a framework for building websites and web apps, built on
+        top of{" "}
+        <a
+          href="/guides/next-js-vs-react"
+          className="font-medium text-[var(--primary)] underline"
+        >
+          React
+        </a>
+        . React handles what your customers see and tap on. Next.js adds the
+        rest: fast page loading, pages Google can read easily, image handling
+        and hosting that scales. It is the full package, not just the front
+        end, and that is why businesses pick it.
+      </>
+    ),
   },
   {
     icon: Layers,
@@ -186,7 +201,22 @@ const FIT = [
   {
     icon: Globe,
     title: "Pick WordPress when",
-    desc: "You want to edit every page yourself, run a blog with new posts every week, or sell online with WooCommerce. WordPress is easier to manage day to day, and its plugin library covers almost anything. If hands-on control matters more than raw speed, WordPress is the better fit. Both can rank well when built properly.",
+    desc: (
+      <>
+        You want to edit every page yourself, run a blog with new posts every
+        week, or sell online with{" "}
+        <a
+          href="/guides/woocommerce-website-development"
+          className="font-medium text-[var(--primary)] underline"
+        >
+          WooCommerce
+        </a>
+        . WordPress is easier to manage day to day, and its plugin library
+        covers almost anything. If hands-on control matters more than raw
+        speed, WordPress is the better fit. Both can rank well when built
+        properly.
+      </>
+    ),
     point: "Best for: blogs, WooCommerce stores and hands-on editing.",
   },
 ];
