@@ -1,6 +1,7 @@
 // ─── Blog listing ───
 import dynamic from "next/dynamic";
 import GuideAuthor from "@/components/GuideAuthor";
+import BlogFilterGrid from "@/components/BlogFilterGrid";
 import { getAllBlogPosts, recommendedBlogItems } from "@/lib/blog-posts";
 
 const Footer = dynamic(() => import("@/components/Footer"));
@@ -71,6 +72,7 @@ export default function BlogPage() {
       image: post.image,
       imageAlt: post.imageAlt,
       category: post.category,
+      filterCategory: post.filterCategory,
       date: post.datePublished,
       readingTime: post.readingTime,
     })),
@@ -89,6 +91,7 @@ export default function BlogPage() {
       image: post.image,
       imageAlt: post.imageAlt,
       category: post.category,
+      filterCategory: post.filterCategory,
       date: post.datePublished,
       readingTime: post.readingTime,
     })),
@@ -137,7 +140,7 @@ export default function BlogPage() {
                 {featured.category}
               </p>
               <h2 className="mt-3 font-display text-3xl font-bold text-[var(--text-primary)]">
-                <a href={`/blog/${featured.slug}`}>{featured.title}</a>
+                <a href={`/blog/${featured.slug}`} className="transition-colors hover:text-[#F97316]">{featured.title}</a>
               </h2>
               <p className="mt-2 text-sm text-[var(--text-muted)]">
                 {featured.datePublished} · {featured.readingTime}
@@ -151,7 +154,7 @@ export default function BlogPage() {
                     {item.category}
                   </p>
                   <h3 className="mt-2 font-display text-xl font-bold leading-snug text-[var(--text-primary)]">
-                    <a href={item.href}>{item.title}</a>
+                    <a href={item.href} className="transition-colors hover:text-[#F97316]">{item.title}</a>
                   </h3>
                   <p className="mt-1 text-sm text-[var(--text-muted)]">
                     {item.date} · {item.readingTime}
@@ -162,55 +165,7 @@ export default function BlogPage() {
           </section>
         )}
 
-        <section className="mt-20">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <h2 className="font-display text-4xl font-bold text-[var(--text-primary)]">
-              Read all insights
-            </h2>
-            <div className="flex flex-wrap gap-2">
-              {["All", "GoHighLevel", "WordPress", "AI Automation"].map(
-                (label, index) => (
-                  <span
-                    key={label}
-                    className={`rounded-full px-4 py-2 text-sm font-medium ${
-                      index === 0
-                        ? "bg-[var(--text-primary)] text-[var(--bg-base)]"
-                        : "border border-[var(--border-subtle)] text-[var(--text-secondary)]"
-                    }`}
-                  >
-                    {label}
-                  </span>
-                )
-              )}
-            </div>
-          </div>
-
-          <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {allItems.map((item) => (
-              <article key={item.href}>
-                <a href={item.href}>
-                  <img
-                    src={item.image}
-                    alt={item.imageAlt}
-                    className="aspect-[16/10] w-full rounded-3xl object-cover"
-                  />
-                </a>
-                <p className="mt-5 inline-block rounded-full bg-[#F97316]/15 px-3 py-1 text-xs font-medium text-[#F97316]">
-                  {item.category}
-                </p>
-                <h3 className="mt-3 font-display text-2xl font-bold leading-snug text-[var(--text-primary)]">
-                  <a href={item.href}>{item.title}</a>
-                </h3>
-                <p className="mt-2 text-[var(--text-secondary)]">
-                  {item.description}
-                </p>
-                <p className="mt-2 text-sm text-[var(--text-muted)]">
-                  {item.date} · {item.readingTime}
-                </p>
-              </article>
-            ))}
-          </div>
-        </section>
+        <BlogFilterGrid items={allItems} />
       </main>
       <Footer />
     </>

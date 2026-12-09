@@ -192,7 +192,7 @@ export default async function BlogPostPage({ params }) {
                   <li key={link.href}>
                     <a
                       href={link.href}
-                      className="font-medium text-[var(--primary)] underline"
+                      className="font-medium text-[var(--primary)] underline transition-colors hover:text-[#F97316]"
                     >
                       {link.label}
                     </a>

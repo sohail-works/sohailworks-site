@@ -18,13 +18,13 @@ export default function BlogSidebar() {
         </p>
         <a
           href="https://cal.com/sohail-qeijwg/book-a-call"
-          className="mt-5 block rounded-full bg-[#F97316] px-5 py-3 text-center font-medium text-white"
+          className="mt-5 block rounded-full bg-[#F97316] px-5 py-3 text-center font-medium text-white transition-colors hover:bg-[#6E73BE]"
         >
           Book a Free Call
         </a>
         <a
           href="https://wa.me/447512281222?text=Hi%20Sohail%2C%20I%20need%20help%20with%20my%20website%20or%20GoHighLevel%20system."
-          className="mt-3 block rounded-full border border-[var(--border-subtle)] px-5 py-3 text-center font-medium text-[var(--text-primary)]"
+          className="mt-3 block rounded-full border border-[var(--border-subtle)] px-5 py-3 text-center font-medium text-[var(--text-primary)] transition-colors hover:border-[#F97316] hover:bg-[#F97316] hover:text-white"
         >
           WhatsApp Me
         </a>
@@ -48,7 +48,7 @@ export default function BlogSidebar() {
               </a>
               <div>
                 <h3 className="font-medium leading-snug text-[var(--text-primary)]">
-                  <a href={item.href}>{item.title}</a>
+                  <a href={item.href} className="transition-colors hover:text-[#F97316]">{item.title}</a>
                 </h3>
                 <p className="mt-1 text-sm leading-relaxed text-[var(--text-secondary)]">
                   {item.description}

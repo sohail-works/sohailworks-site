@@ -190,7 +190,7 @@ export default function Navbar() {
               {darkMode ? <Moon size={20} /> : <Sun size={20} />}
             </button>
             <Link
-              href="#contact"
+              href="/#contact"
               className="hidden md:inline-flex rounded-lg bg-[var(--primary)] px-5 py-[12px] text-sm font-semibold text-white transition-colors hover:bg-[var(--primary-hover)]"
             >
               Get Quote
@@ -323,7 +323,7 @@ export default function Navbar() {
           </ul>
           <div className="px-6 pb-6">
             <Link
-              href="#contact"
+              href="/#contact"
               onClick={() => setOpen(false)}
               className="block rounded-xl bg-[var(--primary)] px-5 py-3 text-center text-sm font-semibold text-white transition-colors hover:bg-[var(--primary-hover)]"
             >
