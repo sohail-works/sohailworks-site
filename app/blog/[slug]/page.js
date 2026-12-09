@@ -3,6 +3,7 @@ import dynamic from "next/dynamic";
 import { notFound } from "next/navigation";
 import FaqAccordion from "@/components/FaqAccordion";
 import GuideAuthor from "@/components/GuideAuthor";
+import BlogSidebar from "@/components/BlogSidebar";
 import { blogPosts, getBlogPost } from "@/lib/blog-posts";
 
 const Footer = dynamic(() => import("@/components/Footer"));
@@ -120,7 +121,8 @@ export default async function BlogPostPage({ params }) {
       />
       <main className="m-10 mx-auto w-full lg:max-w-7xl">
         <article className="relative pb-16 pt-8">
-          <div className="mx-auto max-w-4xl px-6">
+          <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-[minmax(0,1fr)_340px]">
+            <div>
             <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
               BLOG / {post.category.toUpperCase()}
             </p>
@@ -185,6 +187,8 @@ export default async function BlogPostPage({ params }) {
                 ))}
               </ul>
             </section>
+            </div>
+            <BlogSidebar />
           </div>
         </article>
       </main>
