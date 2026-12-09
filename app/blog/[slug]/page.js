@@ -119,25 +119,38 @@ export default async function BlogPostPage({ params }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <main className="m-10 mx-auto w-full lg:max-w-7xl">
-        <article className="relative pb-16 pt-8">
-          <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-[minmax(0,1fr)_340px]">
+      <main className="mx-auto w-full max-w-7xl px-6 pb-20 pt-10">
+        <article>
+          <section className="mx-auto grid max-w-6xl items-center gap-10 text-center lg:grid-cols-2 lg:text-left">
             <div>
-            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
-              BLOG / {post.category.toUpperCase()}
-            </p>
-            <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-              {post.title}
-            </h1>
-            <GuideAuthor />
-            <p className="mt-4 text-sm text-[var(--text-muted)]">
-              Published {post.datePublished} · Updated {post.dateModified} ·{" "}
-              {post.readingTime}
-            </p>
-            <p className="mt-8 text-lg leading-relaxed text-[var(--text-secondary)]">
-              {post.answer}
-            </p>
+              <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
+                BLOG / {post.category.toUpperCase()}
+              </p>
+              <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
+                {post.title}
+              </h1>
+              <div className="mt-6 flex justify-center lg:justify-start">
+                <GuideAuthor />
+              </div>
+              <p className="mt-4 text-sm text-[var(--text-muted)]">
+                Published {post.datePublished} · Updated {post.dateModified} ·{" "}
+                {post.readingTime}
+              </p>
+              <p className="mt-6 text-lg leading-relaxed text-[var(--text-secondary)]">
+                {post.answer}
+              </p>
+            </div>
+            <div>
+              <img
+                src={post.image}
+                alt={post.imageAlt}
+                className="aspect-[16/11] w-full rounded-3xl object-cover"
+              />
+            </div>
+          </section>
 
+          <div className="mx-auto mt-16 grid max-w-6xl gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
+            <div>
             {post.sections.map((section) => (
               <section key={section.heading} className="mt-12">
                 <h2 className="font-display text-3xl font-bold text-[var(--text-primary)]">
