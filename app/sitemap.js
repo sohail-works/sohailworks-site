@@ -1,5 +1,23 @@
+import { blogPosts } from "@/lib/blog-posts";
+
 export default function sitemap() {
+  const blogEntries = [
+    {
+      url: "https://www.sohailworks.com/blog",
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    ...blogPosts.map((post) => ({
+      url: `https://www.sohailworks.com/blog/${post.slug}`,
+      lastModified: new Date(post.dateModified),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    })),
+  ];
+
   return [
+    ...blogEntries,
     {
       url: "https://www.sohailworks.com",
       lastModified: new Date(),

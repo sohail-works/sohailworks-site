@@ -22,6 +22,7 @@ export default function Navbar() {
     { label: "Portfolio", href: "/#portfolio" },
     { label: "About", href: "/#about" },
     {label: "Reviews", href: "/#reviews"},
+    { label: "Blog", href: "/blog" },
     { label: "Contact", href: "/#contact" },
   ];
 

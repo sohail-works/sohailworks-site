@@ -9,6 +9,11 @@
 - [WordPress Development Services](https://www.sohailworks.com/wordpress-development-services): Custom WordPress websites, Elementor and Elementor Pro, WooCommerce development, custom themes, performance and responsive optimisation.
 - [Web App Development Services](https://www.sohailworks.com/web-app-development-services): React.js development, Next.js websites and applications, responsive UI, reusable components, API integration.
 
+## Blog
+
+- [SohailWorks Blog](https://www.sohailworks.com/blog): Practical GoHighLevel, WordPress and AI automation notes for US and UK small businesses.
+- [SohailWorks Blog: GoHighLevel, WordPress and AI Automation Notes](https://www.sohailworks.com/blog/sohailworks-blog-gohighlevel-wordpress-ai-automation): What the blog will cover, how posts differ from guides, and where to start.
+
 ## Guides
 
 - [How to Hire a GoHighLevel Expert: A Checklist](https://www.sohailworks.com/guides/how-to-hire-a-gohighlevel-expert): Five questions to ask before hiring a GoHighLevel expert, what a good answer sounds like, and five red flags.
