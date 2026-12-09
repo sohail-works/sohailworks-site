@@ -26,6 +26,9 @@ const jetbrains = localFont({
 });
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   metadataBase: new URL("https://www.sohailworks.com"),
   title: "SohailWorks | GoHighLevel Expert, WordPress & Next.js Developer",
   description: "GoHighLevel expert for US & UK small businesses: GHL funnels, automation & CRM, plus WordPress sites and Next.js apps. 5+ years, 100+ orders. Get a quote.",
@@ -59,21 +62,39 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": "https://www.sohailworks.com/#sohail-ashraf",
     name: "Sohail Ashraf",
     alternateName: "SohailWorks",
-    jobTitle: "GoHighLevel Expert",
-    knowsAbout: ["GoHighLevel", "WordPress", "React", "Next.js"],
+    jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+    description:
+      "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+    image: "https://www.sohailworks.com/images/profile.webp",
+    email: "sohail@sohailworks.com",
+    telephone: "+44 7512 281222",
+    knowsAbout: ["GoHighLevel", "WordPress", "React", "Next.js", "CRM automation"],
     areaServed: ["US", "GB"],
     url: "https://www.sohailworks.com",
+    worksFor: { "@id": "https://www.sohailworks.com/#organization" },
+    sameAs: [
+      "https://www.linkedin.com/in/sohailworksdotcom",
+      "https://github.com/sohail-works",
+      "https://www.fiverr.com/sohailr20",
+      "https://www.crunchbase.com/organization/sohailworks",
+      "https://www.skool.com/@muhammad-sohail-ashraf-3315",
+      "https://www.peopleperhour.com/freelancer/muhammad-sohail_ashraf-gohighlevel-expert-wordpress-react-zvaynvmq",
+      "https://foursquare.com/v/sohailworks/6b127dbc4ee8534962d81764",
+    ],
   },
   {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://www.sohailworks.com/#organization",
     name: "SohailWorks",
     url: "https://www.sohailworks.com",
-    logo: "https://www.sohailworks.com/icon.png",
+    logo: "https://www.sohailworks.com/images/logo.svg",
     description:
-      "GoHighLevel expert for US & UK small businesses: GHL funnels, automation & CRM, plus WordPress websites and React/Next.js apps.",
+      "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+    founder: { "@id": "https://www.sohailworks.com/#sohail-ashraf" },
     email: "sohail@sohailworks.com",
     telephone: "+44 7512 281222",
     address: {
@@ -87,6 +108,10 @@ const jsonLd = [
       "https://www.linkedin.com/in/sohailworksdotcom",
       "https://github.com/sohail-works",
       "https://www.fiverr.com/sohailr20",
+      "https://www.crunchbase.com/organization/sohailworks",
+      "https://www.skool.com/@muhammad-sohail-ashraf-3315",
+      "https://www.peopleperhour.com/freelancer/muhammad-sohail_ashraf-gohighlevel-expert-wordpress-react-zvaynvmq",
+      "https://foursquare.com/v/sohailworks/6b127dbc4ee8534962d81764",
     ],
     contactPoint: {
       "@type": "ContactPoint",
@@ -99,10 +124,12 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
+    "@id": "https://www.sohailworks.com/#professional-service",
     name: "SohailWorks",
     url: "https://www.sohailworks.com",
     description:
-      "GoHighLevel expert for US & UK small businesses: GHL funnels, automation & CRM, plus WordPress websites and React/Next.js apps.",
+      "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+    founder: { "@id": "https://www.sohailworks.com/#sohail-ashraf" },
     email: "sohail@sohailworks.com",
     telephone: "+44 7512 281222",
     address: {
@@ -120,6 +147,10 @@ const jsonLd = [
       "https://www.linkedin.com/in/sohailworksdotcom",
       "https://github.com/sohail-works",
       "https://www.fiverr.com/sohailr20",
+      "https://www.crunchbase.com/organization/sohailworks",
+      "https://www.skool.com/@muhammad-sohail-ashraf-3315",
+      "https://www.peopleperhour.com/freelancer/muhammad-sohail_ashraf-gohighlevel-expert-wordpress-react-zvaynvmq",
+      "https://foursquare.com/v/sohailworks/6b127dbc4ee8534962d81764",
     ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
@@ -131,6 +162,14 @@ const jsonLd = [
             "@type": "Service",
             name: "GoHighLevel Expert Services",
             url: "https://www.sohailworks.com/gohighlevel-expert",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "CRM Consultant",
+            url: "https://www.sohailworks.com/crm-consultant",
           },
         },
         {

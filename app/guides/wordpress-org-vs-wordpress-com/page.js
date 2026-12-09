@@ -6,6 +6,7 @@
 import dynamic from "next/dynamic";
 import { WordpressOrgVsComVisual } from "@/components/WordpressOrgVsComVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   KeyRound,
   Cloud,
@@ -18,6 +19,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title:
     "WordPress.org vs WordPress.com: Which One Is Right for You?",
   description:
@@ -53,13 +57,25 @@ const jsonLd = [
       "WordPress.org vs WordPress.com, explained in plain words. One you own, one you rent. See the real differences in cost, control and SEO for US and UK small businesses.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/wordpress-org-vs-wordpress-com",
@@ -230,6 +246,7 @@ export default function WordPressOrgVsWordPressComPage() {
                 WordPress.org vs WordPress.com: Which One Is Right for Your
                 Business?
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 WordPress powers a huge share of the web, but the name hides
                 a split. WordPress.org and WordPress.com look the same and

@@ -6,6 +6,7 @@
 import dynamic from "next/dynamic";
 import { HackedWordPressRecoveryVisual } from "@/components/HackedWordPressRecoveryVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   ShieldAlert,
   Search,
@@ -24,6 +25,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title: "How to Recover a Hacked WordPress Site in 2026: Step-by-Step Guide",
   description:
     "How to recover a hacked WordPress site in 2026: lock it down, restore it clean, reset every password, clear the Google warning, then harden it.",
@@ -56,13 +60,25 @@ const jsonLd = [
       "How to recover a hacked WordPress site in 2026: lock it down, restore it clean, reset every password, clear the Google warning, then harden it.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/how-to-recover-a-hacked-wordpress-site",
@@ -454,6 +470,7 @@ export default function RecoverHackedWordPressSitePage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 How to Recover a Hacked WordPress Site
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 Your WordPress site is hacked. That is a bad morning, but
                 it is not the end of the site. A hacked site can be

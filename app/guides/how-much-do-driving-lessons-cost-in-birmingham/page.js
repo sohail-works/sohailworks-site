@@ -6,6 +6,7 @@
 import dynamic from "next/dynamic";
 import { DrivingLessonsCostVisual } from "@/components/DrivingLessonsCostVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   Wallet,
   Clock,
@@ -22,6 +23,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title: "How Much Do Driving Lessons Cost in Birmingham?",
   description:
     "Driving lessons in Birmingham cost £32 to £40 an hour for manual and £35 to £40 for automatic. Passing costs about £1,780 manual or £1,870 automatic, tests included. Prices checked December 2026.",
@@ -54,13 +58,25 @@ const jsonLd = [
       "Driving lessons in Birmingham cost £32 to £40 an hour for manual and £35 to £40 for automatic. Passing costs about £1,780 manual or £1,870 automatic, tests included. Prices checked December 2026.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/how-much-do-driving-lessons-cost-in-birmingham",
@@ -285,6 +301,7 @@ export default function DrivingLessonsCostBirminghamPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 How Much Do Driving Lessons Cost in Birmingham?
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 Driving lessons in Birmingham cost £32 to £40 an hour for
                 a manual car and £35 to £40 for an automatic. Most schools

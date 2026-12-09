@@ -7,6 +7,7 @@
 import dynamic from "next/dynamic";
 import { WooCommerceDevVisual } from "@/components/WooCommerceDevVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   ShoppingCart,
   Store,
@@ -27,6 +28,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title:
     "WooCommerce Website Development 2026: Build a Store That Sells",
   description:
@@ -62,13 +66,25 @@ const jsonLd = [
       "WooCommerce website development in 2026: store setup step by step, products, payments and checkout, DIY or agency, and what hiring costs.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/woocommerce-website-development",
@@ -376,6 +392,7 @@ export default function WooCommerceWebsiteDevelopmentPage() {
                 WooCommerce Website Development: How to Build an Online
                 Store That Sells
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A shop website is not a brochure with a buy button. It is a
                 machine that takes money, and every part of it has to work:

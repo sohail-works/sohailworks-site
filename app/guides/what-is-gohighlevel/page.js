@@ -6,6 +6,7 @@
 import dynamic from "next/dynamic";
 import { WhatIsGoHighLevelVisual } from "@/components/WhatIsGoHighLevelVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   Users,
   Globe,
@@ -23,6 +24,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title: "What Is GoHighLevel? A Plain Guide for Local Businesses",
   description:
     "What is GoHighLevel? A plain guide: an all-in-one CRM and marketing platform with funnels, bookings, missed-call text-back and follow-up in one place.",
@@ -54,13 +58,25 @@ const jsonLd = [
       "What is GoHighLevel? A plain guide: an all-in-one CRM and marketing platform with funnels, bookings, missed-call text-back and follow-up in one place.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/what-is-gohighlevel",
@@ -333,6 +349,7 @@ export default function WhatIsGoHighLevelPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 What Is GoHighLevel? A Plain Guide for Local Businesses
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 GoHighLevel is an all-in-one CRM and marketing platform for
                 agencies and local businesses. It puts the tools a business

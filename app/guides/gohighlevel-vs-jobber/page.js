@@ -6,6 +6,7 @@
 import dynamic from "next/dynamic";
 import { GHLvsJobberVisual } from "@/components/GHLvsJobberVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   Scale,
   Phone,
@@ -19,6 +20,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title: "GoHighLevel vs Jobber and Housecall Pro | SohailWorks",
   description:
     "Jobber and Housecall Pro are built for scheduling and invoicing. GoHighLevel is built for everything around the job. When to use each, and when to run both together.",
@@ -50,13 +54,25 @@ const jsonLd = [
       "Jobber and Housecall Pro are built for scheduling and invoicing. GoHighLevel is built for everything around the job. When to use each, and when to run both together.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/gohighlevel-vs-jobber",
@@ -257,6 +273,7 @@ export default function GoHighLevelVsJobberPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 GoHighLevel vs Jobber and Housecall Pro
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 This is not a fight between two tools. Jobber and Housecall
                 Pro are built for scheduling and invoicing, the job itself.

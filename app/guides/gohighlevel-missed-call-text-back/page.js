@@ -6,6 +6,7 @@
 import dynamic from "next/dynamic";
 import { MissedCallTextBackVisual } from "@/components/MissedCallTextBackVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   Phone,
   ShieldCheck,
@@ -19,6 +20,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title: "GoHighLevel Missed-Call Text-Back: How to Set It Up | SohailWorks",
   description:
     "A missed call should get a text back in under a minute. The 5 steps to set up GoHighLevel missed-call text-back, what can go wrong, and how to test it.",
@@ -51,13 +55,25 @@ const jsonLd = [
       "A missed call should get a text back in under a minute. The 5 steps to set up GoHighLevel missed-call text-back, what can go wrong, and how to test it.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/gohighlevel-missed-call-text-back",
@@ -260,6 +276,7 @@ export default function GoHighLevelMissedCallTextBackPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 GoHighLevel Missed-Call Text-Back: How to Set It Up
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 Missed-call text-back is simple: when someone calls and you
                 miss it,{" "}

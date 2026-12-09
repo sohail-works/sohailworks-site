@@ -6,6 +6,7 @@
 import dynamic from "next/dynamic";
 import { WpLocalSeoVisual } from "@/components/WpLocalSeoVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   MapPin,
   Globe,
@@ -19,6 +20,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title:
     "WordPress Local SEO: Complete 2026 Setup Guide",
   description:
@@ -54,13 +58,25 @@ const jsonLd = [
       "WordPress local SEO 2026: Google Business Profile setup, citations, reviews and local pages, so customers near you find you first on Google and on the map.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/wordpress-local-seo",
@@ -482,6 +498,7 @@ export default function WordpressLocalSeoPage() {
                 WordPress Local SEO: How Customers Near You Find You on
                 Google
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 Most local businesses do not need the whole internet. They
                 need the people in their own town. When someone nearby

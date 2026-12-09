@@ -7,6 +7,7 @@
 import dynamic from "next/dynamic";
 import { WooCommerceSeoVisual } from "@/components/WooCommerceSeoVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   Search,
   Package,
@@ -29,6 +30,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title:
     "WooCommerce SEO Guide 2026: Rank Your Products Step by Step",
   description:
@@ -63,13 +67,25 @@ const jsonLd = [
       "WooCommerce SEO guide 2026: how Google ranks products, what to fix on product pages, AI search readiness and the monthly routine that keeps rankings growing.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage: "https://www.sohailworks.com/guides/woocommerce-seo",
   },
@@ -499,6 +515,7 @@ export default function WooCommerceSeoPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 WooCommerce SEO: How to Get Your Products Found on Google
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 Your store can have great products and still get no orders
                 from Google. If the product pages do not say clearly what

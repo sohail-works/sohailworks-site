@@ -1,6 +1,6 @@
 # SohailWorks
 
-> Sohail Ashraf is a GoHighLevel expert and freelance web developer helping small local businesses in the US and UK capture leads and close deals faster with GoHighLevel funnels, CRM and automation, WordPress websites, and React/Next.js apps. 5+ years of experience, 100+ orders completed, Top Rated on Fiverr.
+> I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert. Sohail Ashraf has 5+ years of experience, 100+ orders completed, and Top Rated and Level 2 Seller history on Fiverr.
 
 ## Services
 
@@ -52,6 +52,14 @@
 - Experience: 5+ years, 100+ orders completed
 - Reviews: Top Rated and Level 2 Seller on Fiverr, member since 2021
 - Location: United Kingdom, 3 North Street, Falkirk, FK2 7NF
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/sohailworksdotcom): Sohail Ashraf, GoHighLevel Expert, WordPress & React Developer.
+- [GitHub](https://github.com/sohail-works): SohailWorks code and projects.
+- [Fiverr](https://www.fiverr.com/sohailr20): Top Rated and Level 2 Seller history, member since 2021.
+- [Crunchbase](https://www.crunchbase.com/organization/sohailworks): SohailWorks organization profile.
+- [PeoplePerHour](https://www.peopleperhour.com/freelancer/muhammad-sohail_ashraf-gohighlevel-expert-wordpress-react-zvaynvmq): GoHighLevel Expert, WordPress and React Developer.
 
 ## Contact
 

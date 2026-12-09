@@ -6,6 +6,7 @@
 import dynamic from "next/dynamic";
 import { AiStudioVisual } from "@/components/AiStudioVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   Sparkles,
   Globe,
@@ -27,6 +28,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title: "GoHighLevel AI Studio: What It Is and How to Set It Up",
   description:
     "GoHighLevel AI Studio turns a plain-word prompt into a website or landing page. What it builds, what it costs, and the setup steps, in order.",
@@ -59,13 +63,25 @@ const jsonLd = [
       "GoHighLevel AI Studio turns a plain-word prompt into a website or landing page. What it builds, what it costs, and the setup steps, in order.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/gohighlevel-ai-studio",
@@ -354,6 +370,7 @@ export default function GoHighLevelAiStudioPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 GoHighLevel AI Studio: What It Is and How to Set It Up
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A small business needs a landing page for a new offer. The
                 classic builder means hours of dragging sections, or

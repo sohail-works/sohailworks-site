@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import { WpSpeedVisual } from "@/components/WpSpeedVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   Gauge,
   Image,
@@ -16,6 +17,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title:
     "WordPress Speed Optimization: Make Your Website Load Faster",
   description:
@@ -51,13 +55,25 @@ const jsonLd = [
       "WordPress speed optimization in plain words. What slows your site down, the fixes that actually work, and when to get help, for US and UK business owners.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/wordpress-speed-optimization",
@@ -228,6 +244,7 @@ export default function WordPressSpeedOptimizationPage() {
                 WordPress Speed Optimization: How to Make Your Website Load
                 Faster
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A slow website costs you customers twice. People leave before
                 they call you, and Google ranks fast sites above slow ones.

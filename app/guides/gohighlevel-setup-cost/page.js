@@ -6,6 +6,7 @@
 import dynamic from "next/dynamic";
 import { GHLSetupCostVisual } from "@/components/GHLSetupCostVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   LayoutDashboard,
   Workflow,
@@ -20,6 +21,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title: "What Affects the Cost of a GoHighLevel Setup? | SohailWorks",
   description:
     "A GoHighLevel setup costs more when the build is bigger. Here are the 6 factors that move the price, what a setup usually includes, and how to get a fixed quote. For US and UK small businesses.",
@@ -52,13 +56,25 @@ const jsonLd = [
       "A GoHighLevel setup costs more when the build is bigger. Here are the 6 factors that move the price, what a setup usually includes, and how to get a fixed quote. For US and UK small businesses.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/gohighlevel-setup-cost",
@@ -268,6 +284,7 @@ export default function GoHighLevelSetupCostPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 What Affects the Cost of a GoHighLevel Setup?
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A GoHighLevel setup has no single price, because no two setups
                 are the same size. A basic{" "}

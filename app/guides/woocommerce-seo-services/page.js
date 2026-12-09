@@ -6,6 +6,7 @@
 import dynamic from "next/dynamic";
 import { WooCommerceSeoServicesVisual } from "@/components/WooCommerceSeoServicesVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   Search,
   ShoppingBag,
@@ -26,6 +27,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title: "WooCommerce SEO Services: What You Get and What They Cost",
   description:
     "A WooCommerce SEO service does the technical fixes, product SEO and content your store needs to rank. What is included, how to judge one, and what it costs.",
@@ -58,13 +62,25 @@ const jsonLd = [
       "A WooCommerce SEO service does the technical fixes, product SEO and content your store needs to rank. What is included, how to judge one, and what it costs.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/woocommerce-seo-services",
@@ -318,6 +334,7 @@ export default function WooCommerceSeoServicesPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 WooCommerce SEO Services: What You Get and What They Cost
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A WooCommerce SEO service is the work done for you: the
                 technical fixes, the product optimisation and the content

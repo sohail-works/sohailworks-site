@@ -6,6 +6,7 @@
 import dynamic from "next/dynamic";
 import { NextJsDevVisual } from "@/components/NextJsDevVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   Atom,
   Layers,
@@ -21,6 +22,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title:
     "Next.js Website Development: Fast Websites That Rank on Google",
   description:
@@ -56,13 +60,25 @@ const jsonLd = [
       "Next.js website development in plain words: what a Next.js website is, why it loads fast and ranks well, and when it is the right choice for your business.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/next-js-website-development",
@@ -263,6 +279,7 @@ export default function NextJsWebsiteDevelopmentPage() {
                 Next.js Website Development: A Fast Website That Ranks on
                 Google
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 Your customers will not wait for a slow website. On a phone,
                 on a slow connection, a site has about two seconds before

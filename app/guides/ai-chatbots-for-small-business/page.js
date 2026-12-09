@@ -6,6 +6,7 @@
 import dynamic from "next/dynamic";
 import { AiChatbotsVisual } from "@/components/AiChatbotsVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import GuideAuthor from "@/components/GuideAuthor";
 import {
   Bot,
   MessageSquare,
@@ -26,6 +27,9 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
+  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
+  creator: "Sohail Ashraf",
+  publisher: "SohailWorks",
   title: "AI Chatbots for Small Business",
   description:
     "An AI chatbot answers customers, books appointments and follows up while you work. What it does, what it costs, and how I set one up in GoHighLevel.",
@@ -58,13 +62,25 @@ const jsonLd = [
       "An AI chatbot answers customers, books appointments and follows up while you work. What it does, what it costs, and how I set one up in GoHighLevel.",
     author: {
       "@type": "Person",
+      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
+      image: "https://www.sohailworks.com/images/profile.webp",
+      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
+      description:
+        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+      sameAs: [
+        "https://www.linkedin.com/in/sohailworksdotcom",
+        "https://github.com/sohail-works",
+        "https://www.fiverr.com/sohailr20",
+      ],
     },
     publisher: {
-      "@type": "Person",
-      name: "Sohail Ashraf",
+      "@type": "Organization",
+      "@id": "https://www.sohailworks.com/#organization",
+      name: "SohailWorks",
       url: "https://www.sohailworks.com",
+      logo: "https://www.sohailworks.com/images/logo.svg",
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/ai-chatbots-for-small-business",
@@ -330,6 +346,7 @@ export default function AiChatbotsForSmallBusinessPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 AI Chatbots for Small Business
               </h1>
+              <GuideAuthor />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A customer finds your business at 9 pm, has one question,
                 and gets no answer until the morning. By then they have
