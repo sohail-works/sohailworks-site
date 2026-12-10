@@ -13,6 +13,7 @@
 
 - [SohailWorks Blog](https://www.sohailworks.com/blog): Practical GoHighLevel, WordPress and AI automation notes for US and UK small businesses.
 - [SohailWorks Blog: GoHighLevel, WordPress and AI Automation Notes](https://www.sohailworks.com/blog/sohailworks-blog-gohighlevel-wordpress-ai-automation): What the blog will cover, how posts differ from guides, and where to start.
+- [Shopify vs WordPress: Which One Should Your Small Business Choose?](https://www.sohailworks.com/blog/shopify-vs-wordpress): Shopify compared with WordPress and WooCommerce on cost, control, SEO, checkout and maintenance.
 
 ## Guides
 
