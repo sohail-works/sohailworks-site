@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Shopify vs WordPress comparison for small businesses</title>
+  <desc id="desc">A comparison graphic showing Shopify for simple online stores and WordPress with WooCommerce for content, SEO control and custom features.</desc>
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#6E73BE"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EEF1FF"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#020617" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="#050505"/>
+  <circle cx="1080" cy="40" r="260" fill="#6E73BE" opacity="0.22"/>
+  <circle cx="80" cy="650" r="280" fill="#F97316" opacity="0.18"/>
+  <g fill="#FFFFFF" opacity="0.16">
+    <circle cx="90" cy="90" r="4"/><circle cx="150" cy="90" r="4"/><circle cx="210" cy="90" r="4"/>
+    <circle cx="90" cy="140" r="4"/><circle cx="150" cy="140" r="4"/><circle cx="210" cy="140" r="4"/>
+    <circle cx="990" cy="540" r="4"/><circle cx="1050" cy="540" r="4"/><circle cx="1110" cy="540" r="4"/>
+    <circle cx="990" cy="590" r="4"/><circle cx="1050" cy="590" r="4"/><circle cx="1110" cy="590" r="4"/>
+  </g>
+
+  <text x="600" y="82" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="6" fill="#F97316">SMALL BUSINESS GUIDE</text>
+  <text x="600" y="145" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800" fill="#FFFFFF">Shopify vs WordPress</text>
+  <text x="600" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#CBD5E1">Which platform fits your store?</text>
+
+  <g filter="url(#shadow)">
+    <rect x="90" y="235" width="430" height="320" rx="28" fill="url(#panel)"/>
+    <rect x="680" y="235" width="430" height="320" rx="28" fill="url(#panel)"/>
+  </g>
+  <rect x="90" y="235" width="430" height="14" rx="7" fill="#95BF47"/>
+  <rect x="680" y="235" width="430" height="14" rx="7" fill="#21759B"/>
+
+  <circle cx="305" cy="315" r="42" fill="#95BF47"/>
+  <path d="M286 318h38l-5 34h-28z" fill="#FFFFFF"/>
+  <path d="M292 318c2-16 8-25 14-25s11 9 13 25" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+  <text x="305" y="405" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#0F172A">Shopify</text>
+  <text x="305" y="448" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#475569">Simple store setup</text>
+  <text x="305" y="488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#475569">Hosting handled</text>
+  <text x="305" y="528" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#475569">Low maintenance</text>
+
+  <circle cx="895" cy="315" r="42" fill="#21759B"/>
+  <text x="895" y="334" text-anchor="middle" font-family="Georgia, serif" font-size="54" font-weight="700" fill="#FFFFFF">W</text>
+  <text x="895" y="405" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#0F172A">WordPress</text>
+  <text x="895" y="448" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#475569">WooCommerce store</text>
+  <text x="895" y="488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#475569">SEO and content control</text>
+  <text x="895" y="528" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#475569">Custom features</text>
+
+  <circle cx="600" cy="395" r="58" fill="url(#brand)"/>
+  <circle cx="600" cy="395" r="58" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+  <text x="600" y="414" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="900" fill="#FFFFFF">VS</text>
+
+  <text x="600" y="625" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">sohailworks.com</text>
+</svg>
