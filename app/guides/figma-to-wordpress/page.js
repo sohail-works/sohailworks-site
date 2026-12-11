@@ -22,7 +22,7 @@ export const metadata = {
   title:
     "Figma to WordPress: How Your Design Becomes a Website",
   description:
-    "Figma to WordPress in plain words. How a design file becomes a fast, editable WordPress site, what to check before you start, and when to convert or rebuild, for US and UK business owners.",
+    "Figma to WordPress in plain words. How a design becomes a fast, editable WordPress site, what to check first, and when to convert or rebuild.",
   alternates: {
     canonical: "https://www.sohailworks.com/guides/figma-to-wordpress",
   },
@@ -30,7 +30,7 @@ export const metadata = {
     title:
       "Figma to WordPress: How Your Design Becomes a Website",
     description:
-      "Figma to WordPress in plain words. How a design file becomes a fast, editable WordPress site, what to check before you start, and when to convert or rebuild, for US and UK business owners.",
+      "Figma to WordPress in plain words. How a design becomes a fast, editable WordPress site, what to check first, and when to convert or rebuild.",
     url: "https://www.sohailworks.com/guides/figma-to-wordpress",
     siteName: "SohailWorks",
     type: "article",
@@ -40,7 +40,7 @@ export const metadata = {
     title:
       "Figma to WordPress: How Your Design Becomes a Website",
     description:
-      "Figma to WordPress in plain words. How a design file becomes a fast, editable WordPress site, what to check before you start, and when to convert or rebuild, for US and UK business owners.",
+      "Figma to WordPress in plain words. How a design becomes a fast, editable WordPress site, what to check first, and when to convert or rebuild.",
   },
 };
 
@@ -50,7 +50,7 @@ const jsonLd = [
     "@type": "Article",
     headline: "Figma to WordPress: How Your Design Becomes a Real Website",
     description:
-      "Figma to WordPress in plain words. How a design file becomes a fast, editable WordPress site, what to check before you start, and when to convert or rebuild, for US and UK business owners.",
+      "Figma to WordPress in plain words. How a design becomes a fast, editable WordPress site, what to check first, and when to convert or rebuild.",
     author: {
       "@type": "Person",
       "@id": "https://www.sohailworks.com/#sohail-ashraf",
@@ -59,7 +59,7 @@ const jsonLd = [
       image: "https://www.sohailworks.com/images/profile.webp",
       jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
       description:
-        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+        "Figma to WordPress in plain words. How a design becomes a fast, editable WordPress site, what to check first, and when to convert or rebuild.",
       sameAs: [
         "https://www.linkedin.com/in/sohailworksdotcom",
         "https://github.com/sohail-works",

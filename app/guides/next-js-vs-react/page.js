@@ -26,7 +26,7 @@ export const metadata = {
   title:
     "Next.js vs React: Which One Should Your Business Choose?",
   description:
-    "Next.js vs React, explained in plain words for business owners. Which one is faster, better for Google and cheaper to build with, and which one fits your website or web app?",
+    "Next.js vs React in plain words for business owners. Which is faster, better for Google, cheaper to build with, and right for your website or app?",
   alternates: {
     canonical:
       "https://www.sohailworks.com/guides/next-js-vs-react",
@@ -35,7 +35,7 @@ export const metadata = {
     title:
       "Next.js vs React: Which One Should Your Business Choose?",
     description:
-      "Next.js vs React, explained in plain words for business owners. Which one is faster, better for Google and cheaper to build with, and which one fits your website or web app?",
+      "Next.js vs React in plain words for business owners. Which is faster, better for Google, cheaper to build with, and right for your website or app?",
     url: "https://www.sohailworks.com/guides/next-js-vs-react",
     siteName: "SohailWorks",
     type: "article",
@@ -45,7 +45,7 @@ export const metadata = {
     title:
       "Next.js vs React: Which One Should Your Business Choose?",
     description:
-      "Next.js vs React, explained in plain words for business owners. Which one is faster, better for Google and cheaper to build with, and which one fits your website or web app?",
+      "Next.js vs React in plain words for business owners. Which is faster, better for Google, cheaper to build with, and right for your website or app?",
   },
 };
 
@@ -55,7 +55,7 @@ const jsonLd = [
     "@type": "Article",
     headline: "Next.js vs React: Which One Should Your Business Choose?",
     description:
-      "Next.js vs React, explained in plain words for business owners. Which one is faster, better for Google and cheaper to build with, and which one fits your website or web app?",
+      "Next.js vs React in plain words for business owners. Which is faster, better for Google, cheaper to build with, and right for your website or app?",
     author: {
       "@type": "Person",
       "@id": "https://www.sohailworks.com/#sohail-ashraf",
@@ -64,7 +64,7 @@ const jsonLd = [
       image: "https://www.sohailworks.com/images/profile.webp",
       jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
       description:
-        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+        "Next.js vs React in plain words for business owners. Which is faster, better for Google, cheaper to build with, and right for your website or app?",
       sameAs: [
         "https://www.linkedin.com/in/sohailworksdotcom",
         "https://github.com/sohail-works",

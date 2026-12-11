@@ -28,7 +28,7 @@ export const metadata = {
   publisher: "SohailWorks",
   title: "How Much Do Driving Lessons Cost in Birmingham?",
   description:
-    "Driving lessons in Birmingham cost £32 to £40 an hour for manual and £35 to £40 for automatic. Passing costs about £1,780 manual or £1,870 automatic, tests included. Prices checked December 2026.",
+    "Driving lessons in Birmingham cost £32 to £40 an hour manual and £35 to £40 automatic. Passing costs about £1,780 manual or £1,870 automatic.",
   alternates: {
     canonical:
       "https://www.sohailworks.com/guides/how-much-do-driving-lessons-cost-in-birmingham",
@@ -36,7 +36,7 @@ export const metadata = {
   openGraph: {
     title: "How Much Do Driving Lessons Cost in Birmingham?",
     description:
-      "Driving lessons in Birmingham cost £32 to £40 an hour for manual and £35 to £40 for automatic. Passing costs about £1,780 manual or £1,870 automatic, tests included. Prices checked December 2026.",
+      "Driving lessons in Birmingham cost £32 to £40 an hour manual and £35 to £40 automatic. Passing costs about £1,780 manual or £1,870 automatic.",
     url: "https://www.sohailworks.com/guides/how-much-do-driving-lessons-cost-in-birmingham",
     siteName: "SohailWorks",
     type: "article",
@@ -45,7 +45,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "How Much Do Driving Lessons Cost in Birmingham?",
     description:
-      "Driving lessons in Birmingham cost £32 to £40 an hour for manual and £35 to £40 for automatic. Passing costs about £1,780 manual or £1,870 automatic, tests included. Prices checked December 2026.",
+      "Driving lessons in Birmingham cost £32 to £40 an hour manual and £35 to £40 automatic. Passing costs about £1,780 manual or £1,870 automatic.",
   },
 };
 
@@ -55,7 +55,7 @@ const jsonLd = [
     "@type": "Article",
     headline: "How Much Do Driving Lessons Cost in Birmingham?",
     description:
-      "Driving lessons in Birmingham cost £32 to £40 an hour for manual and £35 to £40 for automatic. Passing costs about £1,780 manual or £1,870 automatic, tests included. Prices checked December 2026.",
+      "Driving lessons in Birmingham cost £32 to £40 an hour manual and £35 to £40 automatic. Passing costs about £1,780 manual or £1,870 automatic.",
     author: {
       "@type": "Person",
       "@id": "https://www.sohailworks.com/#sohail-ashraf",
@@ -64,7 +64,7 @@ const jsonLd = [
       image: "https://www.sohailworks.com/images/profile.webp",
       jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
       description:
-        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+        "Driving lessons in Birmingham cost £32 to £40 an hour manual and £35 to £40 automatic. Passing costs about £1,780 manual or £1,870 automatic.",
       sameAs: [
         "https://www.linkedin.com/in/sohailworksdotcom",
         "https://github.com/sohail-works",

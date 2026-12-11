@@ -41,7 +41,7 @@ export const metadata = {
   title:
     "GoHighLevel Expert | Setup, Funnels & Automation | SohailWorks",
   description:
-    "Your go high level expert for US and UK small businesses. I set up GoHighLevel funnels, CRM and automation properly, so you get more bookings and no lead ever goes cold.",
+    "Your go high level expert for US and UK small businesses. I set up GoHighLevel funnels, CRM and automation so no lead ever goes cold.",
   alternates: {
     canonical: "https://www.sohailworks.com/gohighlevel-expert",
   },
@@ -49,7 +49,7 @@ export const metadata = {
     title:
       "GoHighLevel Expert | Setup, Funnels & Automation | SohailWorks",
     description:
-      "Your go high level expert for US and UK small businesses. I set up GoHighLevel funnels, CRM and automation properly, so you get more bookings and no lead ever goes cold.",
+      "Your go high level expert for US and UK small businesses. I set up GoHighLevel funnels, CRM and automation so no lead ever goes cold.",
     url: "https://www.sohailworks.com/gohighlevel-expert",
     siteName: "SohailWorks",
     type: "website",
@@ -59,7 +59,7 @@ export const metadata = {
     title:
       "GoHighLevel Expert | Setup, Funnels & Automation | SohailWorks",
     description:
-      "Your go high level expert for US and UK small businesses. I set up GoHighLevel funnels, CRM and automation properly, so you get more bookings and no lead ever goes cold.",
+      "Your go high level expert for US and UK small businesses. I set up GoHighLevel funnels, CRM and automation so no lead ever goes cold.",
   },
 };
 
@@ -69,7 +69,7 @@ const jsonLd = [
     "@type": "Service",
     name: "GoHighLevel Expert Services",
     description:
-      "Your go high level expert for US and UK small businesses. I set up GoHighLevel funnels, CRM and automation properly, so you get more bookings and no lead ever goes cold.",
+      "Your go high level expert for US and UK small businesses. I set up GoHighLevel funnels, CRM and automation so no lead ever goes cold.",
     url: "https://www.sohailworks.com/gohighlevel-expert",
     serviceType: "GoHighLevel Setup, Funnels & Automation",
     provider: {

@@ -26,7 +26,7 @@ export const metadata = {
   title:
     "How to Hire a GoHighLevel Expert: A Checklist | SohailWorks",
   description:
-    "Hiring a GoHighLevel expert? Ask these 5 questions first, check the red flags, and know what week one should look like. For US and UK small businesses.",
+    "Hiring a GoHighLevel expert? Ask these 5 questions first, check the red flags, and know what week one should look like for US and UK businesses.",
   alternates: {
     canonical:
       "https://www.sohailworks.com/guides/how-to-hire-a-gohighlevel-expert",
@@ -35,7 +35,7 @@ export const metadata = {
     title:
       "How to Hire a GoHighLevel Expert: A Checklist | SohailWorks",
     description:
-      "Hiring a GoHighLevel expert? Ask these 5 questions first, check the red flags, and know what week one should look like. For US and UK small businesses.",
+      "Hiring a GoHighLevel expert? Ask these 5 questions first, check the red flags, and know what week one should look like for US and UK businesses.",
     url: "https://www.sohailworks.com/guides/how-to-hire-a-gohighlevel-expert",
     siteName: "SohailWorks",
     type: "article",
@@ -45,7 +45,7 @@ export const metadata = {
     title:
       "How to Hire a GoHighLevel Expert: A Checklist | SohailWorks",
     description:
-      "Hiring a GoHighLevel expert? Ask these 5 questions first, check the red flags, and know what week one should look like. For US and UK small businesses.",
+      "Hiring a GoHighLevel expert? Ask these 5 questions first, check the red flags, and know what week one should look like for US and UK businesses.",
   },
 };
 
@@ -55,7 +55,7 @@ const jsonLd = [
     "@type": "Article",
     headline: "How to Hire a GoHighLevel Expert: A Checklist",
     description:
-      "Hiring a GoHighLevel expert? Ask these 5 questions first, check the red flags, and know what week one should look like. For US and UK small businesses.",
+      "Hiring a GoHighLevel expert? Ask these 5 questions first, check the red flags, and know what week one should look like for US and UK businesses.",
     author: {
       "@type": "Person",
       "@id": "https://www.sohailworks.com/#sohail-ashraf",
@@ -64,7 +64,7 @@ const jsonLd = [
       image: "https://www.sohailworks.com/images/profile.webp",
       jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
       description:
-        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+        "Hiring a GoHighLevel expert? Ask these 5 questions first, check the red flags, and know what week one should look like for US and UK businesses.",
       sameAs: [
         "https://www.linkedin.com/in/sohailworksdotcom",
         "https://github.com/sohail-works",

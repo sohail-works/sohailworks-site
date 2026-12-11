@@ -22,7 +22,7 @@ export const metadata = {
   title:
     "React Developer for Hire: How to Find the Right One",
   description:
-    "React developer for hire, in plain words. What a React developer does, how to check their work before you hire, and freelancer vs agency, for US and UK business owners.",
+    "React developer for hire in plain words. What a React developer does, how to check their work, and freelancer vs agency for US and UK owners.",
   alternates: {
     canonical:
       "https://www.sohailworks.com/guides/react-developer-for-hire",
@@ -31,7 +31,7 @@ export const metadata = {
     title:
       "React Developer for Hire: How to Find the Right One",
     description:
-      "React developer for hire, in plain words. What a React developer does, how to check their work before you hire, and freelancer vs agency, for US and UK business owners.",
+      "React developer for hire in plain words. What a React developer does, how to check their work, and freelancer vs agency for US and UK owners.",
     url: "https://www.sohailworks.com/guides/react-developer-for-hire",
     siteName: "SohailWorks",
     type: "article",
@@ -41,7 +41,7 @@ export const metadata = {
     title:
       "React Developer for Hire: How to Find the Right One",
     description:
-      "React developer for hire, in plain words. What a React developer does, how to check their work before you hire, and freelancer vs agency, for US and UK business owners.",
+      "React developer for hire in plain words. What a React developer does, how to check their work, and freelancer vs agency for US and UK owners.",
   },
 };
 
@@ -51,7 +51,7 @@ const jsonLd = [
     "@type": "Article",
     headline: "React Developer for Hire: How to Find the Right One for Your Business",
     description:
-      "React developer for hire, in plain words. What a React developer does, how to check their work before you hire, and freelancer vs agency, for US and UK business owners.",
+      "React developer for hire in plain words. What a React developer does, how to check their work, and freelancer vs agency for US and UK owners.",
     author: {
       "@type": "Person",
       "@id": "https://www.sohailworks.com/#sohail-ashraf",
@@ -60,7 +60,7 @@ const jsonLd = [
       image: "https://www.sohailworks.com/images/profile.webp",
       jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
       description:
-        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+        "React developer for hire in plain words. What a React developer does, how to check their work, and freelancer vs agency for US and UK owners.",
       sameAs: [
         "https://www.linkedin.com/in/sohailworksdotcom",
         "https://github.com/sohail-works",

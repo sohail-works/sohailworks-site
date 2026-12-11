@@ -25,7 +25,7 @@ export const metadata = {
   title:
     "WordPress.org vs WordPress.com: Which One Is Right for You?",
   description:
-    "WordPress.org vs WordPress.com, explained in plain words. One you own, one you rent. See the real differences in cost, control and SEO for US and UK small businesses.",
+    "WordPress.org vs WordPress.com in plain words. One you own, one you rent. See the real cost, control and SEO differences for small businesses.",
   alternates: {
     canonical:
       "https://www.sohailworks.com/guides/wordpress-org-vs-wordpress-com",
@@ -34,7 +34,7 @@ export const metadata = {
     title:
       "WordPress.org vs WordPress.com: Which One Is Right for You?",
     description:
-      "WordPress.org vs WordPress.com, explained in plain words. One you own, one you rent. See the real differences in cost, control and SEO for US and UK small businesses.",
+      "WordPress.org vs WordPress.com in plain words. One you own, one you rent. See the real cost, control and SEO differences for small businesses.",
     url: "https://www.sohailworks.com/guides/wordpress-org-vs-wordpress-com",
     siteName: "SohailWorks",
     type: "article",
@@ -44,7 +44,7 @@ export const metadata = {
     title:
       "WordPress.org vs WordPress.com: Which One Is Right for You?",
     description:
-      "WordPress.org vs WordPress.com, explained in plain words. One you own, one you rent. See the real differences in cost, control and SEO for US and UK small businesses.",
+      "WordPress.org vs WordPress.com in plain words. One you own, one you rent. See the real cost, control and SEO differences for small businesses.",
   },
 };
 
@@ -54,7 +54,7 @@ const jsonLd = [
     "@type": "Article",
     headline: "WordPress.org vs WordPress.com: Which One Is Right for Your Business?",
     description:
-      "WordPress.org vs WordPress.com, explained in plain words. One you own, one you rent. See the real differences in cost, control and SEO for US and UK small businesses.",
+      "WordPress.org vs WordPress.com in plain words. One you own, one you rent. See the real cost, control and SEO differences for small businesses.",
     author: {
       "@type": "Person",
       "@id": "https://www.sohailworks.com/#sohail-ashraf",
@@ -63,7 +63,7 @@ const jsonLd = [
       image: "https://www.sohailworks.com/images/profile.webp",
       jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
       description:
-        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+        "WordPress.org vs WordPress.com in plain words. One you own, one you rent. See the real cost, control and SEO differences for small businesses.",
       sameAs: [
         "https://www.linkedin.com/in/sohailworksdotcom",
         "https://github.com/sohail-works",

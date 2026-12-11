@@ -26,7 +26,7 @@ export const metadata = {
   publisher: "SohailWorks",
   title: "What Affects the Cost of a GoHighLevel Setup? | SohailWorks",
   description:
-    "A GoHighLevel setup costs more when the build is bigger. Here are the 6 factors that move the price, what a setup usually includes, and how to get a fixed quote. For US and UK small businesses.",
+    "GoHighLevel setup cost depends on build size. See the 6 factors that move the price, what a setup includes, and how to get a fixed quote.",
   alternates: {
     canonical:
       "https://www.sohailworks.com/guides/gohighlevel-setup-cost",
@@ -34,7 +34,7 @@ export const metadata = {
   openGraph: {
     title: "What Affects the Cost of a GoHighLevel Setup? | SohailWorks",
     description:
-      "A GoHighLevel setup costs more when the build is bigger. Here are the 6 factors that move the price, what a setup usually includes, and how to get a fixed quote. For US and UK small businesses.",
+      "GoHighLevel setup cost depends on build size. See the 6 factors that move the price, what a setup includes, and how to get a fixed quote.",
     url: "https://www.sohailworks.com/guides/gohighlevel-setup-cost",
     siteName: "SohailWorks",
     type: "article",
@@ -43,7 +43,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "What Affects the Cost of a GoHighLevel Setup? | SohailWorks",
     description:
-      "A GoHighLevel setup costs more when the build is bigger. Here are the 6 factors that move the price, what a setup usually includes, and how to get a fixed quote. For US and UK small businesses.",
+      "GoHighLevel setup cost depends on build size. See the 6 factors that move the price, what a setup includes, and how to get a fixed quote.",
   },
 };
 
@@ -53,7 +53,7 @@ const jsonLd = [
     "@type": "Article",
     headline: "What Affects the Cost of a GoHighLevel Setup?",
     description:
-      "A GoHighLevel setup costs more when the build is bigger. Here are the 6 factors that move the price, what a setup usually includes, and how to get a fixed quote. For US and UK small businesses.",
+      "GoHighLevel setup cost depends on build size. See the 6 factors that move the price, what a setup includes, and how to get a fixed quote.",
     author: {
       "@type": "Person",
       "@id": "https://www.sohailworks.com/#sohail-ashraf",
@@ -62,7 +62,7 @@ const jsonLd = [
       image: "https://www.sohailworks.com/images/profile.webp",
       jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
       description:
-        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+        "GoHighLevel setup cost depends on build size. See the 6 factors that move the price, what a setup includes, and how to get a fixed quote.",
       sameAs: [
         "https://www.linkedin.com/in/sohailworksdotcom",
         "https://github.com/sohail-works",

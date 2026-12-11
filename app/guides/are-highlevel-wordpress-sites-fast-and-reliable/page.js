@@ -28,7 +28,7 @@ export const metadata = {
   title:
     "Are HighLevel WordPress Sites Fast and Reliable? | SohailWorks",
   description:
-    "Are HighLevel WordPress sites fast and reliable? The short answer is yes, when they are built right. Here is what makes one fast, what slows it down, and how to check yours.",
+    "Are HighLevel WordPress sites fast and reliable? Yes, when built right. See what makes one fast, what slows it down, and how to check yours.",
   alternates: {
     canonical:
       "https://www.sohailworks.com/guides/are-highlevel-wordpress-sites-fast-and-reliable",
@@ -37,7 +37,7 @@ export const metadata = {
     title:
       "Are HighLevel WordPress Sites Fast and Reliable? | SohailWorks",
     description:
-      "Are HighLevel WordPress sites fast and reliable? The short answer is yes, when they are built right. Here is what makes one fast, what slows it down, and how to check yours.",
+      "Are HighLevel WordPress sites fast and reliable? Yes, when built right. See what makes one fast, what slows it down, and how to check yours.",
     url: "https://www.sohailworks.com/guides/are-highlevel-wordpress-sites-fast-and-reliable",
     siteName: "SohailWorks",
     type: "article",
@@ -47,7 +47,7 @@ export const metadata = {
     title:
       "Are HighLevel WordPress Sites Fast and Reliable? | SohailWorks",
     description:
-      "Are HighLevel WordPress sites fast and reliable? The short answer is yes, when they are built right. Here is what makes one fast, what slows it down, and how to check yours.",
+      "Are HighLevel WordPress sites fast and reliable? Yes, when built right. See what makes one fast, what slows it down, and how to check yours.",
   },
 };
 
@@ -57,7 +57,7 @@ const jsonLd = [
     "@type": "Article",
     headline: "Are HighLevel WordPress Sites Fast and Reliable?",
     description:
-      "Are HighLevel WordPress sites fast and reliable? The short answer is yes, when they are built right. Here is what makes one fast, what slows it down, and how to check yours.",
+      "Are HighLevel WordPress sites fast and reliable? Yes, when built right. See what makes one fast, what slows it down, and how to check yours.",
     author: {
       "@type": "Person",
       "@id": "https://www.sohailworks.com/#sohail-ashraf",
@@ -66,7 +66,7 @@ const jsonLd = [
       image: "https://www.sohailworks.com/images/profile.webp",
       jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
       description:
-        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
+        "Are HighLevel WordPress sites fast and reliable? Yes, when built right. See what makes one fast, what slows it down, and how to check yours.",
       sameAs: [
         "https://www.linkedin.com/in/sohailworksdotcom",
         "https://github.com/sohail-works",
