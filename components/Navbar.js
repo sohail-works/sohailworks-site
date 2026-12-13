@@ -42,7 +42,6 @@ export default function Navbar() {
     "/crm-consultant",
     "/wordpress-development-services",
     "/web-app-development-services",
-    "/roofing-website-design",
   ];
 
   const [darkMode, setDarkMode] = useState(false);
@@ -52,7 +51,8 @@ export default function Navbar() {
   const [industriesOpen, setIndustriesOpen] = useState(false);
   const pathname = usePathname();
   const isServicesActive =
-    active === "/#services" || servicePages.includes(pathname);
+    servicePages.includes(pathname) ||
+    (pathname === "/" && active === "/#services");
   const industryPages = ["/industries", "/roofing-website-design"];
   const isIndustriesActive = industryPages.includes(pathname);
 
@@ -249,7 +249,7 @@ export default function Navbar() {
                     onClick={() => setActive(link.href)}
                     href={link.href}
                     className={`rounded-lg text-[15px] font-semibold px-4 py-2 transition-colors ${
-                      active === link.href
+                      (pathname === link.href || (pathname === "/" && active === link.href))
                         ? "bg-[var(--primary-light)] text-[var(--primary)]"
                         : "text-[var(--text-muted)] hover:bg-[var(--primary-light)] hover:text-[var(--text-primary)]"
                     }`}
@@ -432,7 +432,7 @@ export default function Navbar() {
                       setOpen(false);
                     }}
                     className={`block rounded-lg px-4 py-3 text-[15px] font-semibold transition-colors ${
-                      active === link.href
+                      (pathname === link.href || (pathname === "/" && active === link.href))
                         ? "bg-[var(--primary-light)] text-[var(--primary)]"
                         : "text-[var(--text-muted)] hover:bg-[var(--primary-light)] hover:text-[var(--text-primary)]"
                     }`}
