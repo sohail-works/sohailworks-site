@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Sun, Moon, ChevronDown } from "lucide-react";
+import { Sun, Moon, ChevronDown, ChevronRight } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
@@ -18,6 +18,9 @@ export default function Navbar() {
         { label: "WordPress Development", href: "/wordpress-development-services" },
         { label: "Web App Development", href: "/web-app-development-services" },
       ],
+      industries: [
+        { label: "Roofing Companies", href: "/roofing-website-design" },
+      ],
     },
     { label: "Portfolio", href: "/#portfolio" },
     { label: "About", href: "/#about" },
@@ -31,12 +34,14 @@ export default function Navbar() {
     "/crm-consultant",
     "/wordpress-development-services",
     "/web-app-development-services",
+    "/roofing-website-design",
   ];
 
   const [darkMode, setDarkMode] = useState(false);
   const [active, setActive] = useState("/#home");
   const [open, setOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
+  const [industriesOpen, setIndustriesOpen] = useState(false);
   const pathname = usePathname();
   const isServicesActive =
     active === "/#services" || servicePages.includes(pathname);
@@ -158,6 +163,35 @@ export default function Navbar() {
                             {child.label}
                           </Link>
                         ))}
+                        {link.industries?.length > 0 && (
+                          <div className="group/industries relative mt-1 border-t border-[var(--border-subtle)] pt-1">
+                            <button
+                              type="button"
+                              className="flex w-full items-center justify-between rounded-lg px-4 py-2.5 text-left text-[15px] font-semibold text-[var(--text-muted)] transition-colors hover:bg-[var(--primary-light)] hover:text-[var(--text-primary)]"
+                            >
+                              Industries We Serve
+                              <ChevronRight size={16} />
+                            </button>
+                            <div className="invisible absolute left-full top-0 z-50 pl-2 opacity-0 transition-all duration-200 group-hover/industries:visible group-hover/industries:opacity-100">
+                              <div className="w-64 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-2 shadow-xl">
+                                {link.industries.map((child) => (
+                                  <Link
+                                    key={child.href}
+                                    href={child.href}
+                                    onClick={() => setActive(link.href)}
+                                    className={`block rounded-lg px-4 py-2.5 text-[15px] font-semibold transition-colors ${
+                                      pathname === child.href
+                                        ? "bg-[var(--primary-light)] text-[var(--primary)]"
+                                        : "text-[var(--text-muted)] hover:bg-[var(--primary-light)] hover:text-[var(--text-primary)]"
+                                    }`}
+                                  >
+                                    {child.label}
+                                  </Link>
+                                ))}
+                              </div>
+                            </div>
+                          </div>
+                        )}
                       </div>
                     </div>
                   </li>
@@ -296,6 +330,48 @@ export default function Navbar() {
                             </Link>
                           </li>
                         ))}
+                        {link.industries?.length > 0 && (
+                          <li className="border-t border-[var(--border-subtle)] pt-1">
+                            <button
+                              type="button"
+                              onClick={() => setIndustriesOpen(!industriesOpen)}
+                              aria-expanded={industriesOpen}
+                              className="flex w-full items-center justify-between rounded-lg px-4 py-2.5 text-left text-[15px] font-semibold text-[var(--text-muted)] transition-colors hover:bg-[var(--primary-light)] hover:text-[var(--text-primary)]"
+                            >
+                              Industries We Serve
+                              <ChevronDown
+                                size={16}
+                                className={`transition-transform duration-200 ${
+                                  industriesOpen ? "rotate-180" : ""
+                                }`}
+                              />
+                            </button>
+                            {industriesOpen && (
+                              <ul className="mt-1 space-y-1 pl-4">
+                                {link.industries.map((child) => (
+                                  <li key={child.href}>
+                                    <Link
+                                      href={child.href}
+                                      onClick={() => {
+                                        setActive("/#services");
+                                        setIndustriesOpen(false);
+                                        setServicesOpen(false);
+                                        setOpen(false);
+                                      }}
+                                      className={`block rounded-lg px-4 py-2.5 text-[15px] font-semibold transition-colors ${
+                                        pathname === child.href
+                                          ? "bg-[var(--primary-light)] text-[var(--primary)]"
+                                          : "text-[var(--text-muted)] hover:bg-[var(--primary-light)] hover:text-[var(--text-primary)]"
+                                      }`}
+                                    >
+                                      {child.label}
+                                    </Link>
+                                  </li>
+                                ))}
+                              </ul>
+                            )}
+                          </li>
+                        )}
                       </ul>
                     )}
                   </li>
