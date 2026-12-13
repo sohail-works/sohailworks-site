@@ -49,6 +49,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: "https://www.sohailworks.com/roofing-website-design",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: "https://www.sohailworks.com/guides/how-to-hire-a-gohighlevel-expert",
       lastModified: new Date(),
       changeFrequency: "monthly",
