@@ -55,6 +55,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: "https://www.sohailworks.com/privacy-policy",
+      lastModified: new Date(),
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
+    {
       url: "https://www.sohailworks.com/hvac-website-design",
       lastModified: new Date(),
       changeFrequency: "monthly",

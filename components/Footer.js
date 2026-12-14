@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUp, ArrowUpRight, Calendar, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUp, ArrowUpRight, Calendar, Code2, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
 
 const WHATSAPP_NUMBER = "447512281222";
 const BOOKING_URL = "https://cal.com/sohail-qeijwg/book-a-call";
@@ -52,6 +52,22 @@ export default function Footer() {
                 <MapPin className="h-4 w-4 text-[var(--text-muted)]" />3 North
                 Street, Falkirk, FK2 7NF, United Kingdom
               </span>
+              <a
+                href="https://github.com/sohail-works"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 transition-colors hover:text-[var(--primary)]"
+              >
+                <Code2 className="h-4 w-4 text-[var(--text-muted)]" />
+                GitHub
+              </a>
+              <a
+                href="/privacy-policy"
+                className="flex items-center gap-2 transition-colors hover:text-[var(--primary)]"
+              >
+                <ShieldCheck className="h-4 w-4 text-[var(--text-muted)]" />
+                Privacy Policy
+              </a>
             </div>
           </div>
 
