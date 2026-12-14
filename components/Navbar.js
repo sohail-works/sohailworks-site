@@ -24,6 +24,11 @@ export default function Navbar() {
       href: "/industries",
       industries: [
         {
+          label: "HVAC Companies",
+          description: "Website + GoHighLevel lead follow-up",
+          href: "/hvac-website-design",
+        },
+        {
           label: "Roofing Companies",
           description: "Website + GoHighLevel lead follow-up",
           href: "/roofing-website-design",
@@ -53,7 +58,7 @@ export default function Navbar() {
   const isServicesActive =
     servicePages.includes(pathname) ||
     (pathname === "/" && active === "/#services");
-  const industryPages = ["/industries", "/roofing-website-design"];
+  const industryPages = ["/industries", "/hvac-website-design", "/roofing-website-design"];
   const isIndustriesActive = industryPages.includes(pathname);
 
   useEffect(() => {

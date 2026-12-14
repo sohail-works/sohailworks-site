@@ -659,8 +659,15 @@ export default function GoHighLevelPage() {
 
         {/* ── Related industry page ── */}
         <p className="mx-auto max-w-6xl px-6 pb-8 text-[var(--text-secondary)]">
-          Run a roofing company? See how the website and follow-up work
-          together on my{" "}
+          Run an HVAC or roofing company? See how the website and follow-up
+          work together on my{" "}
+          <a
+            href="https://www.sohailworks.com/hvac-website-design"
+            className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80"
+          >
+            HVAC website design page
+          </a>{" "}
+          and my{" "}
           <a
             href="https://www.sohailworks.com/roofing-website-design"
             className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80"

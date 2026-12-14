@@ -591,7 +591,14 @@ export default function WordPressDevelopmentServicesPage() {
           .
         </p>
         <p className="mx-auto max-w-6xl px-6 pt-2 text-[var(--text-secondary)]">
-          Run a roofing company? See my{" "}
+          Run an HVAC company? See my{" "}
+          <a
+            href="https://www.sohailworks.com/hvac-website-design"
+            className="font-medium text-[var(--primary)] underline decoration-[var(--primary)]/40 underline-offset-4 transition-colors hover:text-[var(--primary-hover)] hover:decoration-[var(--primary)]"
+          >
+            HVAC website design with GoHighLevel lead follow-up
+          </a>
+          . Run a roofing company? See my{" "}
           <a
             href="https://www.sohailworks.com/roofing-website-design"
             className="font-medium text-[var(--primary)] underline decoration-[var(--primary)]/40 underline-offset-4 transition-colors hover:text-[var(--primary-hover)] hover:decoration-[var(--primary)]"

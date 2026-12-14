@@ -5,7 +5,7 @@ import { ArrowRight, Check } from "lucide-react";
 export const metadata = {
   title: "Industries We Serve | SohailWorks",
   description:
-    "Websites and GoHighLevel lead follow-up systems for local service businesses, starting with roofing companies in the US and UK.",
+    "Websites and GoHighLevel lead follow-up systems for local service businesses, for HVAC and roofing companies in the US and UK.",
   alternates: { canonical: "https://www.sohailworks.com/industries" },
   openGraph: {
     title: "Industries We Serve | SohailWorks",
@@ -17,6 +17,13 @@ export const metadata = {
 };
 
 const industries = [
+  {
+    name: "HVAC Companies",
+    href: "/hvac-website-design",
+    description:
+      "HVAC website design with GoHighLevel lead follow-up for missed calls, service bookings, estimates, maintenance plans and reviews.",
+    points: ["Missed-call text back", "Service booking", "Maintenance reminders"],
+  },
   {
     name: "Roofing Companies",
     href: "/roofing-website-design",
@@ -67,7 +74,7 @@ export default function IndustriesPage() {
               ))}
             </ul>
             <span className="mt-8 inline-flex items-center gap-2 font-bold text-[var(--primary)]">
-              View roofing page
+              View industry page
               <ArrowRight
                 size={16}
                 className="transition-transform group-hover:translate-x-1"

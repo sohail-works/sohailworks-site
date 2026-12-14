@@ -715,6 +715,14 @@ export default function RoofingWebsiteDesignPage() {
           </div>
         </section>
 
+        <p className="mx-auto max-w-6xl px-6 pb-8 text-[var(--text-secondary)]">
+          Also run an HVAC company? See my{" "}
+          <a href="https://www.sohailworks.com/hvac-website-design" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">
+            HVAC website design page
+          </a>
+          .
+        </p>
+
         {/* ── FAQ ── */}
         <section className="relative pb-24 pt-8">
           <div className="mx-auto max-w-6xl px-6">
