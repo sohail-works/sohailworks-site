@@ -1,7 +1,6 @@
 // ─── ─── Privacy policy page ─── ───
 import dynamic from "next/dynamic";
 const Footer = dynamic(() => import("@/components/Footer"));
-import Navbar from "@/components/Navbar";
 
 export const metadata = {
   title: "Privacy Policy | SohailWorks",
@@ -44,7 +43,6 @@ const SECTIONS = [
 export default function PrivacyPolicyPage() {
   return (
     <>
-      <Navbar />
       <main className="relative pt-32 pb-24">
         <div className="mx-auto max-w-3xl px-6">
           <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
