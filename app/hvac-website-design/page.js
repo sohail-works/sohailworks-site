@@ -463,6 +463,51 @@ export default function HvacWebsiteDesignPage() {
           </div>
         </section>
 
+        {/* ── Maintenance, financing, seasonal ── */}
+        <section className="relative py-24">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
+              WHERE REPEAT REVENUE COMES FROM
+            </p>
+            <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
+              Maintenance Plans, Financing and Seasonal Demand
+            </h2>
+            <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
+              Emergency calls fill this week. Maintenance plans, clear
+              financing and seasonal reminders fill the quiet months. Your
+              website and GoHighLevel system should sell all three, with real
+              prices and terms only where you choose to publish them.
+            </p>
+            <div className="mt-12 grid grid-cols-1 gap-4 lg:grid-cols-3">
+              {[
+                {
+                  icon: CalendarCheck,
+                  title: "Maintenance plan page that sells itself",
+                  desc: "Price, visits per year, what is included and a signup button on one page. GoHighLevel then sends renewal and tune-up reminders before the season starts, not after your board is already full.",
+                },
+                {
+                  icon: Calculator,
+                  title: "Financing beside every replacement quote",
+                  desc: "Replacement buyers compare monthly payments, not just total price. Financing options, warranty details and brands you install belong on the replacement page and inside the estimate follow-up, using your real lender terms.",
+                },
+                {
+                  icon: ThermometerSun,
+                  title: "Seasonal pages ready before demand peaks",
+                  desc: "Summer cooling and winter heating searches spike fast. Service pages, Google Business Profile updates and past-customer campaigns are prepared in the shoulder season, so you are visible when homeowners start searching.",
+                },
+              ].map((item) => (
+                <div key={item.title} className="rounded-2xl border border-black/10 bg-black/[0.04] p-6 backdrop-blur-xl dark:border-white/10 dark:bg-white/[0.04]">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[var(--primary)]/10 text-[var(--primary)]">
+                    <item.icon className="h-6 w-6" />
+                  </div>
+                  <h3 className="mt-4 font-display text-xl font-bold text-[var(--text-primary)]">{item.title}</h3>
+                  <p className="mt-2 text-[var(--text-secondary)]">{item.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* ── Lead generation and marketing ── */}
         <section className="relative py-24">
           <div className="mx-auto max-w-6xl px-6">
