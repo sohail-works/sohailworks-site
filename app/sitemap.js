@@ -67,6 +67,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: "https://www.sohailworks.com/plumbing-website-design",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: "https://www.sohailworks.com/roofing-website-design",
       lastModified: new Date(),
       changeFrequency: "monthly",

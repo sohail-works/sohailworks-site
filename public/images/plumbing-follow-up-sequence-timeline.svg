@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Example plumbing follow-up sequence timeline for enquiries and estimates</title>
+  <desc id="desc">Coded timeline showing enquiry, instant reply, estimate follow-up, booked job and review request.</desc>
+  <rect width="1200" height="630" fill="#111827"/>
+  <text x="70" y="90" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">Example follow-up sequence</text>
+  <text x="70" y="132" font-family="Arial, sans-serif" font-size="20" fill="#cbd5e1">From first enquiry to review request</text>
+  <line x1="110" y1="315" x2="1090" y2="315" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <circle cx="110" cy="315" r="22" fill="#f97316"/><text x="110" y="390" font-size="22" font-weight="700" fill="#ffffff">Enquiry</text><text x="110" y="425" font-size="17" fill="#cbd5e1">Call or form</text>
+    <circle cx="355" cy="315" r="22" fill="#f97316"/><text x="355" y="390" font-size="22" font-weight="700" fill="#ffffff">Instant reply</text><text x="355" y="425" font-size="17" fill="#cbd5e1">Text and email</text>
+    <circle cx="600" cy="315" r="22" fill="#f97316"/><text x="600" y="390" font-size="22" font-weight="700" fill="#ffffff">Estimate</text><text x="600" y="425" font-size="17" fill="#cbd5e1">Follow-up sent</text>
+    <circle cx="845" cy="315" r="22" fill="#f97316"/><text x="845" y="390" font-size="22" font-weight="700" fill="#ffffff">Booked job</text><text x="845" y="425" font-size="17" fill="#cbd5e1">Reminder set</text>
+    <circle cx="1090" cy="315" r="22" fill="#f97316"/><text x="1090" y="390" font-size="22" font-weight="700" fill="#ffffff">Review</text><text x="1090" y="425" font-size="17" fill="#cbd5e1">After completion</text>
+  </g>
+</svg>

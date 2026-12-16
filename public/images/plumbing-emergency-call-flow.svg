@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Emergency plumbing call flow from missed call to booked job</title>
+  <desc id="desc">Coded diagram showing a missed emergency call, instant text-back, booking link and confirmed plumbing job.</desc>
+  <rect width="1200" height="630" fill="#111827"/>
+  <text x="70" y="90" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">Emergency call flow</text>
+  <text x="70" y="132" font-family="Arial, sans-serif" font-size="20" fill="#cbd5e1">Missed call to booked job, with no enquiry left silent</text>
+  <g font-family="Arial, sans-serif">
+    <g><rect x="70" y="230" width="220" height="150" rx="18" fill="#1f2937" stroke="#f97316" stroke-width="3"/><text x="95" y="290" font-size="24" font-weight="700" fill="#ffffff">Call missed</text><text x="95" y="330" font-size="18" fill="#cbd5e1">On a job or after hours</text></g>
+    <g><rect x="360" y="230" width="220" height="150" rx="18" fill="#1f2937" stroke="#f97316" stroke-width="3"/><text x="385" y="290" font-size="24" font-weight="700" fill="#ffffff">Text-back</text><text x="385" y="330" font-size="18" fill="#cbd5e1">Instant reply sent</text></g>
+    <g><rect x="650" y="230" width="220" height="150" rx="18" fill="#1f2937" stroke="#f97316" stroke-width="3"/><text x="675" y="290" font-size="24" font-weight="700" fill="#ffffff">Book online</text><text x="675" y="330" font-size="18" fill="#cbd5e1">Callback or visit booked</text></g>
+    <g><rect x="940" y="230" width="190" height="150" rx="18" fill="#f97316"/><text x="965" y="290" font-size="24" font-weight="700" fill="#ffffff">Job booked</text><text x="965" y="330" font-size="18" fill="#ffffff">Reminder set</text></g>
+    <path d="M295 305h55M585 305h55M875 305h55" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+    <text x="70" y="500" font-family="Arial, sans-serif" font-size="20" fill="#cbd5e1">Example workflow. Every step is tracked in one pipeline.</text>
+  </g>
+</svg>
