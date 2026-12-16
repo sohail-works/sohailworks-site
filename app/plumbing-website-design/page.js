@@ -40,7 +40,7 @@ export const metadata = {
 // ─── ─── FAQ ─── ───
 const PLUMBING_FAQS = [
   {
-    "q": "### What pages should a plumbing website have?",
+    "q": "What pages should a plumbing website have?",
     "a": "Start with a homepage, emergency page, service pages, area pages, about page, reviews and contact page. Add financing or maintenance pages only where you offer them. Each page should answer one buyer question clearly."
   },
   {
