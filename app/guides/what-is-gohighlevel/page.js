@@ -40,12 +40,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/what-is-gohighlevel",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "What Is GoHighLevel? A Plain Guide for Local Businesses",
     description:
       "What is GoHighLevel? A plain guide: an all-in-one CRM and marketing platform with funnels, bookings, missed-call text-back and follow-up in one place.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -53,6 +62,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "What Is GoHighLevel? A Plain Guide for Local Businesses",
     description:
       "What is GoHighLevel? A plain guide: an all-in-one CRM and marketing platform with funnels, bookings, missed-call text-back and follow-up in one place.",
@@ -76,7 +87,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/what-is-gohighlevel",
@@ -349,7 +360,7 @@ export default function WhatIsGoHighLevelPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 What Is GoHighLevel? A Plain Guide for Local Businesses
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 GoHighLevel is an all-in-one CRM and marketing platform for
                 agencies and local businesses. It puts the tools a business

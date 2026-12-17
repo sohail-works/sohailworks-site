@@ -39,6 +39,14 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/how-to-hire-a-gohighlevel-expert",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
@@ -46,6 +54,7 @@ export const metadata = {
       "How to Hire a GoHighLevel Expert: A Checklist | SohailWorks",
     description:
       "Hiring a GoHighLevel expert? Ask these 5 questions first, check the red flags, and know what week one should look like for US and UK businesses.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -53,6 +62,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "How to Hire a GoHighLevel Expert: A Checklist",
     description:
       "Hiring a GoHighLevel expert? Ask these 5 questions first, check the red flags, and know what week one should look like for US and UK businesses.",
@@ -76,7 +87,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/how-to-hire-a-gohighlevel-expert",
@@ -279,7 +290,7 @@ export default function HowToHireAGoHighLevelExpertPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 How to Hire a GoHighLevel Expert: A Checklist
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A GoHighLevel expert sets up your{" "}
                 <a

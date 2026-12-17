@@ -39,6 +39,14 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/next-js-vs-react",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
@@ -46,6 +54,7 @@ export const metadata = {
       "Next.js vs React: Which One Should Your Business Choose?",
     description:
       "Next.js vs React in plain words for business owners. Which is faster, better for Google, cheaper to build with, and right for your website or app?",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -53,6 +62,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "Next.js vs React: Which One Should Your Business Choose?",
     description:
       "Next.js vs React in plain words for business owners. Which is faster, better for Google, cheaper to build with, and right for your website or app?",
@@ -76,7 +87,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/next-js-vs-react",
@@ -246,7 +257,7 @@ export default function NextJsVsReactPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 Next.js vs React: Which One Should Your Business Choose?
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 If you are planning a website or a web app, you will hear two
                 names again and again:{" "}

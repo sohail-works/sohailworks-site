@@ -43,12 +43,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/woocommerce-website-development-cost",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "How Much Does a WooCommerce Website Cost to Build?",
     description:
       "A WooCommerce website costs a few hundred dollars DIY, $2,000-$5,000 for a small build, and $5,000-$15,000 custom. What moves the price, and the running costs.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -56,6 +65,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "How Much Does a WooCommerce Website Cost to Build?",
     description:
       "A WooCommerce website costs a few hundred dollars DIY, $2,000-$5,000 for a small build, and $5,000-$15,000 custom. What moves the price, and the running costs.",
@@ -79,7 +90,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/woocommerce-website-development-cost",
@@ -331,7 +342,7 @@ export default function WooCommerceWebsiteDevelopmentCostPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 How Much Does a WooCommerce Website Cost to Build?
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A WooCommerce website costs from a few hundred dollars if
                 you build it yourself to $2,000-$5,000 for a small
@@ -668,6 +679,13 @@ export default function WooCommerceWebsiteDevelopmentCostPage() {
                 WhatsApp Me
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* ── Further reading ── */}
+        <section className="pb-20">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="max-w-2xl text-[var(--text-secondary)]">Still choosing a platform? Read <a href="/blog/shopify-vs-wordpress" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">the store platform comparison for small businesses</a>.</p>
           </div>
         </section>
       </main>

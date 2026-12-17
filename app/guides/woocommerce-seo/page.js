@@ -48,6 +48,14 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/woocommerce-seo",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
@@ -55,6 +63,7 @@ export const metadata = {
       "WooCommerce SEO Guide 2026: Rank Your Products Step by Step",
     description:
       "WooCommerce SEO guide 2026: how Google ranks products, what to fix on product pages, AI search readiness and the monthly routine that keeps rankings growing.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -62,6 +71,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "WooCommerce SEO: How to Get Your Products Found on Google",
     description:
       "WooCommerce SEO guide 2026: how Google ranks products, what to fix on product pages, AI search readiness and the monthly routine that keeps rankings growing.",
@@ -85,7 +96,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage: "https://www.sohailworks.com/guides/woocommerce-seo",
   },
@@ -515,7 +526,7 @@ export default function WooCommerceSeoPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 WooCommerce SEO: How to Get Your Products Found on Google
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 Your store can have great products and still get no orders
                 from Google. If the product pages do not say clearly what
@@ -1029,6 +1040,13 @@ export default function WooCommerceSeoPage() {
                 WhatsApp Me
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* ── Further reading ── */}
+        <section className="pb-20">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="max-w-2xl text-[var(--text-secondary)]">Need it done for you? See <a href="/guides/woocommerce-seo-services" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">what store search optimisation help includes</a>.</p>
           </div>
         </section>
       </main>

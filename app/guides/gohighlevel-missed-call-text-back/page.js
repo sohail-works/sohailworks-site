@@ -37,12 +37,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/gohighlevel-missed-call-text-back",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "GoHighLevel Missed-Call Text-Back: How to Set It Up | SohailWorks",
     description:
       "A missed call should get a text back in under a minute. The 5 steps to set up GoHighLevel missed-call text-back, what can go wrong, and how to test it.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -50,6 +59,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "GoHighLevel Missed-Call Text-Back: How to Set It Up",
     description:
       "A missed call should get a text back in under a minute. The 5 steps to set up GoHighLevel missed-call text-back, what can go wrong, and how to test it.",
@@ -73,7 +84,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/gohighlevel-missed-call-text-back",
@@ -276,7 +287,7 @@ export default function GoHighLevelMissedCallTextBackPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 GoHighLevel Missed-Call Text-Back: How to Set It Up
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 Missed-call text-back is simple: when someone calls and you
                 miss it,{" "}

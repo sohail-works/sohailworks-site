@@ -36,6 +36,14 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/wordpress-speed-optimization",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
@@ -43,6 +51,7 @@ export const metadata = {
       "WordPress Speed Optimization: Make Your Website Load Faster",
     description:
       "WordPress speed optimization in plain words. What slows your site down, the fixes that actually work, and when to get help, for US and UK business owners.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -50,6 +59,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "WordPress Speed Optimization: How to Make Your Website Load Faster",
     description:
       "WordPress speed optimization in plain words. What slows your site down, the fixes that actually work, and when to get help, for US and UK business owners.",
@@ -73,7 +84,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/wordpress-speed-optimization",
@@ -244,7 +255,7 @@ export default function WordPressSpeedOptimizationPage() {
                 WordPress Speed Optimization: How to Make Your Website Load
                 Faster
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A slow website costs you customers twice. People leave before
                 they call you, and Google ranks fast sites above slow ones.
@@ -459,6 +470,13 @@ export default function WordPressSpeedOptimizationPage() {
                 WhatsApp Me
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* ── Further reading ── */}
+        <section className="pb-20">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="max-w-2xl text-[var(--text-secondary)]">New to the platform? See <a href="/guides/wordpress-org-vs-wordpress-com" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">which version gives you full control</a>.</p>
           </div>
         </section>
       </main>

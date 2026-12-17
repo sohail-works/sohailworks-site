@@ -13,6 +13,14 @@ export const metadata = {
       "Websites and GoHighLevel lead follow-up systems for local service businesses.",
     url: "https://www.sohailworks.com/industries",
     type: "website",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
 };
 
@@ -119,6 +127,13 @@ export default function IndustriesPage() {
           <ArrowRight size={16} />
         </Link>
       </div>
+
+    {/* ── Further reading ── */}
+    <section className="pb-20">
+      <div className="mx-auto max-w-6xl px-6">
+        <p className="max-w-2xl text-[var(--text-secondary)]">New here? Start with <a href="/blog/sohailworks-blog-gohighlevel-wordpress-ai-automation" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">notes on automation, websites and AI follow-up</a>. A local example: <a href="/guides/how-much-do-driving-lessons-cost-in-birmingham" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">what driving lessons cost in Birmingham</a> shows how local cost pages earn enquiries.</p>
+      </div>
+    </section>
     </main>
   );
 }

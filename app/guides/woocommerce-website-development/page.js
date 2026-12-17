@@ -47,6 +47,14 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/woocommerce-website-development",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
@@ -54,6 +62,7 @@ export const metadata = {
       "WooCommerce Website Development 2026: Build a Store That Sells",
     description:
       "WooCommerce website development in 2026: store setup step by step, products, payments and checkout, DIY or agency, and what hiring costs.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -61,6 +70,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "WooCommerce Website Development 2026: Build a Store That Sells",
     description:
       "WooCommerce website development in 2026: store setup step by step, products, payments and checkout, DIY or agency, and what hiring costs.",
@@ -84,7 +95,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/woocommerce-website-development",
@@ -392,7 +403,7 @@ export default function WooCommerceWebsiteDevelopmentPage() {
                 WooCommerce Website Development: How to Build an Online
                 Store That Sells
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A shop website is not a brochure with a buy button. It is a
                 machine that takes money, and every part of it has to work:
@@ -794,6 +805,13 @@ export default function WooCommerceWebsiteDevelopmentPage() {
                 WhatsApp Me
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* ── Further reading ── */}
+        <section className="pb-20">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="max-w-2xl text-[var(--text-secondary)]">Once the store is live, see <a href="/guides/woocommerce-seo-services" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">what ongoing store search help covers</a>.</p>
           </div>
         </section>
       </main>

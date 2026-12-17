@@ -41,6 +41,14 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/are-highlevel-wordpress-sites-fast-and-reliable",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
@@ -48,6 +56,7 @@ export const metadata = {
       "Are HighLevel WordPress Sites Fast and Reliable? | SohailWorks",
     description:
       "Are HighLevel WordPress sites fast and reliable? Yes, when built right. See what makes one fast, what slows it down, and how to check yours.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -55,6 +64,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "Are HighLevel WordPress Sites Fast and Reliable?",
     description:
       "Are HighLevel WordPress sites fast and reliable? Yes, when built right. See what makes one fast, what slows it down, and how to check yours.",
@@ -78,7 +89,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/are-highlevel-wordpress-sites-fast-and-reliable",
@@ -248,7 +259,7 @@ export default function AreHighLevelWordPressSitesPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 Are HighLevel WordPress Sites Fast and Reliable?
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 You have probably heard two opposite claims. One says
                 HighLevel sites are slow and unreliable. The other says they

@@ -53,6 +53,14 @@ export const metadata = {
     url: "https://www.sohailworks.com/gohighlevel-expert",
     siteName: "SohailWorks",
     type: "website",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
@@ -60,6 +68,7 @@ export const metadata = {
       "GoHighLevel Expert | Setup, Funnels & Automation | SohailWorks",
     description:
       "Your go high level expert for US and UK small businesses. I set up GoHighLevel funnels, CRM and automation so no lead ever goes cold.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -853,6 +862,13 @@ export default function GoHighLevelPage() {
                 WhatsApp Me
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* ── Further reading ── */}
+        <section className="pb-20">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="max-w-2xl text-[var(--text-secondary)]">Want the detail first? See <a href="/blog/gohighlevel-crm" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">how pipelines and follow-up are set up</a>.</p>
           </div>
         </section>
       </main>

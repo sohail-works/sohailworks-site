@@ -42,12 +42,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/how-to-recover-a-hacked-wordpress-site",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "How to Recover a Hacked WordPress Site in 2026: Step-by-Step Guide",
     description:
       "How to recover a hacked WordPress site in 2026: lock it down, restore it clean, reset every password, clear the Google warning, then harden it.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -55,6 +64,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "How to Recover a Hacked WordPress Site in 2026: Step-by-Step Guide",
     description:
       "How to recover a hacked WordPress site in 2026: lock it down, restore it clean, reset every password, clear the Google warning, then harden it.",
@@ -78,7 +89,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/how-to-recover-a-hacked-wordpress-site",
@@ -470,7 +481,7 @@ export default function RecoverHackedWordPressSitePage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 How to Recover a Hacked WordPress Site
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 Your WordPress site is hacked. That is a bad morning, but
                 it is not the end of the site. A hacked site can be

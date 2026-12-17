@@ -46,7 +46,7 @@ export const metadata = {
         url: "https://www.sohailworks.com/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "SohailWorks — GoHighLevel Expert, WordPress & Next.js Developer",
+        alt: "SohailWorks, GoHighLevel Expert, WordPress & Next.js Developer",
       },
     ],
   },
@@ -72,7 +72,6 @@ const jsonLd = [
     email: "sohail@sohailworks.com",
     telephone: "+44 7512 281222",
     knowsAbout: ["GoHighLevel", "WordPress", "React", "Next.js", "CRM automation"],
-    areaServed: ["US", "GB"],
     url: "https://www.sohailworks.com",
     worksFor: { "@id": "https://www.sohailworks.com/#organization" },
     sameAs: [
@@ -91,7 +90,7 @@ const jsonLd = [
     "@id": "https://www.sohailworks.com/#organization",
     name: "SohailWorks",
     url: "https://www.sohailworks.com",
-    logo: "https://www.sohailworks.com/images/logo.svg",
+    logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     description:
       "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
     founder: { "@id": "https://www.sohailworks.com/#sohail-ashraf" },
@@ -118,8 +117,7 @@ const jsonLd = [
       telephone: "+44 7512 281222",
       email: "sohail@sohailworks.com",
       contactType: "sales",
-      areaServed: ["US", "GB"],
-    },
+      },
   },
   {
     "@context": "https://schema.org",
@@ -129,7 +127,6 @@ const jsonLd = [
     url: "https://www.sohailworks.com",
     description:
       "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
-    founder: { "@id": "https://www.sohailworks.com/#sohail-ashraf" },
     email: "sohail@sohailworks.com",
     telephone: "+44 7512 281222",
     address: {

@@ -40,12 +40,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/gohighlevel-pricing",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "GoHighLevel Pricing: What Does It Cost in 2026?",
     description:
       "GoHighLevel pricing 2026: real monthly totals for Starter $97, Unlimited $297 and Founder $497, plus the add-ons and usage that push the bill up.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -53,6 +62,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "GoHighLevel Pricing: What Does It Cost in 2026?",
     description:
       "GoHighLevel pricing 2026: real monthly totals for Starter $97, Unlimited $297 and Founder $497, plus the add-ons and usage that push the bill up.",
@@ -76,7 +87,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/gohighlevel-pricing",
@@ -483,7 +494,7 @@ export default function GoHighLevelPricingPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 GoHighLevel Pricing: What Does It Cost in 2026?
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 <a
                   href="/guides/what-is-gohighlevel"

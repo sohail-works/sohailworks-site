@@ -37,12 +37,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/custom-web-app-vs-wordpress",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Custom Web App or WordPress: What Fits You? | SohailWorks",
     description:
       "A custom React and Next.js app earns its keep when WordPress cannot do the job: workflows, dashboards and portals. When WordPress is enough, and when it is not.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -50,6 +59,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "Custom Web App or WordPress: Which Does Your Business Need?",
     description:
       "A custom React and Next.js app earns its keep when WordPress cannot do the job: workflows, dashboards and portals. When WordPress is enough, and when it is not.",
@@ -73,7 +84,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/custom-web-app-vs-wordpress",
@@ -263,7 +274,7 @@ export default function CustomWebAppVsWordPressPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 Custom Web App or WordPress: Which Does Your Business Need?
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 <a
                   href="/guides/wordpress-or-gohighlevel"
@@ -486,6 +497,13 @@ export default function CustomWebAppVsWordPressPage() {
             </div>
           </div>
         </section>
+
+      {/* ── Further reading ── */}
+      <section className="pb-20">
+        <div className="mx-auto max-w-6xl px-6">
+          <p className="max-w-2xl text-[var(--text-secondary)]">Planning a first version? Start with <a href="/guides/how-much-does-it-cost-to-build-an-mvp" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">what drives the cost of a first release</a>.</p>
+        </div>
+      </section>
       </main>
       <Footer />
     </>

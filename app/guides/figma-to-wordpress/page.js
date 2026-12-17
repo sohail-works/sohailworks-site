@@ -34,6 +34,14 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/figma-to-wordpress",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
@@ -41,6 +49,7 @@ export const metadata = {
       "Figma to WordPress: How Your Design Becomes a Website",
     description:
       "Figma to WordPress in plain words. How a design becomes a fast, editable WordPress site, what to check first, and when to convert or rebuild.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -48,6 +57,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "Figma to WordPress: How Your Design Becomes a Real Website",
     description:
       "Figma to WordPress in plain words. How a design becomes a fast, editable WordPress site, what to check first, and when to convert or rebuild.",
@@ -71,7 +82,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/figma-to-wordpress",
@@ -241,7 +252,7 @@ export default function FigmaToWordPressPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 Figma to WordPress: How Your Design Becomes a Real Website
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 You have a design in Figma and it looks great. Now it needs
                 to become a real website that{" "}

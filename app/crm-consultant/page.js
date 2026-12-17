@@ -37,12 +37,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/crm-consultant",
     siteName: "SohailWorks",
     type: "website",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "CRM Consultant | GoHighLevel CRM Setup from $500 | SohailWorks",
     description:
       "A CRM consultant for US and UK small businesses. I set up GoHighLevel CRM and pipelines from $500, so no lead is ever lost.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -658,6 +667,13 @@ export default function CrmConsultantPage() {
                 WhatsApp Me
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* ── Further reading ── */}
+        <section className="pb-20">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="max-w-2xl text-[var(--text-secondary)]">Want the detail first? See <a href="/blog/gohighlevel-crm" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">how the CRM side is set up, pipeline by pipeline</a> before you decide.</p>
           </div>
         </section>
       </main>

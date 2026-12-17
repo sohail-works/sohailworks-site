@@ -25,23 +25,32 @@ export const metadata = {
   publisher: "SohailWorks",
   title: "GoHighLevel vs Jobber and Housecall Pro | SohailWorks",
   description:
-    "Jobber and Housecall Pro are built for scheduling and invoicing. GoHighLevel is built for everything around the job. When to use each, and when to run both together.",
+    "Jobber and Housecall Pro handle scheduling and invoicing. GoHighLevel handles everything around the job. When to use each, and when to run both.",
   alternates: {
     canonical: "https://www.sohailworks.com/guides/gohighlevel-vs-jobber",
   },
   openGraph: {
     title: "GoHighLevel vs Jobber and Housecall Pro | SohailWorks",
     description:
-      "Jobber and Housecall Pro are built for scheduling and invoicing. GoHighLevel is built for everything around the job. When to use each, and when to run both together.",
+      "Jobber and Housecall Pro handle scheduling and invoicing. GoHighLevel handles everything around the job. When to use each, and when to run both.",
     url: "https://www.sohailworks.com/guides/gohighlevel-vs-jobber",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "GoHighLevel vs Jobber and Housecall Pro | SohailWorks",
     description:
-      "Jobber and Housecall Pro are built for scheduling and invoicing. GoHighLevel is built for everything around the job. When to use each, and when to run both together.",
+      "Jobber and Housecall Pro handle scheduling and invoicing. GoHighLevel handles everything around the job. When to use each, and when to run both.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -49,9 +58,11 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "GoHighLevel vs Jobber and Housecall Pro",
     description:
-      "Jobber and Housecall Pro are built for scheduling and invoicing. GoHighLevel is built for everything around the job. When to use each, and when to run both together.",
+      "Jobber and Housecall Pro handle scheduling and invoicing. GoHighLevel handles everything around the job. When to use each, and when to run both.",
     author: {
       "@type": "Person",
       "@id": "https://www.sohailworks.com/#sohail-ashraf",
@@ -72,7 +83,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/gohighlevel-vs-jobber",
@@ -273,7 +284,7 @@ export default function GoHighLevelVsJobberPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 GoHighLevel vs Jobber and Housecall Pro
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 This is not a fight between two tools. Jobber and Housecall
                 Pro are built for scheduling and invoicing, the job itself.

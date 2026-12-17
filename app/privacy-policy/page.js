@@ -5,7 +5,7 @@ const Footer = dynamic(() => import("@/components/Footer"));
 export const metadata = {
   title: "Privacy Policy | SohailWorks",
   description:
-    "How SohailWorks collects, uses and protects personal information sent through this website.",
+    "How SohailWorks collects, uses and protects personal information sent through this website, including contact form details, cookies and your rights.",
   alternates: { canonical: "https://www.sohailworks.com/privacy-policy" },
 };
 

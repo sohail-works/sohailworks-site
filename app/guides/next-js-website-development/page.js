@@ -41,6 +41,14 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/next-js-website-development",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
@@ -48,6 +56,7 @@ export const metadata = {
       "Next.js Website Development: Fast Websites That Rank on Google",
     description:
       "Next.js website development in plain words: what a Next.js website is, why it loads fast and ranks well, and when it is the right choice for your business.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -55,6 +64,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "Next.js Website Development: A Fast Website That Ranks on Google",
     description:
       "Next.js website development in plain words: what a Next.js website is, why it loads fast and ranks well, and when it is the right choice for your business.",
@@ -78,7 +89,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/next-js-website-development",
@@ -279,7 +290,7 @@ export default function NextJsWebsiteDevelopmentPage() {
                 Next.js Website Development: A Fast Website That Ranks on
                 Google
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 Your customers will not wait for a slow website. On a phone,
                 on a slow connection, a site has about two seconds before

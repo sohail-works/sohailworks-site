@@ -49,12 +49,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/wordpress-development-services",
     siteName: "SohailWorks",
     type: "website",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "WordPress Development Services | SohailWorks",
     description:
       "WordPress development services for US & UK small businesses: custom websites, WooCommerce stores and redesigns, built fast and kept running with care plans.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -783,6 +792,13 @@ export default function WordPressDevelopmentServicesPage() {
                 WhatsApp Me
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* ── Further reading ── */}
+        <section className="pb-20">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="max-w-2xl text-[var(--text-secondary)]">Choosing a platform? Read <a href="/blog/shopify-vs-wordpress" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">the honest store platform comparison</a> and <a href="/guides/wordpress-org-vs-wordpress-com" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">which WordPress version suits a business site</a>. New here? Start with <a href="/blog/sohailworks-blog-gohighlevel-wordpress-ai-automation" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">notes on automation, websites and AI follow-up</a>.</p>
           </div>
         </section>
       </main>

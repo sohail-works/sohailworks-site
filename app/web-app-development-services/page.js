@@ -46,12 +46,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/web-app-development-services",
     siteName: "SohailWorks",
     type: "website",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Web App Development Services | SohailWorks",
     description:
       "Web app development services for US & UK businesses: React & Next.js web apps, MVPs and dashboards that ship fast. Clean code, on time.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 

@@ -44,12 +44,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/gohighlevel-vs-hubspot",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "GoHighLevel vs HubSpot: Which One Should You Pick?",
     description:
       "GoHighLevel vs HubSpot for small business: one flat price with CRM, funnels and automation, or a free CRM that gets expensive as you grow. Honest comparison.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -57,6 +66,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "GoHighLevel vs HubSpot: Which One Should You Pick?",
     description:
       "GoHighLevel vs HubSpot for small business: one flat price with CRM, funnels and automation, or a free CRM that gets expensive as you grow. Honest comparison.",
@@ -80,7 +91,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/gohighlevel-vs-hubspot",
@@ -396,7 +407,7 @@ export default function GoHighLevelVsHubSpotPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 GoHighLevel vs HubSpot: Which One Should You Pick?
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 GoHighLevel and HubSpot solve the same problem in opposite
                 ways.{" "}

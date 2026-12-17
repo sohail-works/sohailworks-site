@@ -47,6 +47,14 @@ export const metadata = {
     url: "https://www.sohailworks.com/roofing-website-design",
     siteName: "SohailWorks",
     type: "website",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
@@ -54,6 +62,7 @@ export const metadata = {
       "Roofing Website Design With GoHighLevel Lead Follow-Up | SohailWorks",
     description:
       "A roofing website that turns enquiries into booked inspections, with GoHighLevel follow-up behind every form, call and estimate.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -780,6 +789,13 @@ export default function RoofingWebsiteDesignPage() {
                 WhatsApp Me
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* ── Further reading ── */}
+        <section className="pb-20">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="max-w-2xl text-[var(--text-secondary)]">Already using field service software? See <a href="/guides/gohighlevel-vs-jobber" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">how follow-up tools compare with scheduling apps</a>.</p>
           </div>
         </section>
       </main>

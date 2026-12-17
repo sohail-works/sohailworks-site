@@ -8,13 +8,12 @@ import { motion, AnimatePresence } from "motion/react";
 const REVIEWS = [
   {
     name: "isaacsolomon777",
-    image: "/images/reviews/isaacsolomon777.webp",
     quote: "A great experience working with Sohail again, the project details were delivered exactly as requested. I highly recommend these services to anyone serious about building a reputable site or product for themselves or their business. Thank you!",
     source: "Fiverr",
   },
   {
     name: "nourdamerji",
-    image: "/images/reviews/nourdamerji.webp",
+    image: "/images/reviews/nourdamerji.jpg",
     quote: "i'm more than happy of the work that he did, i highly recommand Sohail if you want to be sure that you will get what you want",
     source: "Fiverr",
   },
@@ -26,13 +25,11 @@ const REVIEWS = [
   },
   {
     name: "nonstopfor",
-    image: "/images/reviews/nonstopfor.webp",
     quote: "Working with Sohail has been an INCREDIBLE experience! His code expertise and attention to detail not only met but EXCEEDED my expectations. His proactive communication and quick responsiveness made the process smooth and stress-free. 👏",
     source: "Fiverr",
   },
   {
     name: "asad_alam",
-    image: "/images/reviews/asad_alam.webp",
     quote: "The best agent you can find online to get your website done. I am very happy and satisfied with the service! Highly recommended.",
     source: "Fiverr",
   },
@@ -44,19 +41,16 @@ const REVIEWS = [
   },
   {
     name: "zapzteam",
-    image: "/images/reviews/zapzteam.webp",
     quote: "I wanted to take a moment to express my heartfelt gratitude for the exceptional work you did on my recent project. Your dedication, attention to detail, and professionalism truly exceeded my expectations. It’s clear that you put a lot of effort into delivering high-quality results. I highly recommend this seller to anyone looking for top-notch service and outstanding results. If you’re considering hiring a freelancer, look no further this seller is the best choice! Thank you once again for your excellent work. I look forward to collaborating with you on future projects.",
     source: "Fiverr",
   },
   {
     name: "nritter1993",
-    image: "/images/reviews/nritter1993.webp",
     quote: "Sohail took care of my LearnDash functionality issue and went above and beyond, helping optimize my site!! Very prompt. Everything delivered as intended! 10 out of 10!!",
     source: "Fiverr",
   },
   {
     name: "dotunogundare",
-    image: "/images/reviews/dotunogundare.webp",
     quote: "Sohail is one of the best guys I have hired online. He is quite proficient in what he does. He did not only solve my problems, he identify potential problems that I wasn't aware of and helped me to save some costs. It is not easy to find such a sincere professional. Now I am happy to come back to fiverr because of my experience with Sohail.",
     source: "Fiverr",
   },

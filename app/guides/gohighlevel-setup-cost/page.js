@@ -38,12 +38,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/gohighlevel-setup-cost",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "What Affects the Cost of a GoHighLevel Setup? | SohailWorks",
     description:
       "GoHighLevel setup cost depends on build size. See the 6 factors that move the price, what a setup includes, and how to get a fixed quote.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -51,6 +60,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "What Affects the Cost of a GoHighLevel Setup?",
     description:
       "GoHighLevel setup cost depends on build size. See the 6 factors that move the price, what a setup includes, and how to get a fixed quote.",
@@ -74,7 +85,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/gohighlevel-setup-cost",
@@ -284,7 +295,7 @@ export default function GoHighLevelSetupCostPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 What Affects the Cost of a GoHighLevel Setup?
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A GoHighLevel setup has no single price, because no two setups
                 are the same size. A basic{" "}

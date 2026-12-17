@@ -6,16 +6,16 @@ import { PlumbingFollowUpSequenceVisual } from "@/components/PlumbingFollowUpSeq
 import { ArrowRight, Home } from "lucide-react";
 
 export const metadata = {
-  title: "Plumbing Website Design: What Ranks and Books Jobs (2027) | SohailWorks",
+  title: "Plumbing Website Design That Books Jobs (2027) | SohailWorks",
   description:
-    "Plumbing website design for US and UK plumbers, with missed-call text-back and follow-up that books jobs.",
+    "Plumbing website design for US and UK plumbers, with missed-call text-back, fast follow-up and booking pages that turn enquiries into booked jobs.",
   alternates: {
     canonical: "https://www.sohailworks.com/plumbing-website-design",
   },
   openGraph: {
-    title: "Plumbing Website Design: What Ranks and Books Jobs (2027) | SohailWorks",
+    title: "Plumbing Website Design That Books Jobs (2027) | SohailWorks",
     description:
-      "Plumbing website design for US and UK plumbers, with missed-call text-back and follow-up that books jobs.",
+      "Plumbing website design for US and UK plumbers, with missed-call text-back, fast follow-up and booking pages that turn enquiries into booked jobs.",
     url: "https://www.sohailworks.com/plumbing-website-design",
     siteName: "SohailWorks",
     type: "website",
@@ -30,9 +30,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Plumbing Website Design: What Ranks and Books Jobs (2027) | SohailWorks",
+    title: "Plumbing Website Design That Books Jobs (2027) | SohailWorks",
     description:
-      "Plumbing website design for US and UK plumbers, with missed-call text-back and follow-up that books jobs.",
+      "Plumbing website design for US and UK plumbers, with missed-call text-back, fast follow-up and booking pages that turn enquiries into booked jobs.",
     images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
@@ -73,9 +73,9 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "Plumbing Website Design: What Ranks and Books Jobs (2027)",
+    name: "Plumbing Website Design That Books Jobs (2027)",
     description:
-      "Plumbing website design for US and UK plumbers, with missed-call text-back and follow-up that books jobs.",
+      "Plumbing website design for US and UK plumbers, with missed-call text-back, fast follow-up and booking pages that turn enquiries into booked jobs.",
     url: "https://www.sohailworks.com/plumbing-website-design",
     serviceType: "Plumbing Website Design and GoHighLevel Lead Follow-Up",
     provider: {
@@ -938,7 +938,7 @@ export default function PlumbingWebsiteDesignPage() {
               </div>
 
               <h1 className="text-center font-display text-4xl font-semibold capitalize leading-snug md:text-left md:text-6xl md:font-normal md:leading-tight">
-                Plumbing Website Design: What Ranks and Books Jobs (2027)
+                Plumbing Website Design That Books Jobs (2027)
               </h1>
 
               <div className="mx-auto h-[3px] w-32 rounded-full bg-gradient-brand md:mx-0"></div>
@@ -1143,6 +1143,13 @@ export default function PlumbingWebsiteDesignPage() {
                 WhatsApp Me
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* ── Further reading ── */}
+        <section className="pb-20">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="max-w-2xl text-[var(--text-secondary)]">Already using field service software? See <a href="/guides/gohighlevel-vs-jobber" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">how follow-up tools compare with scheduling apps</a>.</p>
           </div>
         </section>
       </main>

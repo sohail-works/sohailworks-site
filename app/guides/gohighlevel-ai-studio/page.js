@@ -45,12 +45,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/gohighlevel-ai-studio",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "GoHighLevel AI Studio: What It Is and How to Set It Up",
     description:
       "GoHighLevel AI Studio turns a plain-word prompt into a website or landing page. What it builds, what it costs, and the setup steps, in order.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -58,6 +67,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "GoHighLevel AI Studio: What It Is and How to Set It Up",
     description:
       "GoHighLevel AI Studio turns a plain-word prompt into a website or landing page. What it builds, what it costs, and the setup steps, in order.",
@@ -81,7 +92,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/gohighlevel-ai-studio",
@@ -370,7 +381,7 @@ export default function GoHighLevelAiStudioPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 GoHighLevel AI Studio: What It Is and How to Set It Up
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A small business needs a landing page for a new offer. The
                 classic builder means hours of dragging sections, or

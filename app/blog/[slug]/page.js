@@ -35,11 +35,13 @@ export async function generateMetadata({ params }) {
       modifiedTime: post.dateModified,
       authors: ["Sohail Ashraf"],
       tags: post.tags,
+      images: [{ url: "https://www.sohailworks.com/og-image.jpg", width: 1200, height: 630, alt: post.title }],
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.description,
+      images: ["https://www.sohailworks.com/og-image.jpg"],
     },
   };
 }
@@ -59,6 +61,7 @@ export default async function BlogPostPage({ params }) {
       description: post.description,
       datePublished: post.datePublished,
       dateModified: post.dateModified,
+      image: "https://www.sohailworks.com/og-image.jpg",
       articleSection: post.category,
       keywords: post.tags.join(", "),
       author: {
@@ -74,7 +77,7 @@ export default async function BlogPostPage({ params }) {
         "@id": "https://www.sohailworks.com/#organization",
         name: "SohailWorks",
         url: "https://www.sohailworks.com",
-        logo: "https://www.sohailworks.com/images/logo.svg",
+        logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
       },
       mainEntityOfPage: url,
     },
@@ -133,7 +136,7 @@ export default async function BlogPostPage({ params }) {
                 <GuideAuthor />
               </div>
               <p className="mt-4 text-sm text-[var(--text-muted)]">
-                Published {post.datePublished} · Updated {post.dateModified} ·{" "}
+                Published <time dateTime={post.datePublished}>{post.datePublished}</time> · Updated <time dateTime={post.dateModified}>{post.dateModified}</time> ·{" "}
                 {post.readingTime}
               </p>
               <p className="mt-6 text-lg leading-relaxed text-[var(--text-secondary)]">

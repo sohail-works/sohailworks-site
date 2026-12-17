@@ -44,12 +44,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/woocommerce-seo-services",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "WooCommerce SEO Services: What You Get and What They Cost",
     description:
       "A WooCommerce SEO service does the technical fixes, product SEO and content your store needs to rank. What is included, how to judge one, and what it costs.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -57,6 +66,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "WooCommerce SEO Services: What You Get and What They Cost",
     description:
       "A WooCommerce SEO service does the technical fixes, product SEO and content your store needs to rank. What is included, how to judge one, and what it costs.",
@@ -80,7 +91,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/woocommerce-seo-services",
@@ -334,7 +345,7 @@ export default function WooCommerceSeoServicesPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 WooCommerce SEO Services: What You Get and What They Cost
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 A WooCommerce SEO service is the work done for you: the
                 technical fixes, the product optimisation and the content

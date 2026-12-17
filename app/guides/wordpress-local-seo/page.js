@@ -39,6 +39,14 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/wordpress-local-seo",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
@@ -46,6 +54,7 @@ export const metadata = {
       "WordPress Local SEO: Complete 2026 Setup Guide",
     description:
       "WordPress local SEO 2026: Google Business Profile setup, citations, reviews and local pages, so customers near you find you first on Google and on the map.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -53,6 +62,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "WordPress Local SEO: How Customers Near You Find You on Google",
     description:
       "WordPress local SEO 2026: Google Business Profile setup, citations, reviews and local pages, so customers near you find you first on Google and on the map.",
@@ -76,7 +87,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/wordpress-local-seo",
@@ -498,7 +509,7 @@ export default function WordpressLocalSeoPage() {
                 WordPress Local SEO: How Customers Near You Find You on
                 Google
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 Most local businesses do not need the whole internet. They
                 need the people in their own town. When someone nearby
@@ -1039,6 +1050,13 @@ export default function WordpressLocalSeoPage() {
                 WhatsApp Me
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* ── Further reading ── */}
+        <section className="pb-20">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="max-w-2xl text-[var(--text-secondary)]">A local example: <a href="/guides/how-much-do-driving-lessons-cost-in-birmingham" className="text-[var(--primary)] underline underline-offset-2 hover:opacity-80">what driving lessons cost in Birmingham</a> shows how local cost pages earn enquiries.</p>
           </div>
         </section>
       </main>

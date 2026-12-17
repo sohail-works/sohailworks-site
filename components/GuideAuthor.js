@@ -1,5 +1,5 @@
 // ─── Guide author ───
-export default function GuideAuthor() {
+export default function GuideAuthor({ updated }) {
   return (
     <div className="mt-5 flex items-center gap-3">
       <img
@@ -16,6 +16,19 @@ export default function GuideAuthor() {
         </a>{" "}
         · GoHighLevel Expert, WordPress &amp; Next.js Developer · 5+ years,
         100+ orders
+        {updated ? (
+          <>
+            {" "}· Last updated{" "}
+            <time dateTime={updated}>
+              {new Date(updated + "T00:00:00Z").toLocaleDateString("en-GB", {
+                day: "numeric",
+                month: "long",
+                year: "numeric",
+                timeZone: "UTC",
+              })}
+            </time>
+          </>
+        ) : null}
       </p>
     </div>
   );

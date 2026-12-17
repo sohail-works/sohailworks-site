@@ -38,6 +38,14 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/wordpress-org-vs-wordpress-com",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
@@ -45,6 +53,7 @@ export const metadata = {
       "WordPress.org vs WordPress.com: Which One Is Right for You?",
     description:
       "WordPress.org vs WordPress.com in plain words. One you own, one you rent. See the real cost, control and SEO differences for small businesses.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -52,6 +61,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "WordPress.org vs WordPress.com: Which One Is Right for Your Business?",
     description:
       "WordPress.org vs WordPress.com in plain words. One you own, one you rent. See the real cost, control and SEO differences for small businesses.",
@@ -75,7 +86,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/wordpress-org-vs-wordpress-com",
@@ -246,7 +257,7 @@ export default function WordPressOrgVsWordPressComPage() {
                 WordPress.org vs WordPress.com: Which One Is Right for Your
                 Business?
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 WordPress powers a huge share of the web, but the name hides
                 a split. WordPress.org and WordPress.com look the same and

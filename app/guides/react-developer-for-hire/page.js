@@ -35,6 +35,14 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/react-developer-for-hire",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
@@ -42,6 +50,7 @@ export const metadata = {
       "React Developer for Hire: How to Find the Right One",
     description:
       "React developer for hire in plain words. What a React developer does, how to check their work, and freelancer vs agency for US and UK owners.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -49,6 +58,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "React Developer for Hire: How to Find the Right One for Your Business",
     description:
       "React developer for hire in plain words. What a React developer does, how to check their work, and freelancer vs agency for US and UK owners.",
@@ -72,7 +83,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/react-developer-for-hire",
@@ -243,7 +254,7 @@ export default function ReactDeveloperForHirePage() {
                 React Developer for Hire: How to Find the Right One for Your
                 Business
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 You need a{" "}
                 <a

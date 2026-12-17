@@ -36,12 +36,21 @@ export const metadata = {
     url: "https://www.sohailworks.com/guides/wordpress-or-gohighlevel",
     siteName: "SohailWorks",
     type: "article",
+      images: [
+        {
+          url: "https://www.sohailworks.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
+        },
+      ],
   },
   twitter: {
     card: "summary_large_image",
     title: "GoHighLevel vs WordPress 2026: Honest Comparison | SohailWorks",
     description:
       "GoHighLevel vs WordPress 2026: total cost, plugin stack maths, hybrid setup and the decision rule. WordPress wins on SEO, GoHighLevel on leads and follow-up.",
+      images: ["https://www.sohailworks.com/og-image.jpg"],
   },
 };
 
@@ -49,6 +58,8 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    dateModified: "2026-12-17",
+    image: "https://www.sohailworks.com/og-image.jpg",
     headline: "WordPress or GoHighLevel for a Local Business Website?",
     description:
       "GoHighLevel vs WordPress 2026: total cost, plugin stack maths, hybrid setup and the decision rule. WordPress wins on SEO, GoHighLevel on leads and follow-up.",
@@ -72,7 +83,7 @@ const jsonLd = [
       "@id": "https://www.sohailworks.com/#organization",
       name: "SohailWorks",
       url: "https://www.sohailworks.com",
-      logo: "https://www.sohailworks.com/images/logo.svg",
+      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/wordpress-or-gohighlevel",
@@ -454,7 +465,7 @@ export default function WordPressOrGoHighLevelPage() {
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
                 WordPress or GoHighLevel for a Local Business Website?
               </h1>
-              <GuideAuthor />
+              <GuideAuthor updated="2026-12-17" />
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 WordPress and GoHighLevel are not the same kind of tool.
                 WordPress is a website platform: pages, blog posts and{" "}
