@@ -1,12 +1,8 @@
-// Step 7 - Guide 5: WordPress or GoHighLevel for a local business website
 // Route: app/guides/wordpress-or-gohighlevel/page.js
-// Destination file: app/guides/wordpress-or-gohighlevel/page.js
-// After push: add this URL to the sitemap (9th URL) and request indexing once in GSC.
 
 import dynamic from "next/dynamic";
 import { WordPressOrGHLVisual } from "@/components/WordPressOrGHLVisual";
 import FaqAccordion from "@/components/FaqAccordion";
-import GuideAuthor from "@/components/GuideAuthor";
 import {
   Globe,
   PenLine,
@@ -20,70 +16,80 @@ import {
 const Footer = dynamic(() => import("@/components/Footer"));
 
 export const metadata = {
-  authors: [{ name: "Sohail Ashraf", url: "https://www.sohailworks.com" }],
-  creator: "Sohail Ashraf",
-  publisher: "SohailWorks",
-  title: "GoHighLevel vs WordPress 2026: Honest Comparison | SohailWorks",
+  title: "GoHighLevel vs WordPress: Which to Pick? | SohailWorks",
   description:
-    "GoHighLevel vs WordPress 2026: total cost, plugin stack maths, hybrid setup and the decision rule. WordPress wins on SEO, GoHighLevel on leads and follow-up.",
+    "GoHighLevel vs WordPress compared: pricing, SEO, CRM, funnels and ownership, plus when using both is the smarter pick.",
   alternates: {
     canonical: "https://www.sohailworks.com/guides/wordpress-or-gohighlevel",
   },
   openGraph: {
-    title: "GoHighLevel vs WordPress 2026: Honest Comparison | SohailWorks",
+    title: "GoHighLevel vs WordPress: Which to Pick? | SohailWorks",
     description:
-      "GoHighLevel vs WordPress 2026: total cost, plugin stack maths, hybrid setup and the decision rule. WordPress wins on SEO, GoHighLevel on leads and follow-up.",
+      "GoHighLevel vs WordPress compared: pricing, SEO, CRM, funnels and ownership, plus when using both is the smarter pick.",
     url: "https://www.sohailworks.com/guides/wordpress-or-gohighlevel",
     siteName: "SohailWorks",
     type: "article",
-      images: [
-        {
-          url: "https://www.sohailworks.com/og-image.jpg",
-          width: 1200,
-          height: 630,
-          alt: "SohailWorks, GoHighLevel Expert, WordPress and Next.js Developer",
-        },
-      ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "GoHighLevel vs WordPress 2026: Honest Comparison | SohailWorks",
+    title: "GoHighLevel vs WordPress: Which to Pick? | SohailWorks",
     description:
-      "GoHighLevel vs WordPress 2026: total cost, plugin stack maths, hybrid setup and the decision rule. WordPress wins on SEO, GoHighLevel on leads and follow-up.",
-      images: ["https://www.sohailworks.com/og-image.jpg"],
+      "GoHighLevel vs WordPress compared: pricing, SEO, CRM, funnels and ownership, plus when using both is the smarter pick.",
   },
 };
+
+const GUIDE_FAQS = [
+  {
+    q: "Can GoHighLevel replace WordPress?",
+    a: "Yes, for a small lead-focused website with a few service pages and a simple blog. WordPress is the safer choice for a large blog, a busy online store, or a site that depends on specific plugins.",
+  },
+  {
+    q: "Can I use WordPress and GoHighLevel together?",
+    a: "Yes. Many businesses run a WordPress website with GoHighLevel behind it for funnels, CRM and follow-up. HighLevel's LeadConnector plugin connects forms, calendars and chat to WordPress, so you do not have to pick one and lose the other.",
+  },
+  {
+    q: "Is GoHighLevel a website builder?",
+    a: "It includes a website and funnel builder, but it is not a full website platform like WordPress. GoHighLevel is built for funnels, CRM and automation around the job, with pages attached.",
+  },
+  {
+    q: "Which one is better for SEO?",
+    a: "WordPress, for most local businesses. It gives you full control over pages, blog posts, URLs and technical SEO. GoHighLevel pages can rank and cover the basics, but WordPress is the stronger SEO tool.",
+  },
+  {
+    q: "How much does GoHighLevel cost compared with WordPress?",
+    a: "Expect $97 to $497 a month for GoHighLevel depending on the plan, with texts, calls and email billed by usage. WordPress has no licence fee, so your bill is hosting, domain, plugins and maintenance instead.",
+  },
+  {
+    q: "Which one launches faster?",
+    a: "GoHighLevel, when the job is a funnel and follow-up. A full WordPress site with blog and service pages takes longer to build properly, but it gives you more control once it is live.",
+  },
+  {
+    q: "Can I move my website later if I change my mind?",
+    a: "WordPress moves easily because you own the files and database and can change hosts. A GoHighLevel website has no supported one-click export, so leaving usually means rebuilding pages and automations elsewhere.",
+  },
+  {
+    q: "Which one should I pick?",
+    a: "Pick by the job. If content and SEO matter most, WordPress. If capturing leads and following up matters most, GoHighLevel. If both matter, use both. Book a free call and I will quote a fixed price before we start, with no hourly billing.",
+  },
+];
 
 const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    dateModified: "2026-12-17",
-    image: "https://www.sohailworks.com/og-image.jpg",
-    headline: "WordPress or GoHighLevel for a Local Business Website?",
+    headline: "GoHighLevel vs WordPress: Which One Should Your Business Pick?",
     description:
-      "GoHighLevel vs WordPress 2026: total cost, plugin stack maths, hybrid setup and the decision rule. WordPress wins on SEO, GoHighLevel on leads and follow-up.",
+      "GoHighLevel vs WordPress compared: pricing, SEO, CRM, funnels and ownership, plus when using both is the smarter pick.",
+    dateModified: "2026-12-29",
     author: {
       "@type": "Person",
-      "@id": "https://www.sohailworks.com/#sohail-ashraf",
       name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
-      image: "https://www.sohailworks.com/images/profile.webp",
-      jobTitle: "GoHighLevel Expert, WordPress & Next.js Developer",
-      description:
-        "I help US and UK small businesses turn more enquiries into booked clients through GoHighLevel automation and websites that convert.",
-      sameAs: [
-        "https://www.linkedin.com/in/sohailworksdotcom",
-        "https://github.com/sohail-works",
-        "https://www.fiverr.com/sohailr20",
-      ],
     },
     publisher: {
-      "@type": "Organization",
-      "@id": "https://www.sohailworks.com/#organization",
-      name: "SohailWorks",
+      "@type": "Person",
+      name: "Sohail Ashraf",
       url: "https://www.sohailworks.com",
-      logo: { "@type": "ImageObject", url: "https://www.sohailworks.com/images/logo.svg" },
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/wordpress-or-gohighlevel",
@@ -107,7 +113,7 @@ const jsonLd = [
       {
         "@type": "ListItem",
         position: 3,
-        name: "WordPress or GoHighLevel for a Local Business Website?",
+        name: "GoHighLevel vs WordPress: Which One Should Your Business Pick?",
         item: "https://www.sohailworks.com/guides/wordpress-or-gohighlevel",
       },
     ],
@@ -115,58 +121,76 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Can I use WordPress and GoHighLevel together?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. Many businesses run a WordPress website with GoHighLevel behind it for funnels, CRM and follow-up. The hybrid setup is WordPress in front for the site, blog and shop, and GoHighLevel behind it for forms, calendars and follow-up. You do not have to pick one and lose the other. The hybrid setup works, but check the connection when a form stops syncing: LeadConnector, the WordPress plugin that links the two, is rated 2.3 out of 5 on WordPress.org.",
-        },
+    mainEntity: GUIDE_FAQS.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
       },
-      {
-        "@type": "Question",
-        name: "Is GoHighLevel a website builder?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "It can build pages and funnels, but it is not a full website platform like WordPress. GoHighLevel is built for funnels, CRM and automation around the job.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Which one is better for SEO?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "WordPress, for most local businesses. It gives you full control over pages, blog posts and technical SEO. GoHighLevel pages can rank, but WordPress is the stronger SEO tool. GoHighLevel pages can still rank for a single-location service business on low-competition local terms with proper setup. The honest limits are real, though: funnel pages have been indexed under URLs with random strings, and users report mobile PageSpeed scores in the 40s while a lean WordPress site routinely scores 90 or more.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Which one launches faster?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "GoHighLevel, when the job is a funnel and follow-up. A full WordPress site with blog and service pages takes longer to build properly.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Which one should I pick?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Pick by the job. If content and SEO matter most, WordPress. If capturing leads and following up matters most, GoHighLevel. If both matter, use both. Two clear rules: a membership or course site, or a plan to target more than 50 keywords or publish more than 20 posts, points to WordPress. Tell me on a free call and I will give you a fixed quote before we start, no hourly billing.",
-        },
-      },
-    ],
+    })),
   },
 ];
 
-// --- --- Data --- ---
+const COMPARISON_ROWS = [
+  {
+    label: "What it is",
+    ghl: "Hosted all-in-one sales and marketing platform with a website and funnel builder inside it",
+    wp: "Free, open-source website software you install on hosting you choose",
+  },
+  {
+    label: "Best for",
+    ghl: "Lead capture, booking, texting and automatic follow-up in one login",
+    wp: "Content, blogging, SEO, online stores and custom websites",
+  },
+  {
+    label: "Price",
+    ghl: "$97, $297 or $497 a month, plus usage charges for texts, calls and email",
+    wp: "Software is free; you pay for hosting, a domain, paid plugins and upkeep",
+  },
+  {
+    label: "Website, blog and SEO",
+    ghl: "Page builder and basic blog; titles, descriptions, slugs and redirects covered",
+    wp: "Full control over URLs, templates, schema, sitemaps and SEO plugins",
+  },
+  {
+    label: "CRM and pipelines",
+    ghl: "Built in, with one contact record for every lead and customer",
+    wp: "Not built in; needs a CRM plugin or a connected outside tool",
+  },
+  {
+    label: "Email, SMS and calls",
+    ghl: "Built in, billed by usage on top of the plan",
+    wp: "Needs plugins plus an email or SMS provider you set up yourself",
+  },
+  {
+    label: "Booking and calendars",
+    ghl: "Built in, with reminders and follow-up workflows attached",
+    wp: "Booking plugins work well, but reminders need extra setup",
+  },
+  {
+    label: "Online store",
+    ghl: "Basic payments and order forms for simple offers",
+    wp: "WooCommerce and membership plugins handle deeper stores and courses",
+  },
+  {
+    label: "Ownership and moving",
+    ghl: "Pages and automations live inside the platform; no supported website export",
+    wp: "You own the files and database and can move to another host",
+  },
+  {
+    label: "Maintenance",
+    ghl: "Hosting, updates and security handled by HighLevel",
+    wp: "Updates, backups and security are your job or your host's job",
+  },
+];
+
 const WHEN_WORDPRESS_FITS = [
   {
     icon: PenLine,
     num: "01",
     title: "Content and SEO matter most",
-    desc: "You want pages that rank, a blog that grows, and service pages for every area you cover. WordPress gives you full control over all of it, page by page.",
+    desc: "You want pages that rank, a blog that grows, and service pages for every area you cover. WordPress gives you full control over all of it, page by page, with mature SEO plugins.",
     good: "WordPress fits when: Google traffic is part of the plan, not an afterthought.",
   },
   {
@@ -180,7 +204,7 @@ const WHEN_WORDPRESS_FITS = [
     icon: Globe,
     num: "03",
     title: "A website that grows with you",
-    desc: "New services, new areas, new pages, new posts. A WordPress site grows one page at a time, and every page can bring in more local traffic over time.",
+    desc: "New services, new areas, new pages, new posts, even an online store with WooCommerce. A WordPress site grows one page at a time, and every page can bring in more local traffic over time.",
     good: "WordPress fits when: the site is a long term asset, not a one page funnel.",
   },
 ];
@@ -209,198 +233,6 @@ const WHEN_GHL_FITS = [
   },
 ];
 
-// --- --- Data: the SEO angle --- ---
-const SEO_ANGLE = [
-  {
-    icon: Search,
-    num: "01",
-    title: "SEO and blogging",
-    desc: "WordPress wins here. Full control over pages, posts, categories and technical SEO means a blog that ranks and keeps bringing in traffic. GoHighLevel pages can rank, but blogging is not what a funnel builder is built for.",
-    winner: "WordPress wins.",
-  },
-  {
-    icon: Globe,
-    num: "02",
-    title: "Page speed",
-    desc: "WordPress wins when the site is kept lean: fast hosting, a light theme and few plugins. A bloated WordPress site can be slower than a GoHighLevel funnel, so speed is won by how you build it, not by the platform name alone.",
-    winner: "WordPress wins, when it is built lean.",
-  },
-  {
-    icon: Phone,
-    num: "03",
-    title: "Lead capture",
-    desc: "GoHighLevel wins here. Funnels, forms and calendars are built to turn a visitor into a lead in one step, with no extra pages in the way. A WordPress form can do the same job, but it takes plugins and setup to match it.",
-    winner: "GoHighLevel wins.",
-  },
-  {
-    icon: Workflow,
-    num: "04",
-    title: "Automation and simplicity",
-    desc: "GoHighLevel wins on the follow-up: missed-call text-back, automatic chasing and review requests run without extra tools. WordPress needs a plugin for each one, and each plugin is another thing to update and pay for.",
-    winner: "GoHighLevel wins.",
-  },
-];
-
-// --- --- Data: GoHighLevel SEO limits, honestly --- ---
-const GHL_SEO_LIMITS = [
-  {
-    num: "1",
-    title: "Funnel pages indexed under random URLs",
-    desc: "GoHighLevel funnel pages have been indexed under URLs with random strings appended, so the page Google shows is not the clean URL you built. Canonicals and the sitemap need manual attention, or the wrong URL ranks.",
-  },
-  {
-    num: "2",
-    title: "Mobile PageSpeed is a known weak spot",
-    desc: "On GoHighLevel own ideas board, the request to fix mobile PageSpeed scored 35 out of 100 with 41 votes and was marked Complete in October 2023. Yet an operator reported 47 out of 100 in November 2024 and called it still so bad in May 2025. A lean WordPress site routinely scores 90 or more on mobile.",
-  },
-  {
-    num: "3",
-    title: "Schema control is still catching up",
-    desc: "A September 2025 ideas-board request asks for a massive organic SEO tools update, naming limited schema markup automation and limited content management for SEO. GoHighLevel newer AI schema generator narrows the gap, but WordPress still gives you full control.",
-  },
-  {
-    num: "4",
-    title: "SEO tools come through Search Atlas",
-    desc: "HighLevel added Search Atlas in March 2025 for keyword research, rank tracking, audits and OTTO. It is a reduced feature subset, priced per sub-account, with no bulk generate-all button, so it is a start, not a full SEO suite.",
-  },
-  {
-    num: "5",
-    title: "Portability and lock-in",
-    desc: "GoHighLevel can clone a WordPress site in, but it offers no reverse export. A May 2025 feature request for a migration tool to convert HighLevel funnels and websites to native WordPress pages has no planned or shipped status. Plan as if the move is one way.",
-  },
-];
-
-// --- --- Data: total cost, hybrid setup, migration risk, decision rules --- ---
-const TCO_ROWS = [
-  {
-    platform: "WordPress",
-    range: "$222 to $711 a month",
-    includes:
-      "Hosting, a theme or builder, SEO and form plugins, email and SMS tools, and a CRM or follow-up tool, each billed separately.",
-    note: "Cheaper at the low end only if you keep the plugin list short. Every extra tool adds another monthly bill.",
-  },
-  {
-    platform: "GoHighLevel",
-    range: "$97 to $297 a month",
-    includes:
-      "Funnels, CRM, calendars, email and SMS follow-up and automation in one subscription, with usage charges on top for calls, texts and AI.",
-    note: "One bill is simpler to budget, but check the plan limits before you assume everything is included.",
-  },
-];
-
-// --- --- Data: priced WordPress plugin stack --- ---
-const PLUGIN_STACK = [
-  { plugin: "Gravity Forms", replaces: "Forms", price: "$59/yr" },
-  { plugin: "Groundhogg", replaces: "CRM and email", price: "$240/yr" },
-  { plugin: "Uncanny Automator", replaces: "Automation", price: "$240/yr" },
-  { plugin: "Bookly Pro", replaces: "Booking and calendars", price: "$39/yr" },
-  { plugin: "CartFlows", replaces: "Funnels and checkout", price: "$149/yr" },
-  { plugin: "Elementor Pro", replaces: "Page builder", price: "~$60/yr" },
-  { plugin: "MemberPress", replaces: "Memberships", price: "$399/yr" },
-  { plugin: "WP SMS Pro", replaces: "SMS", price: "$59/yr + Twilio" },
-  { plugin: "WP Review Slider Pro", replaces: "Review display", price: "$29/yr" },
-  { plugin: "FS Poster", replaces: "Social posting", price: "$65/yr" },
-  { plugin: "Sliced Invoices", replaces: "Invoicing", price: "$79/yr" },
-];
-
-const HYBRID_SETUP = [
-  {
-    num: "1",
-    title: "WordPress in front",
-    desc: "Your main site, blog and shop live on WordPress, where content and SEO are strongest. Visitors find you on Google and read pages that prove you do the work.",
-  },
-  {
-    num: "2",
-    title: "GoHighLevel behind it",
-    desc: "Forms, calendars, CRM and follow-up run in GoHighLevel. A visitor who fills in a form on WordPress lands straight in the CRM, and the follow-up starts on its own.",
-  },
-  {
-    num: "3",
-    title: "One source of truth each",
-    desc: "Leads, bookings and reviews live in GoHighLevel, while pages and posts live in WordPress. Each tool does the job it is best at, and neither one has to stretch.",
-  },
-  {
-    num: "4",
-    title: "Self-editing stays simple",
-    desc: "Your team edits text and images in WordPress with a page builder, and edits a funnel and its follow-up in GoHighLevel. Nobody needs a developer for a price change or a new photo.",
-  },
-];
-
-const MIGRATION_RISKS = [
-  {
-    num: "1",
-    title: "Rankings can drop",
-    desc: "A move changes URLs, page speed and internal links. If your site already ranks, a rebuild without redirects and a like-for-like page map can cost you the traffic you already have.",
-  },
-  {
-    num: "2",
-    title: "Content does not move cleanly",
-    desc: "Blog posts, images and service pages need checking one by one after a move. A bulk export can lose formatting, links and metadata.",
-  },
-  {
-    num: "3",
-    title: "Fix follow-up first, not the platform",
-    desc: "If the current site brings in calls, do not switch platforms to fix a follow-up problem. Add the follow-up tool behind the site you already have, and move only when the site itself is the problem.",
-  },
-];
-
-const DECISION_RULES = [
-  {
-    num: "1",
-    title: "Membership or a course site",
-    desc: "If you sell courses, a membership or a learning portal, pick WordPress. Membership and course plugins are mature there, and the content stays yours.",
-  },
-  {
-    num: "2",
-    title: "A big content plan",
-    desc: "If you plan to target more than 50 keywords or publish more than 20 posts, pick WordPress. That volume needs blog, category and SEO control that a funnel builder is not built for.",
-  },
-  {
-    num: "3",
-    title: "One funnel, leads now",
-    desc: "If you need one landing page and fast follow-up, and you have no blog or shop to protect, pick GoHighLevel.",
-  },
-  {
-    num: "4",
-    title: "Already ranking",
-    desc: "If your WordPress site already ranks and brings calls, keep it and add GoHighLevel behind it. A platform switch is the riskiest way to fix a follow-up gap.",
-  },
-  {
-    num: "5",
-    title: "Your team edits pages weekly",
-    desc: "If non-technical staff update pages every week, WordPress with a page builder is easier for text and image changes, while GoHighLevel is easier for editing a funnel and its follow-up in one place.",
-  },
-];
-
-// --- --- Data: recommendation by business type --- ---
-const RECOMMEND = [
-  {
-    type: "Local service business",
-    pick: "GoHighLevel, or the hybrid",
-    why: "Leads and follow-up matter more than blogging. A single-location service business can still rank on low-competition local terms with a custom domain, proper canonicals and titles, and a Google Business Profile with reviews.",
-  },
-  {
-    type: "Agency or design studio",
-    pick: "GoHighLevel Unlimited",
-    why: "One $297 a month plan covers unlimited sub-accounts. The same WordPress tools are licensed per site, so the WordPress stack costs more with every new client.",
-  },
-  {
-    type: "Content-heavy business",
-    pick: "WordPress",
-    why: "Blogging, guides and dozens of pages need the SEO control only WordPress gives. A funnel builder is not built for that volume.",
-  },
-  {
-    type: "E-commerce",
-    pick: "Shopify",
-    why: "Neither platform is built for a real store. Shopify is. Pick the tool built for selling, not the one stretched to do it.",
-  },
-  {
-    type: "Startup that needs to launch fast",
-    pick: "GoHighLevel",
-    why: "A snapshot site can be live in 4 to 6 hours, against 1 to 2 days for WordPress, and the funnel and follow-up are ready on day one.",
-  },
-];
-
 const DECISION_CHECKLIST = [
   {
     num: "1",
@@ -424,29 +256,6 @@ const DECISION_CHECKLIST = [
   },
 ];
 
-const GUIDE_FAQS = [
-  {
-    q: "Can I use WordPress and GoHighLevel together?",
-    a: "Yes. Many businesses run a WordPress website with GoHighLevel behind it for funnels, CRM and follow-up. The hybrid setup is WordPress in front for the site, blog and shop, and GoHighLevel behind it for forms, calendars and follow-up. You do not have to pick one and lose the other. The hybrid setup works, but check the connection when a form stops syncing: LeadConnector, the WordPress plugin that links the two, is rated 2.3 out of 5 on WordPress.org.",
-  },
-  {
-    q: "Is GoHighLevel a website builder?",
-    a: "It can build pages and funnels, but it is not a full website platform like WordPress. GoHighLevel is built for funnels, CRM and automation around the job.",
-  },
-  {
-    q: "Which one is better for SEO?",
-    a: "WordPress, for most local businesses. It gives you full control over pages, blog posts and technical SEO. GoHighLevel pages can rank, but WordPress is the stronger SEO tool. GoHighLevel pages can still rank for a single-location service business on low-competition local terms with proper setup. The honest limits are real, though: funnel pages have been indexed under URLs with random strings, and users report mobile PageSpeed scores in the 40s while a lean WordPress site routinely scores 90 or more.",
-  },
-  {
-    q: "Which one launches faster?",
-    a: "GoHighLevel, when the job is a funnel and follow-up. A full WordPress site with blog and service pages takes longer to build properly.",
-  },
-  {
-    q: "Which one should I pick?",
-    a: "Pick by the job. If content and SEO matter most, WordPress. If capturing leads and following up matters most, GoHighLevel. If both matter, use both. Two clear rules: a membership or course site, or a plan to target more than 50 keywords or publish more than 20 posts, points to WordPress. Tell me on a free call and I will give you a fixed quote before we start, no hourly billing.",
-  },
-];
-
 export default function WordPressOrGoHighLevelPage() {
   return (
     <>
@@ -455,36 +264,42 @@ export default function WordPressOrGoHighLevelPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <main className="m-10 mx-auto w-full lg:max-w-7xl">
-        {/* --- Hero --- */}
+        {/* Hero */}
         <section className="relative pb-16 pt-8">
           <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-6 md:grid-cols-2">
             <div>
               <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
-                GUIDES / WORDPRESS AND GOHIGHLEVEL
+                GUIDES / GOHIGHLEVEL VS WORDPRESS
               </p>
               <h1 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-                WordPress or GoHighLevel for a Local Business Website?
+                GoHighLevel vs WordPress: Which One Should Your Business Pick?
               </h1>
-              <GuideAuthor updated="2026-12-17" />
+              <p className="mt-4 font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
+                BY SOHAIL ASHRAF, WORDPRESS AND GOHIGHLEVEL DEVELOPER. LAST
+                UPDATED 29 DECEMBER 2026
+              </p>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
-                WordPress and GoHighLevel are not the same kind of tool.
-                WordPress is a website platform: pages, blog posts and{" "}
-                <a
-                  href="/guides/wordpress-local-seo"
-                  className="font-medium text-[var(--primary)] underline"
-                >
-                  SEO
-                </a>
-                , with full design control.{" "}
+                Short answer: choose GoHighLevel if your website exists to
+                capture leads, book appointments and follow up automatically.
+                Choose WordPress if your business grows through content, SEO
+                and pages you fully own. Many local businesses use both, with
+                WordPress as the website and GoHighLevel as the system behind
+                it.
+              </p>
+              <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
+                GoHighLevel vs WordPress is not a fair fight between two
+                website builders, because they solve different problems.
+                WordPress is a website platform: pages, blog posts and SEO,
+                with full design control. GoHighLevel is a sales and marketing
+                system for funnels, CRM and follow-up, with a page builder
+                inside it. If you are new to the platform, start with{" "}
                 <a
                   href="/guides/what-is-gohighlevel"
                   className="font-medium text-[var(--primary)] underline"
                 >
-                  GoHighLevel
+                  what GoHighLevel is
                 </a>{" "}
-                is a system for funnels, CRM and follow-up. The right pick
-                depends on the job the
-                website has to do, not on which tool is more popular.
+                first, then come back to this comparison.
               </p>
               <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
                 This guide is written for local service businesses in the US
@@ -503,17 +318,71 @@ export default function WordPressOrGoHighLevelPage() {
           </div>
         </section>
 
-        {/* --- When WordPress fits --- */}
+        {/* Comparison table */}
+        <section className="relative pb-24 pt-8">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
+              SIDE BY SIDE
+            </p>
+            <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
+              GoHighLevel vs WordPress at a Glance
+            </h2>
+            <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
+              The decisive differences are price, SEO control and follow-up.
+              GoHighLevel bundles the follow-up tools and charges monthly for
+              them. WordPress gives you the stronger website and leaves the
+              marketing tools to plugins or a connected system.
+            </p>
+            <div className="mt-12 overflow-x-auto rounded-2xl border border-black/10 dark:border-white/10">
+              <table className="w-full min-w-[640px] text-left text-sm">
+                <thead>
+                  <tr className="border-b border-black/10 bg-black/[0.04] dark:border-white/10 dark:bg-white/[0.04]">
+                    <th className="p-4 font-medium text-[var(--text-primary)]">
+                      Compare
+                    </th>
+                    <th className="p-4 font-medium text-[var(--text-primary)]">
+                      GoHighLevel
+                    </th>
+                    <th className="p-4 font-medium text-[var(--text-primary)]">
+                      WordPress
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {COMPARISON_ROWS.map((row) => (
+                    <tr
+                      key={row.label}
+                      className="border-b border-black/10 last:border-0 dark:border-white/10"
+                    >
+                      <th className="p-4 align-top font-medium text-[var(--text-primary)]">
+                        {row.label}
+                      </th>
+                      <td className="p-4 align-top text-black/60 dark:text-white/60">
+                        {row.ghl}
+                      </td>
+                      <td className="p-4 align-top text-black/60 dark:text-white/60">
+                        {row.wp}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        {/* When WordPress fits */}
         <section className="relative pb-24 pt-8">
           <div className="mx-auto max-w-6xl px-6">
             <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
               WHEN WORDPRESS FITS
             </p>
             <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-              Three Signs WordPress Is the Pick
+              When WordPress Is the Better Choice
             </h2>
             <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              If these three sound like your business, start with WordPress.
+              WordPress wins when the website itself is the asset. If these
+              three sound like your business, start with WordPress.
             </p>
             <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {WHEN_WORDPRESS_FITS.map((item) => (
@@ -574,15 +443,27 @@ export default function WordPressOrGoHighLevelPage() {
           </div>
         </section>
 
-        {/* --- When GoHighLevel fits --- */}
+        {/* When GoHighLevel fits */}
         <section className="relative pb-24 pt-8">
           <div className="mx-auto max-w-6xl px-6">
             <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
               WHEN GOHIGHLEVEL FITS
             </p>
             <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-              Three Signs GoHighLevel Is the Pick
+              When GoHighLevel Is the Better Choice
             </h2>
+            <p className="mt-4 max-w-2xl text-[var(--text-secondary)]">
+              GoHighLevel wins when leads and follow-up matter more than
+              publishing. If you want it set up properly, my{" "}
+              <a
+                href="/gohighlevel-expert"
+                className="font-medium text-[var(--primary)] underline"
+              >
+                GoHighLevel expert services
+              </a>{" "}
+              cover funnels, CRM, calendars and automations for local
+              businesses.
+            </p>
             <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {WHEN_GHL_FITS.map((item) => (
                 <div
@@ -615,364 +496,179 @@ export default function WordPressOrGoHighLevelPage() {
           </div>
         </section>
 
-        {/* --- The SEO angle --- */}
+        {/* Cost comparison */}
         <section className="relative pb-24 pt-8">
           <div className="mx-auto max-w-6xl px-6">
             <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
-              THE SEO ANGLE
+              PRICING
             </p>
             <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-              Who Wins on SEO, and Who Wins on Leads
+              GoHighLevel vs WordPress Pricing: What You Really Pay
             </h2>
-            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              Ask users in the GoHighLevel community and the answer splits
-              the same way every time. WordPress wins on search, blogging
-              and page speed. GoHighLevel wins on capturing the lead and
-              following up without extra work.
-            </p>
-            <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">
-              {SEO_ANGLE.map((item) => (
-                <div
-                  key={item.num}
-                  className="group relative h-full overflow-hidden rounded-2xl border border-black/10 bg-black/[0.04] p-5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#F97316]/60 hover:shadow-[0_0_25px_rgba(249,115,22,0.25)] dark:border-white/10 dark:bg-white/[0.04] active:-translate-y-1 active:border-[#F97316]/60"
+            <div className="mt-4 max-w-3xl space-y-4 text-[var(--text-secondary)]">
+              <p>
+                GoHighLevel costs more per month, and WordPress costs more of
+                your time. On HighLevel's own{" "}
+                <a
+                  href="https://www.gohighlevel.com/pricing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-medium text-[var(--primary)] underline"
                 >
-                  <div className="flex items-center gap-4">
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#F97316]/30 bg-[#F97316]/10 text-[#F97316] transition-transform duration-300 group-hover:scale-110">
-                      <item.icon className="h-6 w-6" />
-                    </div>
-                    <div className="flex flex-col gap-1 text-left">
-                      <p className="font-display text-3xl font-bold tracking-tight text-[var(--text-primary)]">
-                        {item.num}
-                      </p>
-                      <p className="text-base font-medium text-[var(--text-primary)]">
-                        {item.title}
-                      </p>
-                    </div>
-                  </div>
-                  <p className="mt-4 text-sm text-black/60 dark:text-white/60">
-                    {item.desc}
-                  </p>
-                  <p className="mt-4 flex items-start gap-2 text-sm text-[var(--text-primary)]">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#F97316]" />
-                    {item.winner}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* --- GoHighLevel SEO limits, honestly --- */}
-        <section className="relative pb-24 pt-8">
-          <div className="mx-auto max-w-6xl px-6">
-            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
-              GOHIGHLEVEL SEO LIMITS
-            </p>
-            <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-              GoHighLevel SEO Limits, Honestly
-            </h2>
-            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              The SEO angle above gives WordPress the win, and these are
-              the reasons behind it. None of these is a deal breaker on its
-              own, but together they are why a GoHighLevel site needs more
-              care to rank.
-            </p>
-            <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {GHL_SEO_LIMITS.map((item) => (
-                <div
-                  key={item.num}
-                  className="group relative h-full overflow-hidden rounded-2xl border border-black/10 bg-black/[0.04] p-5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#F97316]/60 hover:shadow-[0_0_25px_rgba(249,115,22,0.25)] dark:border-white/10 dark:bg-white/[0.04] active:-translate-y-1 active:border-[#F97316]/60"
+                  pricing page
+                </a>{" "}
+                (checked December 2026), plans are listed at $97 a month for
+                Starter, $297 for Unlimited and $497 for the top plan, month
+                to month with a 14-day free trial. Texts, calls, emails and
+                premium AI features are billed by usage on top of the plan.
+              </p>
+              <p>
+                WordPress software itself is free and open source from{" "}
+                <a
+                  href="https://wordpress.org"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-medium text-[var(--primary)] underline"
                 >
-                  <p className="font-display text-3xl font-bold tracking-tight text-[var(--text-primary)]">
-                    {item.num}
-                  </p>
-                  <p className="mt-2 text-base font-medium text-[var(--text-primary)]">
-                    {item.title}
-                  </p>
-                  <p className="mt-4 text-sm text-black/60 dark:text-white/60">
-                    {item.desc}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* --- Total cost --- */}
-        <section className="relative pb-24 pt-8">
-          <div className="mx-auto max-w-6xl px-6">
-            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
-              TOTAL COST
-            </p>
-            <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-              What Each One Really Costs Per Month
-            </h2>
-            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              The headline price is not the total cost. Count the
-              subscription plus the plugins plus the usage, or the cheaper
-              option on paper can cost more in practice.
-            </p>
-            <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">
-              {TCO_ROWS.map((row) => (
-                <div
-                  key={row.platform}
-                  className="group relative h-full overflow-hidden rounded-2xl border border-black/10 bg-black/[0.04] p-5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#F97316]/60 hover:shadow-[0_0_25px_rgba(249,115,22,0.25)] dark:border-white/10 dark:bg-white/[0.04] active:-translate-y-1 active:border-[#F97316]/60"
+                  WordPress.org
+                </a>
+                . A real site still costs money: hosting, a domain, a theme
+                or custom design, paid plugins where you need them, and
+                someone to keep it updated and secure.
+              </p>
+              <p>
+                Compare fairly. If GoHighLevel replaces your CRM, booking
+                tool, texting tool and review tool, one subscription can be
+                the cheaper route. If you only need a website, paying $97 a
+                month for a sales platform you barely use is money wasted.
+                My{" "}
+                <a
+                  href="/guides/gohighlevel-pricing"
+                  className="font-medium text-[var(--primary)] underline"
                 >
-                  <p className="text-base font-medium text-[var(--text-primary)]">
-                    {row.platform}
-                  </p>
-                  <p className="mt-2 font-display text-3xl font-bold tracking-tight text-[var(--text-primary)]">
-                    {row.range}
-                  </p>
-                  <p className="mt-4 text-sm text-black/60 dark:text-white/60">
-                    {row.includes}
-                  </p>
-                  <p className="mt-4 flex items-start gap-2 text-sm text-[var(--text-primary)]">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#F97316]" />
-                    {row.note}
-                  </p>
-                </div>
-              ))}
+                  GoHighLevel pricing guide
+                </a>{" "}
+                breaks down the plans and usage charges in detail.
+              </p>
             </div>
-            <p className="mt-6 max-w-xl text-sm text-[var(--text-secondary)]">
-              These ranges come from a 2026 comparison of a typical
-              service-business stack. Your total depends on the plugins and
-              usage you actually need, so treat them as a budgeting range,
-              not a quote.
-            </p>
           </div>
         </section>
 
-        {/* --- What WordPress really costs --- */}
+        {/* SEO comparison */}
         <section className="relative pb-24 pt-8">
           <div className="mx-auto max-w-6xl px-6">
             <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
-              WHAT WORDPRESS REALLY COSTS
+              SEO AND BLOGGING
             </p>
             <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-              What WordPress Really Costs When You Match GoHighLevel
+              GoHighLevel vs WordPress for SEO
             </h2>
-            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              GoHighLevel replaces a stack of WordPress plugins. To match
-              it on WordPress you need one plugin per job, each with its
-              own yearly price. Here is that stack, with the regular
-              prices, checked 28 November 2026.
-            </p>
-            <div className="mt-12 overflow-x-auto rounded-2xl border border-black/10 dark:border-white/10">
-              <table className="w-full text-left text-sm">
-                <thead>
-                  <tr className="border-b border-black/10 bg-black/[0.04] dark:border-white/10 dark:bg-white/[0.04]">
-                    <th className="px-5 py-3 font-medium text-[var(--text-primary)]">
-                      Plugin
-                    </th>
-                    <th className="px-5 py-3 font-medium text-[var(--text-primary)]">
-                      What it replaces
-                    </th>
-                    <th className="px-5 py-3 font-medium text-[var(--text-primary)]">
-                      Price per year
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {PLUGIN_STACK.map((row) => (
-                    <tr
-                      key={row.plugin}
-                      className="border-b border-black/5 last:border-0 dark:border-white/5"
-                    >
-                      <td className="px-5 py-3 font-medium text-[var(--text-primary)]">
-                        {row.plugin}
-                      </td>
-                      <td className="px-5 py-3 text-black/60 dark:text-white/60">
-                        {row.replaces}
-                      </td>
-                      <td className="px-5 py-3 text-black/60 dark:text-white/60">
-                        {row.price}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
+            <div className="mt-4 max-w-3xl space-y-4 text-[var(--text-secondary)]">
+              <p>
+                WordPress is the stronger SEO platform, and it is not close
+                for content-led sites. You control URL structure, category
+                and tag pages, schema, redirects and sitemaps through plugins
+                and code, and that control adds up across hundreds of pages.
+              </p>
+              <p>
+                GoHighLevel covers the essentials: page titles, meta
+                descriptions, slugs, canonical URLs, redirects and a built-in
+                blog. For a local business that ranks mainly through its
+                Google Business Profile, reviews and a handful of service
+                pages, that is usually enough.
+              </p>
+              <p>
+                The honest test is your plan. If you will publish guides,
+                location pages and articles every month, build on WordPress.
+                If the site is five pages and a booking form, GoHighLevel's
+                builder will not hold you back.
+              </p>
             </div>
-            <p className="mt-6 max-w-xl text-[var(--text-secondary)]">
-              Eleven plugins come to about $1,418 a year, against
-              GoHighLevel Starter at $970 a year paid yearly or $1,164
-              paid monthly. The plugin stack costs more than the plan it
-              replaces, before hosting, and every plugin is another renewal
-              to track.
-            </p>
-            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              There is a hidden cost in that stack. Eleven plugins store
-              the same customer separately: in the form plugin, the CRM,
-              the booking plugin, the membership plugin, the invoicing
-              plugin and the SMS plugin. That is the same customer stored
-              seven times, which is a GDPR headache and a sync problem
-              waiting to happen. When one plugin breaks, the customer
-              record in the others does not update. It is also a security
-              problem: 91 percent of the 11,334 new WordPress
-              vulnerabilities found in 2025 were in plugins, not in
-              WordPress core.
-            </p>
-            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              GoHighLevel is not flat-priced either. Email is $0.675 per
-              1,000, US SMS is $0.00747 per segment plus carrier fees,
-              phone numbers are $1.15 a month, A2P 10DLC registration is
-              $22.50 to $64 one time plus monthly campaign fees, AI
-              Employee is $50 to $97 per sub-account a month, the SEO tool
-              add-on is $79 a month, WhatsApp is $10 per sub-account a
-              month, and WordPress hosting starts at $10 a month per site.
-              Budget for usage on top of the plan, on both platforms.
-            </p>
-            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              The hybrid setup has one weak link worth knowing.
-              LeadConnector, the WordPress plugin that connects a WordPress
-              site to GoHighLevel, is rated 2.3 out of 5 on WordPress.org
-              with more than 20,000 installs. When a form stops syncing,
-              check that plugin first.
-            </p>
           </div>
         </section>
 
-        {/* --- Hybrid model --- */}
+        {/* Ownership */}
         <section className="relative pb-24 pt-8">
           <div className="mx-auto max-w-6xl px-6">
             <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
-              HYBRID MODEL
+              OWNERSHIP AND MAINTENANCE
             </p>
             <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-              The Hybrid Setup Most Service Businesses Actually Need
+              Ownership, Lock-In and Who Does the Upkeep
             </h2>
-            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              You do not have to pick one platform and lose the other. The
-              hybrid setup keeps each tool on the job it does best.
+            <div className="mt-4 max-w-3xl space-y-4 text-[var(--text-secondary)]">
+              <p>
+                With WordPress you own the site outright. The files and
+                database are yours, so you can change hosts or developers
+                whenever you like. The trade-off is upkeep: updates, backups
+                and security are your job, your developer's job, or your
+                host's job.
+              </p>
+              <p>
+                With GoHighLevel you rent the system month to month.
+                HighLevel handles hosting, updates and security, but your
+                pages, funnels and automations live inside the platform and
+                there is no supported one-click website export. Leaving means
+                rebuilding elsewhere, so export your contacts and plan the
+                exit before you need it.
+              </p>
+              <p>
+                Neither trade-off is wrong. Just make it deliberately, and
+                register your domain and accounts in your own name whichever
+                route you pick.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Using both */}
+        <section className="relative pb-24 pt-8">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
+              USING BOTH
             </p>
-            <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              {HYBRID_SETUP.map((step) => (
-                <div
-                  key={step.num}
-                  className="group relative h-full overflow-hidden rounded-2xl border border-black/10 bg-black/[0.04] p-5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#6E73BE]/60 hover:shadow-[0_0_25px_rgba(110,115,190,0.25)] dark:border-white/10 dark:bg-white/[0.04] active:-translate-y-1 active:border-[#6E73BE]/60"
+            <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
+              WordPress and GoHighLevel Together: Often the Best Setup
+            </h2>
+            <div className="mt-4 max-w-3xl space-y-4 text-[var(--text-secondary)]">
+              <p>
+                You do not always have to choose. The setup I recommend most
+                for established local businesses is WordPress in front for
+                content and SEO, with GoHighLevel behind it for funnels, CRM,
+                calendars and follow-up.
+              </p>
+              <p>
+                The two connect through HighLevel's LeadConnector plugin for
+                WordPress, which adds GoHighLevel forms, calendars and chat
+                to your existing pages. Every lead lands in the CRM, so
+                missed-call text-back, reminders and review requests run
+                automatically while your WordPress site keeps ranking.
+              </p>
+              <p>
+                The catch is cost: you pay for hosting and the GoHighLevel
+                plan. It pays off when both search traffic and follow-up
+                bring in real jobs. If you are weighing GoHighLevel against
+                other CRMs too, compare{" "}
+                <a
+                  href="/guides/gohighlevel-vs-hubspot"
+                  className="font-medium text-[var(--primary)] underline"
                 >
-                  <p className="font-display text-3xl font-bold tracking-tight text-[var(--text-primary)]">
-                    {step.num}
-                  </p>
-                  <p className="mt-2 text-base font-medium text-[var(--text-primary)]">
-                    {step.title}
-                  </p>
-                  <p className="mt-4 text-sm text-black/60 dark:text-white/60">
-                    {step.desc}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* --- Migration warning --- */}
-        <section className="relative pb-24 pt-8">
-          <div className="mx-auto max-w-6xl px-6">
-            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
-              MIGRATION WARNING
-            </p>
-            <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-              Do Not Migrate a Site That Already Ranks
-            </h2>
-            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              Moving platforms is the riskiest change a ranked site can
-              make. It is worth doing when the site itself is the problem,
-              and a mistake when only the follow-up is missing.
-            </p>
-            <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {MIGRATION_RISKS.map((step) => (
-                <div
-                  key={step.num}
-                  className="group relative h-full overflow-hidden rounded-2xl border border-black/10 bg-black/[0.04] p-5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#F97316]/60 hover:shadow-[0_0_25px_rgba(249,115,22,0.25)] dark:border-white/10 dark:bg-white/[0.04] active:-translate-y-1 active:border-[#F97316]/60"
+                  GoHighLevel vs HubSpot
+                </a>{" "}
+                and{" "}
+                <a
+                  href="/guides/gohighlevel-vs-jobber"
+                  className="font-medium text-[var(--primary)] underline"
                 >
-                  <p className="font-display text-3xl font-bold tracking-tight text-[var(--text-primary)]">
-                    {step.num}
-                  </p>
-                  <p className="mt-2 text-base font-medium text-[var(--text-primary)]">
-                    {step.title}
-                  </p>
-                  <p className="mt-4 text-sm text-black/60 dark:text-white/60">
-                    {step.desc}
-                  </p>
-                </div>
-              ))}
+                  GoHighLevel vs Jobber
+                </a>{" "}
+                before you commit.
+              </p>
             </div>
           </div>
         </section>
 
-        {/* --- Who should pick what --- */}
-        <section className="relative pb-24 pt-8">
-          <div className="mx-auto max-w-6xl px-6">
-            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
-              WHO SHOULD PICK WHAT
-            </p>
-            <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-              Who Should Pick What, by Business Type
-            </h2>
-            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              Here is the honest concession first. A GoHighLevel site can
-              still rank when it is a single-location service business
-              chasing low-competition local terms, with a custom domain,
-              correct canonicals, proper titles and meta descriptions, and
-              a Google Business Profile with real reviews. It is the
-              content-heavy and competitive searches where WordPress pulls
-              away.
-            </p>
-            <div className="mt-12 overflow-x-auto rounded-2xl border border-black/10 dark:border-white/10">
-              <table className="w-full text-left text-sm">
-                <thead>
-                  <tr className="border-b border-black/10 bg-black/[0.04] dark:border-white/10 dark:bg-white/[0.04]">
-                    <th className="px-5 py-3 font-medium text-[var(--text-primary)]">
-                      Business type
-                    </th>
-                    <th className="px-5 py-3 font-medium text-[var(--text-primary)]">
-                      Pick
-                    </th>
-                    <th className="px-5 py-3 font-medium text-[var(--text-primary)]">
-                      Why
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {RECOMMEND.map((row) => (
-                    <tr
-                      key={row.type}
-                      className="border-b border-black/5 last:border-0 dark:border-white/5"
-                    >
-                      <td className="px-5 py-3 font-medium text-[var(--text-primary)]">
-                        {row.type}
-                      </td>
-                      <td className="px-5 py-3 text-black/60 dark:text-white/60">
-                        {row.pick}
-                      </td>
-                      <td className="px-5 py-3 text-black/60 dark:text-white/60">
-                        {row.why}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <p className="mt-6 max-w-xl text-[var(--text-secondary)]">
-              A third option is worth a line: Webflow. It wins on design
-              quality and clean code, with largest contentful paint under
-              1.5 seconds, and its CMS plans run $14 to $39 a month. A
-              WordPress site can move to Webflow in 2 to 4 weeks with
-              redirects. Compare that with a WordPress Elementor build
-              that loads in 6 seconds, and you see why speed claims need
-              checking on the real site, not the sales page.
-            </p>
-            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              For agencies, the maths is simple. GoHighLevel Unlimited at
-              $297 a month covers unlimited sub-accounts, while WordPress
-              tools are licensed per site, so each new client adds another
-              bill.
-            </p>
-          </div>
-        </section>
-
-        {/* --- Decision checklist --- */}
+        {/* Decision checklist */}
         <section className="relative pb-24 pt-8">
           <div className="mx-auto max-w-6xl px-6">
             <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
@@ -1005,48 +701,43 @@ export default function WordPressOrGoHighLevelPage() {
           </div>
         </section>
 
-        {/* --- Decision rules --- */}
+        {/* Final verdict */}
         <section className="relative pb-24 pt-8">
           <div className="mx-auto max-w-6xl px-6">
             <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
-              DECISION RULES
+              FINAL VERDICT
             </p>
             <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-              Five Concrete Decision Rules
+              Who Should Choose Which
             </h2>
-            <p className="mt-4 max-w-xl text-[var(--text-secondary)]">
-              If the checklist still leaves you torn, these rules settle
-              it. Find the one that matches your business and follow it.
-            </p>
-            <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {DECISION_RULES.map((step) => (
-                <div
-                  key={step.num}
-                  className="group relative h-full overflow-hidden rounded-2xl border border-black/10 bg-black/[0.04] p-5 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#6E73BE]/60 hover:shadow-[0_0_25px_rgba(110,115,190,0.25)] dark:border-white/10 dark:bg-white/[0.04] active:-translate-y-1 active:border-[#6E73BE]/60"
-                >
-                  <p className="font-display text-3xl font-bold tracking-tight text-[var(--text-primary)]">
-                    {step.num}
-                  </p>
-                  <p className="mt-2 text-base font-medium text-[var(--text-primary)]">
-                    {step.title}
-                  </p>
-                  <p className="mt-4 text-sm text-black/60 dark:text-white/60">
-                    {step.desc}
-                  </p>
-                </div>
-              ))}
+            <div className="mt-4 max-w-3xl space-y-4 text-[var(--text-secondary)]">
+              <p>
+                I build WordPress websites and GoHighLevel systems for local
+                businesses, and I recommend the split by job, not by tool.
+                Choose GoHighLevel if your business lives on calls, bookings
+                and follow-up, and leads currently go cold because nobody
+                chases them. One login for funnels, CRM, texting and reviews
+                beats five disconnected tools.
+              </p>
+              <p>
+                Choose WordPress if Google traffic, blogging, an online store
+                or full design control drives your growth, or if owning your
+                site and data outright matters to you. Choose both if search
+                brings the enquiries and follow-up wins the jobs, which is
+                the case for many established local businesses.
+              </p>
             </div>
           </div>
         </section>
 
-        {/* --- FAQ --- */}
+        {/* FAQ */}
         <section className="relative pb-24 pt-8">
           <div className="mx-auto max-w-6xl px-6">
             <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
               FAQ
             </p>
             <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
-              WordPress or GoHighLevel Questions, Answered
+              GoHighLevel vs WordPress Questions, Answered
             </h2>
             <div className="mt-12">
               <FaqAccordion faqs={GUIDE_FAQS} />
@@ -1054,7 +745,7 @@ export default function WordPressOrGoHighLevelPage() {
           </div>
         </section>
 
-        {/* --- Final CTA --- */}
+        {/* Final CTA */}
         <section className="relative pb-24 pt-8">
           <div className="mx-auto max-w-6xl px-6 text-center">
             <h2 className="font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
