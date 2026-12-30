@@ -5,6 +5,7 @@
 import dynamic from "next/dynamic";
 import { GHLvsJobberVisual } from "@/components/GHLvsJobberVisual";
 import FaqAccordion from "@/components/FaqAccordion";
+import { LeadLink } from "@/components/LeadLink";
 import {
   Scale,
   Phone,
@@ -86,7 +87,7 @@ const jsonLd = [
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/gohighlevel-vs-jobber",
-    dateModified: "2026-12-29",
+    dateModified: "2026-12-30",
   },
   {
     "@context": "https://schema.org",
@@ -206,6 +207,21 @@ const CHECK_BEFORE_SWITCH = [
     num: "4",
     title: "Your team knows where leads sit",
     desc: "Everyone who answers the phone can see the pipeline, the texts sent, and what needs a reply.",
+  },
+];
+
+const PLUMBER_EXAMPLE_STEPS = [
+  {
+    title: "Missed call",
+    desc: "Create or update one enquiry in the pipeline and assign a callback to the office, with an owner on every card.",
+  },
+  {
+    title: "Follow-up",
+    desc: "Notify the owner. If a reply by text is appropriate, ask for the job type and area. Repeat calls update the existing task instead of creating duplicates.",
+  },
+  {
+    title: "Reply or booking",
+    desc: "A reply stops the automated reminders. The office confirms urgent requests directly and keeps booked work in the existing scheduler.",
   },
 ];
 
@@ -408,6 +424,53 @@ export default function GoHighLevelVsJobberPage() {
                 GoHighLevel pricing guide
               </a>
               .
+            </p>
+          </div>
+        </section>
+
+        {/* Plumber missed-call example */}
+        <section className="relative pb-24 pt-8">
+          <div className="mx-auto max-w-6xl px-6">
+            <p className="font-mono text-xs tracking-[0.2em] text-[var(--text-muted)]">
+              EXAMPLE
+            </p>
+            <h2 className="mt-4 font-display text-4xl font-bold text-[var(--text-primary)] md:text-5xl">
+              How do I follow up when I miss a call on a job?
+            </h2>
+            <p className="mt-4 max-w-3xl text-[var(--text-secondary)]">
+              Example: a plumber on a job misses a call. Use one pipeline
+              for new enquiries, callbacks, estimates and booked jobs, and
+              give each enquiry an owner. This is an example workflow, not
+              a client result.
+            </p>
+            <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-3">
+              {PLUMBER_EXAMPLE_STEPS.map((step) => (
+                <div
+                  key={step.title}
+                  className="h-full rounded-2xl border border-black/10 bg-black/[0.04] p-5 dark:border-white/10 dark:bg-white/[0.04]"
+                >
+                  <h3 className="font-display text-xl font-bold text-[var(--text-primary)]">
+                    {step.title}
+                  </h3>
+                  <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">
+                    {step.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+            <p className="mt-8 flex flex-wrap items-center gap-4">
+              <LeadLink
+                path="/guides/gohighlevel-vs-jobber"
+                placement="example"
+                kind="call"
+                label="Plan my missed-call workflow"
+              />
+              <a
+                href="/gohighlevel-expert"
+                className="font-medium text-[var(--primary)] underline underline-offset-2 hover:opacity-80"
+              >
+                See the GoHighLevel setup service
+              </a>
             </p>
           </div>
         </section>

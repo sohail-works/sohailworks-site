@@ -71,7 +71,7 @@ const jsonLd = [
     },
     mainEntityOfPage:
       "https://www.sohailworks.com/guides/woocommerce-website-development",
-    dateModified: "2026-12-29",
+    dateModified: "2026-12-30",
   },
   {
     "@context": "https://schema.org",
@@ -362,9 +362,43 @@ export default function WooCommerceWebsiteDevelopmentPage() {
                 for shop owners in the US and UK who want orders coming
                 in while they run the business.
               </p>
+              <div className="mt-8 rounded-2xl border border-[#F97316]/30 bg-[#F97316]/10 p-5">
+                <p className="font-display text-xl font-bold text-[var(--text-primary)]">
+                  WooCommerce development for shops and takeaways
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+                  I build WooCommerce stores around how you take and
+                  fulfil orders. One real example: Sizzlers, a takeaway
+                  in Bo&apos;ness, Scotland, where I built the WordPress
+                  and WooCommerce website with online ordering, menus,
+                  delivery and signature-sauce options on every product.
+                  New website orders print straight to the kitchen
+                  printer, so the team sees each order the moment it
+                  comes in. Tell me what you sell, how customers pay and
+                  where you deliver. I will map the checkout and quote
+                  the build before work starts, and before launch we
+                  will test a complete order together.
+                </p>
+                <div className="mt-5 flex flex-wrap gap-3">
+                  <a
+                    href="https://cal.com/sohail-qeijwg/book-a-call"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-xl bg-[#F97316] px-6 py-3 font-medium text-white transition-all hover:-translate-y-1 active:scale-95"
+                  >
+                    Get my store quote
+                  </a>
+                  <a
+                    href="/guides/woocommerce-website-development-cost"
+                    className="rounded-xl border border-[var(--border-subtle)] px-6 py-3 font-medium text-[var(--text-primary)] transition-all hover:-translate-y-1 hover:border-[#F97316] active:scale-95"
+                  >
+                    See store build costs
+                  </a>
+                </div>
+              </div>
               <p className="mt-6 text-sm text-[var(--text-muted)]">
                 By Sohail Ashraf, WordPress and WooCommerce developer.
-                Last updated 29 December 2026.
+                Last updated 30 December 2026.
               </p>
             </div>
             <div className="relative flex items-center justify-center">

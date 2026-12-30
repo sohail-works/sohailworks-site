@@ -43,6 +43,8 @@ export default function BlogFilterGrid({ items }) {
               <img
                 src={item.image}
                 alt={item.imageAlt}
+                loading="lazy"
+                decoding="async"
                 className="aspect-[16/10] w-full rounded-3xl object-cover"
               />
             </a>

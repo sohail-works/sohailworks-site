@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { signal } from "@/components/LeadLink";
 import {
   Briefcase,
   Check,
@@ -183,6 +184,20 @@ export default function Contact() {
         body: formData,
       });
       const data = await response.json();
+      if (response.ok && data.success === true) {
+        // Category only, never personal form values.
+        const serviceCategory =
+          form.service === "WooCommerce Store"
+            ? "woocommerce"
+            : form.service === "WordPress Website"
+              ? "wordpress"
+              : form.service === "CRM Setup"
+                ? "crm"
+                : form.service === "React / Next.js App"
+                  ? "nextjs"
+                  : "gohighlevel";
+        signal("generate_lead", "/", "contact", serviceCategory);
+      }
       setStatus(data.success ? "success" : "error");
     } catch {
       setStatus("error");
@@ -255,6 +270,7 @@ export default function Contact() {
                 href={whatsappDetailsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => signal("whatsapp_click", "/", "contact-success")}
                 className="mt-6 flex w-full items-center justify-center gap-2 rounded-lg border border-green-500/30 bg-green-500/10 px-4 py-3 text-sm font-semibold text-green-600 transition-colors hover:bg-green-500/20 dark:text-green-400"
               >
                 <MessageCircle className="h-4 w-4" />

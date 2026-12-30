@@ -1,5 +1,6 @@
 // ─── Blog sidebar ───
 import { recommendedBlogItems } from "@/lib/blog-posts";
+import { LeadLink } from "@/components/LeadLink";
 
 export default function BlogSidebar() {
   return (
@@ -16,18 +17,19 @@ export default function BlogSidebar() {
           turns enquiries into booked clients? Book a free call and I will map
           the next step with you.
         </p>
-        <a
-          href="https://cal.com/sohail-qeijwg/book-a-call"
+        <LeadLink
+          placement="blog-sidebar"
+          kind="call"
+          label="Book a Free Call"
           className="mt-5 block rounded-full bg-[#F97316] px-5 py-3 text-center font-medium text-white transition-colors hover:bg-[#6E73BE]"
-        >
-          Book a Free Call
-        </a>
-        <a
+        />
+        <LeadLink
+          placement="blog-sidebar"
+          kind="whatsapp"
           href="https://wa.me/447512281222?text=Hi%20Sohail%2C%20I%20need%20help%20with%20my%20website%20or%20GoHighLevel%20system."
+          label="WhatsApp Me"
           className="mt-3 block rounded-full border border-[var(--border-subtle)] px-5 py-3 text-center font-medium text-[var(--text-primary)] transition-colors hover:border-[#F97316] hover:bg-[#F97316] hover:text-white"
-        >
-          WhatsApp Me
-        </a>
+        />
       </div>
 
       <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-base)] p-6">
@@ -41,6 +43,8 @@ export default function BlogSidebar() {
                 <img
                   src={item.image}
                   alt={item.imageAlt}
+                  loading="lazy"
+                  decoding="async"
                   width="96"
                   height="72"
                   className="h-[72px] w-24 rounded-xl object-cover"

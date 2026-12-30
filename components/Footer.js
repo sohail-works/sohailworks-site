@@ -1,6 +1,7 @@
 "use client";
 
 import { ArrowUp, ArrowUpRight, Calendar, Code2, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
+import { signal } from "@/components/LeadLink";
 
 const WHATSAPP_NUMBER = "447512281222";
 const BOOKING_URL = "https://cal.com/sohail-qeijwg/book-a-call";
@@ -26,6 +27,7 @@ export default function Footer() {
                 href={BOOKING_URL}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => signal("booking_click", undefined, "footer")}
                 className="flex items-center gap-2 transition-colors hover:text-[var(--primary)]"
               >
                 <Calendar className="h-4 w-4 text-[var(--text-muted)]" />
@@ -35,6 +37,7 @@ export default function Footer() {
                 href={`https://wa.me/${WHATSAPP_NUMBER}`}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => signal("whatsapp_click", undefined, "footer")}
                 className="flex items-center gap-2 transition-colors hover:text-[var(--primary)]"
               >
                 <Phone className="h-4 w-4 text-[var(--text-muted)]" />
@@ -78,6 +81,7 @@ export default function Footer() {
             )}`}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => signal("whatsapp_click", undefined, "footer-contact-circle")}
             className="flex h-32 w-32 shrink-0 self-center items-center justify-center gap-1 rounded-full bg-[var(--primary)] text-center text-sm font-semibold text-white transition-colors hover:bg-[var(--primary-hover)] md:h-40 md:w-40"
           >
             Contact Me

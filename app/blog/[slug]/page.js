@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import FaqAccordion from "@/components/FaqAccordion";
 import GuideAuthor from "@/components/GuideAuthor";
 import BlogSidebar from "@/components/BlogSidebar";
+import { LeadLink } from "@/components/LeadLink";
 import { blogPosts, getBlogPost } from "@/lib/blog-posts";
 
 const Footer = dynamic(() => import("@/components/Footer"));
@@ -154,6 +155,61 @@ export default async function BlogPostPage({ params }) {
 
           <div className="mx-auto mt-16 grid max-w-6xl gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
             <div>
+            {post.decisionTable && (
+              <section className="mt-12">
+                <h2 className="font-display text-3xl font-bold text-[var(--text-primary)]">
+                  {post.decisionTable.heading}
+                </h2>
+                <p className="mt-4 leading-relaxed text-[var(--text-secondary)]">
+                  {post.decisionTable.intro}
+                </p>
+                <div className="mt-6 overflow-x-auto rounded-2xl border border-[var(--border-subtle)]">
+                  <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                    <thead className="bg-black/[0.04] dark:bg-white/[0.04]">
+                      <tr>
+                        {post.decisionTable.columns.map((column) => (
+                          <th
+                            key={column}
+                            className="border-b border-[var(--border-subtle)] p-4 font-semibold text-[var(--text-primary)]"
+                          >
+                            {column}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {post.decisionTable.rows.map((row) => (
+                        <tr key={row.situation}>
+                          <th className="border-b border-[var(--border-subtle)] p-4 font-medium text-[var(--text-primary)]">
+                            {row.situation}
+                          </th>
+                          <td className="border-b border-[var(--border-subtle)] p-4 text-[var(--text-secondary)]">
+                            {row.test}
+                          </td>
+                          <td className="border-b border-[var(--border-subtle)] p-4 text-[var(--text-secondary)]">
+                            {row.check}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <p className="mt-5 flex flex-wrap items-center gap-4">
+                  <a
+                    href={post.decisionTable.link.href}
+                    className="font-medium text-[var(--primary)] underline underline-offset-2 hover:opacity-80"
+                  >
+                    {post.decisionTable.link.label}
+                  </a>
+                  <LeadLink
+                    path={`/blog/${post.slug}`}
+                    placement="decision-table"
+                    kind="quote"
+                    label="Compare options for my shop"
+                  />
+                </p>
+              </section>
+            )}
             {post.sections.map((section) => (
               <section key={section.heading} className="mt-12">
                 <h2 className="font-display text-3xl font-bold text-[var(--text-primary)]">
